@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&display=swap");
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -7,7 +9,7 @@
 body {
   background-color: #ffffff;
   color: #0b0b0b;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Montserrat Alternates", sans-serif;
   overflow-x: hidden;
 }
 
@@ -16,88 +18,84 @@ body {
   background-color: #f8efe8;
 }
 
-/* Шапка */
+/* Header — единый стиль со страницей «Главная» */
 .header {
-  padding: 28px 24px 12px;
+  padding: 24px 24px;
 }
-
 .header-inner {
   max-width: 1160px;
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  min-height: 74px;
+  gap: 28px;
 }
-
 .logo {
   display: inline-block;
-  width: 58px;
-  height: 58px;
+  width: 77px;
+  height: 74px;
   flex-shrink: 0;
 }
-
 .logo img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
-
 .nav {
   display: flex;
   align-items: center;
-  gap: 54px;
+  gap: 60px;
 }
-
 .nav-link {
   color: #090909;
-  font-size: 16px;
   font-weight: 700;
   text-decoration: none;
   transition: color 0.15s ease;
 }
-
 .nav-link:hover,
 .nav-link-active {
   color: #dc4a32;
 }
-
 .header-actions {
   display: flex;
   align-items: center;
   gap: 20px;
 }
-
 .search-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 25px;
+  height: 30px;
+  padding: 0;
   border: none;
   background: transparent;
-  color: #090909;
   cursor: pointer;
 }
-
+.search-btn img {
+  display: block;
+  width: 25px;
+  height: 30px;
+  object-fit: contain;
+}
 .text-btn {
-  padding: 10px 24px;
+  padding: 12px 24px;
   border: none;
   border-radius: 8px;
   background-color: #090909;
   color: #ffffff;
-  font-size: 13px;
+  font-family: inherit;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.04em;
-  text-transform: uppercase;
+  text-decoration: none;
   cursor: pointer;
 }
-
 .text-btn:hover {
-  background-color: #242424;
+  background-color: #4b4b4b;
 }
-
 .theme-btn {
   display: inline-flex;
   align-items: center;
@@ -109,7 +107,6 @@ body {
   background: transparent;
   cursor: pointer;
 }
-
 .theme-circle {
   width: 18px;
   height: 18px;
@@ -121,7 +118,7 @@ body {
 /* Hero страницы «Инфоповоды»: граница фонов проходит ровно по середине поля поиска */
 .news-hero {
   position: relative;
-  padding: 64px 24px 0;
+  padding: 110px 0 0; 
   background: linear-gradient(
     to bottom,
     #f8efe8 0%,
@@ -156,16 +153,17 @@ body {
 }
 
 .news-hero-title {
-  font-size: 68px;
+  font-size: 96px;
   line-height: 1.05;
   font-weight: 800;
   letter-spacing: -0.02em;
+  margin-bottom: 70px;
   color: #dc4a32;
 }
 
 .news-hero-subtitle {
   max-width: 580px;
-  margin: 22px auto 0;
+  margin: 0 auto 90px;
   font-size: 13px;
   line-height: 1.55;
   color: #3b3531;
@@ -173,7 +171,6 @@ body {
 
 /* Строка поиска */
 .news-search-form {
-  margin-top: 74px;
   display: flex;
   justify-content: center;
 }
@@ -213,7 +210,7 @@ body {
 
 /* Секция «Новости» на странице Инфоповоды */
 .all-news-section {
-  padding: 64px 24px 96px;
+  padding: 140px 0 150px;
   background-color: #ffffff;
 }
 
@@ -231,23 +228,25 @@ body {
 
 .all-news-rays {
   position: absolute;
-  top: -26px;
-  left: 34px;
+  top: -30px;
+  left: -10px;
   width: 60px;
   pointer-events: none;
 }
 
 .all-news-title {
-  font-size: 46px;
+  font-size: 60px;
   line-height: 1.08;
   font-weight: 800;
+  margin-bottom: 80px;
   color: #090909;
 }
 
 /* Полоса фильтрации по годам */
 .news-filter-bar {
-  max-width: 908px;
-  margin: 44px auto 0;
+  padding: 0 0 20px;
+  margin: 0 auto 70px;
+  border-bottom: 1px solid #4D4D4D;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -266,7 +265,7 @@ body {
   border: none;
   background: transparent;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 22px;
   font-weight: 500;
   color: #3b3531;
   cursor: pointer;
@@ -280,10 +279,10 @@ body {
 }
 
 .circle-arrow-btn {
-  width: 34px;
-  height: 34px;
+  width: 37px;
+  height: 37px;
   border-radius: 50%;
-  border: 1.5px solid #090909;
+  border: 2.5px solid #090909;
   background-color: transparent;
   color: #090909;
   font-size: 20px;
@@ -314,10 +313,9 @@ body {
 /* Сетка карточек */
 .all-news-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 440px));
+  grid-template-columns: repeat(2, 1fr  );
   justify-content: center;
-  gap: 28px;
-  margin-top: 38px;
+  gap: 40px 20px;
 }
 
 .news-card {
@@ -331,9 +329,10 @@ body {
 
 .news-photo {
   width: 100%;
-  height: 225px;
+  height: 320px;
   border-radius: 8px;
   overflow: hidden;
+  margin-bottom: 40px;
   background-color: #141414;
 }
 
@@ -345,10 +344,10 @@ body {
 }
 
 .news-heading {
-  margin-top: 18px;
-  font-size: 24px;
+  font-size: 36px;
   line-height: 1.15;
   font-weight: 800;
+  margin-bottom: 20px;
   color: #090909;
 }
 
@@ -361,15 +360,15 @@ body {
 }
 
 .news-text {
-  margin-top: 10px;
   font-size: 11px;
   line-height: 1.45;
+  margin-bottom: 15px;
   color: #3b3531;
 }
 
 .news-footer {
   margin-top: auto;
-  padding-top: 18px;
+  padding-top: 20px;
   border-top: 1px solid #d8d0ca;
   display: flex;
   align-items: center;
@@ -384,8 +383,8 @@ body {
 }
 
 .news-tag {
-  padding: 3px 8px;
-  font-size: 10px;
+  padding: 6px 12px;
+  font-size: 12px;
   font-weight: 500;
   color: #161616;
   background-color: transparent;
@@ -395,7 +394,7 @@ body {
 }
 
 .news-date {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   color: #090909;
   white-space: nowrap;
@@ -519,10 +518,6 @@ body {
   background-color: #0077ff;
 }
 
-.mini-badge-sp {
-  background-color: #1db954;
-}
-
 .mini-badge-ym {
   background-color: #ffcc00;
   color: #111111;
@@ -567,4 +562,152 @@ body {
 
 .footer-legal a:hover {
   color: #090909;
+}
+
+
+html {
+  overflow-x: hidden;
+}
+
+/* =========================================================
+   АДАПТИВ: планшет и телефон
+   ========================================================= */
+.menu-toggle,
+.menu-toggle-label { display: none; }
+
+@media (max-width: 900px) {
+  .header { padding: 12px 0; }
+  .header-inner { max-width: none; min-height: 52px; padding: 0 16px; gap: 12px; }
+  .logo { width: 54px; height: 52px; }
+  .search-btn, .search-btn img { width: 19px; height: 23px; }
+  .nav { flex: 1 1 auto; justify-content: space-around; gap: clamp(8px, 1.8vw, 18px); min-width: 0; }
+  .nav-link { font-size: clamp(8px, 1.15vw, 11px); white-space: nowrap; }
+  .header-actions { gap: 7px; flex-shrink: 0; }
+  .text-btn { padding: 7px 9px; font-size: clamp(7px, 0.95vw, 9px); letter-spacing: 0; border-radius: 5px; white-space: nowrap; }
+  .theme-btn { width: 27px; height: 27px; }
+  .theme-circle { width: 14px; height: 14px; }
+
+  .news-hero { padding: 76px 20px 0; }
+  .news-hero-inner { max-width: 720px; }
+  .news-hero-title { font-size: clamp(50px, 7vw, 66px); margin-bottom: 28px; }
+  .news-hero-subtitle { max-width: 600px; margin-bottom: 48px; font-size: 12px; }
+  .decor-left { width: 170px; left: -10px; top: 22px; }
+  .decor-right { width: 90px; right: -10px; top: 30px; }
+  .news-search-box { max-width: 520px; height: 48px; padding: 0 16px; }
+
+  .all-news-section { padding: 78px 20px 85px; }
+  .all-news-inner { max-width: 720px; }
+  .all-news-header { max-width: 420px; }
+  .all-news-title { font-size: 44px; margin-bottom: 42px; }
+  .all-news-rays { width: 45px; top: -22px; }
+  .news-filter-bar { gap: 10px; margin-bottom: 40px; padding-bottom: 14px; }
+  .news-years { gap: 12px; }
+  .year-btn { font-size: 15px; }
+  .all-news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; }
+  .news-card { padding: 12px; }
+  .news-photo { height: 190px; margin-bottom: 16px; }
+  .news-heading { font-size: 22px; margin-bottom: 12px; }
+  .news-text { font-size: 10px; }
+  .news-footer { padding-top: 12px; gap: 8px; }
+  .news-tags { flex-wrap: wrap; }
+  .news-tag { padding: 4px 7px; font-size: 9px; }
+  .news-date { font-size: 9px; white-space: normal; text-align: right; }
+
+  .footer { padding: 28px 16px 22px; }
+  .footer-inner { max-width: 720px; }
+  .footer-top { gap: 18px; padding-bottom: 26px; }
+  .footer-brand { max-width: 200px; }
+  .footer-logo { width: 52px; height: 52px; }
+  .footer-desc { font-size: 10px; }
+  .footer-links { gap: 10px; }
+  .footer-link, .footer-platform { font-size: 10px; }
+  .footer-platforms-title { font-size: 10px; margin-bottom: 12px; }
+  .footer-platforms-list { gap: 10px; }
+  .footer-platform .mini-badge-icon { width: 16px; height: 16px; }
+  .footer-bottom { gap: 12px; }
+}
+
+@media (max-width: 600px) {
+  .header { padding: 7px 0; }
+  .header-inner { min-height: 42px; padding: 0 10px; gap: 8px; position: relative; }
+  .logo { width: 42px; height: 40px; }
+  .search-btn, .search-btn img { width: 17px; height: 20px; }
+  .menu-toggle { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+  .menu-toggle-label { display: block; flex: 0 0 20px; width: 20px; height: 17px; margin-left: 2px; cursor: pointer; background: linear-gradient(to bottom, #090909 0 2px, transparent 2px 7px, #090909 7px 9px, transparent 9px 14px, #090909 14px 16px); }
+  .nav { display: none; position: absolute; z-index: 20; top: calc(100% + 6px); left: 10px; right: 10px; flex: none; flex-direction: column; align-items: stretch; gap: 0; padding: 6px 14px; background: #fffaf6; border: 1px solid #090909; border-radius: 8px; box-shadow: 4px 4px 0 #dc4a32; }
+  .menu-toggle:checked ~ .nav { display: flex; }
+  .nav-link { padding: 10px 0; font-size: 11px; border-bottom: 1px solid #e5d9d1; }
+  .nav-link:last-child { border-bottom: 0; }
+  .header-actions { margin-left: auto; gap: 5px; }
+  .header-actions .text-btn { padding: 6px 7px; font-size: 7px; line-height: 1.1; border-radius: 5px; }
+  .header-actions .theme-btn { display: none; }
+
+  .news-hero { padding: 48px 12px 0; }
+  .news-hero-title { font-size: 34px; margin-bottom: 16px; }
+  .news-hero-subtitle { max-width: 320px; margin-bottom: 28px; font-size: 10px; }
+  .decor-left { width: 110px; left: -25px; top: 0; }
+  .decor-right { width: 62px; right: -12px; top: 10px; }
+  .news-search-box { max-width: 320px; height: 40px; padding: 0 12px; gap: 8px; border-radius: 7px; }
+  .news-search-input { font-size: 10px; }
+
+  .all-news-section { padding: 50px 12px 58px; }
+  .all-news-title { font-size: 26px; margin-bottom: 25px; }
+  .all-news-rays { width: 34px; top: -18px; left: 0; }
+  .news-filter-bar { gap: 6px; margin-bottom: 24px; padding-bottom: 10px; }
+  .news-filter-bar .circle-arrow-btn { width: 24px; height: 24px; font-size: 14px; border-width: 1.5px; }
+  .news-years { gap: 8px; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
+  .news-years::-webkit-scrollbar { display: none; }
+  .year-btn { flex: 0 0 auto; font-size: 11px; }
+  .all-news-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .news-card { padding: 9px; border-width: 1px; }
+  .news-photo { height: 155px; margin-bottom: 10px; }
+  .news-heading { font-size: 16px; line-height: 1.2; margin-bottom: 8px; }
+  .news-text { font-size: 8px; line-height: 1.4; margin-bottom: 8px; }
+  .news-footer { padding-top: 8px; gap: 6px; }
+  .news-tags { gap: 3px; }
+  .news-tag { padding: 3px 5px; font-size: 7px; }
+  .news-date { font-size: 7px; }
+
+  .footer { padding: 18px 10px 16px; }
+  .footer-inner { max-width: 360px; }
+  .footer-top { display: grid; grid-template-columns: 1.1fr 0.8fr 0.95fr; align-items: start; gap: 8px; padding-bottom: 12px; }
+  .footer-brand { max-width: none; }
+  .footer-logo { width: 38px; height: 38px; }
+  .footer-desc { margin-top: 5px; font-size: 7px; line-height: 1.35; }
+  .footer-links { gap: 7px; }
+  .footer-link { font-size: 7px; line-height: 1.25; }
+  .footer-platforms-title { font-size: 7px; margin-bottom: 8px; }
+  .footer-platforms-list { gap: 7px; }
+  .footer-platform { gap: 3px; font-size: 7px; line-height: 1.2; }
+  .footer-platform .mini-badge-icon { width: 12px; height: 12px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 8px; padding-top: 10px; }
+  .footer-copy, .footer-legal { font-size: 7px; }
+}
+
+
+/* Полностью кликабельная карточка новости с переходом на подробную страницу */
+.news-card-clickable {
+  position: relative;
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.news-card-clickable:hover {
+  transform: translateY(-4px);
+  box-shadow: 5px 5px 0 rgba(220, 74, 50, .2);
+}
+
+.news-card-hitarea {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: block;
+  border-radius: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-card-hitarea:focus-visible {
+  outline: 2px solid #dc4a32;
+  outline-offset: 4px;
 }

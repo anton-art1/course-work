@@ -1,0 +1,858 @@
+/* Карточка альбома — desktop-версия по макету */
+.album-page {
+  background: #fff;
+  color: #090909;
+  overflow-x: hidden;
+}
+
+.album-top {
+  background: #f8efe8;
+}
+
+/* Первый экран */
+.album-hero {
+  position: relative;
+  padding: 100px 0 40px;
+  isolation: isolate;
+}
+
+.album-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.album-main {
+  display: grid;
+  grid-template-columns: 475px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 115px;
+  margin-bottom: 75px;
+}
+
+.album-cover-frame {
+  width: 475px;
+  height: 475px;
+  border-radius: 9px;
+  box-shadow: 10px 10px 0 #d97769;
+}
+
+.album-cover {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.album-title {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1.5px solid #111;
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.album-description {
+  max-width: 570px;
+  color: #3e3835;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+  margin-bottom: 60px;
+}
+
+.album-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.album-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 20px 36px;
+  border: 1.5px solid #090909;
+  border-radius: 9px;
+  box-shadow: 5px 5px 0 #0000002e;
+  color: #090909;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: box-shadow 0.15s ease;
+}
+
+.album-action:hover {
+  box-shadow: 3px 3px 0 #0000002e;
+}
+
+.album-action-primary {
+  background: #090909;
+  color: #fff;
+}
+
+.album-action-secondary {
+  min-width: 245px;
+  background: transparent;
+}
+
+.album-action-secondary strong {
+  color: #c94b37;
+  font-weight: 700;
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-left: 10px solid #090909;
+}
+
+.album-tags-row {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  color: #3c3734;
+  font-size: 13px;
+}
+
+.album-tags-label {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.album-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.album-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border: 1px solid #8e8580;
+  border-radius: 5px;
+  color: #514944;
+  font-size: 13px;
+}
+
+.album-decor-left {
+  position: absolute;
+  z-index: 0;
+  top: 5px;
+  left: -145px;
+  width: 390px;
+  pointer-events: none;
+}
+
+.album-decor-right {
+  position: absolute;
+  z-index: 0;
+  top: 25px;
+  right: -5px;
+  width: 115px;
+  pointer-events: none;
+}
+
+.album-bottom-scribble {
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  bottom: -60px;
+  width: 125px;
+  pointer-events: none;
+}
+
+/* История создания */
+.album-history {
+  position: relative;
+  background: #fff;
+  padding: 140px 0 100px;
+}
+
+.album-history-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.album-section-title {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto 30px;
+  padding-bottom: 8px;
+  color: #090909;
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  text-align: center;
+}
+
+.album-section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: #111;
+}
+
+.album-history-content {
+  display: grid;
+  grid-template-columns: 1fr 370px;
+  align-items: center;
+  column-gap: 125px;
+  margin-top: 28px;
+}
+
+.album-history-text {
+  max-width: 550px;
+  color: #514a46;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.album-history-text p + p {
+  margin-top: 20px;
+}
+
+.album-history-photo {
+  width: 370px;
+  height: 370px;
+  border-radius: 20px;
+  box-shadow: 13px 10px 0 #d97769;
+  overflow: hidden;
+}
+
+.album-history-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+}
+
+/* Список треков */
+.album-tracks {
+  position: relative;
+  padding: 140px 0 80px;
+  background-color: #f8eae5;
+  background-image: url("../img/topTracksBg.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.album-tracks-inner {
+  position: relative;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.album-tracks-title {
+  margin-bottom: 40px;
+  padding-bottom: 0;
+  border: 0;
+}
+
+.album-tracks-title::after {
+  display: none;
+}
+
+.album-tracks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.album-track-card {
+  display: grid;
+  gap: 10px 20px;
+  padding: 16px;
+  min-height: 250px;
+  border: 2px solid #111;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 8px 8px 0 #d97769;
+  align-content: space-between;
+}
+
+.album-track-card-top {
+  display: flex;
+  gap: 20px;
+}
+
+.album-track-cover {
+  display: block;
+  width: 165px;
+  height: 165px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.album-track-info {
+  grid-column: 2;
+  grid-row: 1;
+  max-width: 350px;
+  padding-top: 3px;
+}
+
+.album-track-number {
+  display: block;
+  margin-bottom: 5px;
+  color: #c94b37;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.album-track-info h3 {
+  margin-bottom: 10px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #aaa;
+  color: #101010;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.album-track-info h3.album-track-title-red {
+  color: #bb4937;
+}
+
+.album-track-info p {
+  color: #514a46;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.album-track-tags {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.album-track-tags span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 6px 12px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  color: #514a46;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.album-tracks-controls {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.album-arrows {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+.album-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border: 0;
+  border-radius: 50%;
+  background: #050505;
+  color: #fff;
+  font-family: inherit;
+  font-size: 47px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.album-arrow:hover {
+  background: #c94b37;
+  transform: translateY(-2px);
+}
+
+.album-page-number {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* На этой странице используется та же шапка и подвал, что и на главной */
+.album-page .footer {
+  background: #fff;
+}
+
+.album-page .footer-top {
+  padding-bottom: 20px;
+}
+
+@media (min-width: 901px) {
+  .album-page .header-inner {
+    max-width: 1160px;
+  }
+}
+
+/* Адаптив карточки альбома: планшеты */
+@media (max-width: 900px) {
+  .album-hero {
+    padding: 58px 24px 34px;
+  }
+
+  .album-hero-inner,
+  .album-history-inner,
+  .album-tracks-inner {
+    max-width: 720px;
+    width: 100%;
+  }
+
+  .album-main {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    align-items: center;
+    column-gap: 30px;
+    margin-bottom: 48px;
+  }
+
+  .album-cover-frame {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .album-title {
+    padding-bottom: 13px;
+    margin-bottom: 14px;
+    font-size: clamp(26px, 3.8vw, 33px);
+  }
+
+  .album-description {
+    font-size: 12px;
+    line-height: 1.55;
+    margin-bottom: 26px;
+  }
+
+  .album-actions {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .album-action {
+    min-height: 44px;
+    padding: 12px 15px;
+    gap: 9px;
+    font-size: 10px;
+  }
+
+  .album-action-secondary {
+    min-width: 0;
+  }
+
+  .album-tags-row {
+    gap: 24px;
+    font-size: 11px;
+  }
+
+  .album-tags-label,
+  .album-tag {
+    font-size: 11px;
+  }
+
+  .album-tag {
+    padding: 5px 9px;
+  }
+
+  .album-decor-left {
+    top: 15px;
+    left: -110px;
+    width: 260px;
+  }
+
+  .album-decor-right {
+    top: 34px;
+    right: -15px;
+    width: 80px;
+  }
+
+  .album-bottom-scribble {
+    bottom: -42px;
+    width: 90px;
+  }
+
+  .album-history {
+    padding: 92px 24px 72px;
+  }
+
+  .album-section-title {
+    margin-bottom: 25px;
+    font-size: clamp(40px, 5.7vw, 48px);
+  }
+
+  .album-history-content {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    column-gap: 34px;
+    margin-top: 24px;
+  }
+
+  .album-history-text {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .album-history-text p + p {
+    margin-top: 14px;
+  }
+
+  .album-history-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 16px;
+    box-shadow: 9px 8px 0 #d97769;
+  }
+
+  .album-tracks {
+    padding: 92px 24px 60px;
+    background-position: center;
+  }
+
+  .album-tracks-title {
+    margin-bottom: 30px;
+    font-size: clamp(38px, 5.5vw, 46px);
+  }
+
+  .album-tracks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 32px;
+  }
+
+  .album-track-card {
+    min-width: 0;
+    min-height: 205px;
+    gap: 10px;
+    padding: 11px;
+    border-width: 1.5px;
+    border-radius: 12px;
+    box-shadow: 5px 5px 0 #d97769;
+  }
+
+  .album-track-card-top {
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .album-track-cover {
+    flex: 0 0 30%;
+    width: 30%;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 6px;
+  }
+
+  .album-track-info {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: none;
+    padding-top: 1px;
+  }
+
+  .album-track-number {
+    margin-bottom: 4px;
+    font-size: 11px;
+  }
+
+  .album-track-info h3 {
+    margin-bottom: 7px;
+    padding-bottom: 8px;
+    font-size: 15px;
+  }
+
+  .album-track-info p {
+    font-size: 10px;
+    line-height: 1.45;
+  }
+
+  .album-track-tags {
+    gap: 5px;
+  }
+
+  .album-track-tags span {
+    min-height: 23px;
+    padding: 4px 7px;
+    font-size: 9px;
+  }
+
+  .album-arrows {
+    gap: 36px;
+  }
+
+  .album-arrow {
+    width: 46px;
+    height: 46px;
+    font-size: 38px;
+  }
+
+  .album-page-number {
+    right: 4px;
+    font-size: 16px;
+  }
+}
+
+/* Адаптив карточки альбома: телефоны */
+@media (max-width: 600px) {
+  .album-hero {
+    padding: 36px 14px 30px;
+  }
+
+  .album-hero-inner,
+  .album-history-inner,
+  .album-tracks-inner {
+    max-width: 440px;
+  }
+
+  .album-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    row-gap: 26px;
+    margin-bottom: 28px;
+  }
+
+  .album-cover-frame {
+    width: min(80vw, 280px);
+    height: auto;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 7px 7px 0 #d97769;
+  }
+
+  .album-cover {
+    border-radius: 8px;
+  }
+
+  .album-intro {
+    width: 100%;
+  }
+
+  .album-title {
+    padding-bottom: 11px;
+    margin-bottom: 12px;
+    font-size: clamp(25px, 7vw, 29px);
+    line-height: 1.15;
+  }
+
+  .album-description {
+    max-width: none;
+    margin-bottom: 20px;
+    font-size: 11px;
+    line-height: 1.55;
+  }
+
+  .album-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .album-action,
+  .album-action-secondary {
+    width: 100%;
+    min-width: 0;
+    min-height: 43px;
+    padding: 11px 14px;
+    font-size: 10px;
+  }
+
+  .album-tags-row {
+    align-items: flex-start;
+    gap: 14px;
+    font-size: 10px;
+  }
+
+  .album-tags-label {
+    padding-top: 5px;
+    font-size: 10px;
+  }
+
+  .album-tags {
+    gap: 6px;
+  }
+
+  .album-tag {
+    padding: 5px 8px;
+    font-size: 9px;
+  }
+
+  .album-decor-left {
+    top: 8px;
+    left: -92px;
+    width: 185px;
+    opacity: 0.8;
+  }
+
+  .album-decor-right {
+    top: 22px;
+    right: -19px;
+    width: 60px;
+  }
+
+  .album-bottom-scribble {
+    right: -7px;
+    bottom: -30px;
+    width: 68px;
+  }
+
+  .album-history {
+    padding: 68px 17px 54px;
+  }
+
+  .album-section-title {
+    margin-bottom: 22px;
+    padding-bottom: 6px;
+    font-size: clamp(29px, 8vw, 35px);
+    line-height: 1.15;
+  }
+
+  .album-history-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    margin-top: 18px;
+  }
+
+  .album-history-text {
+    max-width: none;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .album-history-text p + p {
+    margin-top: 13px;
+  }
+
+  .album-history-photo {
+    width: min(72vw, 245px);
+    height: auto;
+    aspect-ratio: 1;
+    margin: 0 auto 5px;
+    border-radius: 14px;
+    box-shadow: 8px 7px 0 #d97769;
+  }
+
+  .album-tracks {
+    padding: 68px 14px 45px;
+    background-size: auto 100%;
+    background-position: center top;
+  }
+
+  .album-tracks-title {
+    margin-bottom: 25px;
+    font-size: clamp(27px, 7.5vw, 33px);
+    line-height: 1.15;
+  }
+
+  .album-tracks-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin: 0 3px 25px;
+  }
+
+  .album-track-card {
+    min-height: 0;
+    gap: 12px;
+    padding: 10px;
+    border-width: 1.5px;
+    border-radius: 11px;
+    box-shadow: 5px 5px 0 #d97769;
+  }
+
+  .album-track-card-top {
+    gap: 11px;
+  }
+
+  .album-track-cover {
+    flex: 0 0 94px;
+    width: 94px;
+    height: 94px;
+    aspect-ratio: auto;
+    border-radius: 6px;
+  }
+
+  .album-track-info {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: none;
+    padding-top: 1px;
+  }
+
+  .album-track-number {
+    margin-bottom: 4px;
+    font-size: 10px;
+  }
+
+  .album-track-info h3 {
+    margin-bottom: 7px;
+    padding-bottom: 7px;
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .album-track-info p {
+    font-size: 9px;
+    line-height: 1.4;
+  }
+
+  .album-track-tags {
+    gap: 5px;
+  }
+
+  .album-track-tags span {
+    min-height: 22px;
+    padding: 4px 7px;
+    font-size: 8px;
+  }
+
+  .album-tracks-controls {
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .album-arrows {
+    gap: 30px;
+  }
+
+  .album-arrow {
+    width: 42px;
+    height: 42px;
+    font-size: 34px;
+  }
+
+  .album-page-number {
+    position: static;
+    transform: none;
+    font-size: 13px;
+  }
+}

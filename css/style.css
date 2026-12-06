@@ -108,8 +108,8 @@ body {
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.04em;
-  text-transform: uppercase;
   cursor: pointer;
+  font-family: "Montserrat Alternates", sans-serif;
 }
 
 .text-btn:hover {
@@ -1113,7 +1113,6 @@ body {
   align-items: flex-start;
   justify-content: space-between;
   gap: 50px;
-  padding-bottom: 70px;
 }
 
 /* Левая колонка */
@@ -1125,7 +1124,7 @@ body {
   display: inline-block;
   width: 77px;
   height: 74px;
-  margin-bottom: 40px;
+  margin-bottom: 15px;
 }
 
 .footer-logo img {
@@ -1139,6 +1138,24 @@ body {
   font-size: 16px;
   line-height: 1.45;
   color: #3b3531;
+  margin-bottom: 10px;
+}
+
+.footer-brand-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #090909;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 6px 6px 0 0 #00000040;
+  transition: background-color 0.15s ease;
+}
+
+.footer-brand-btn:hover {
+  background-color: #242424;
 }
 
 /* Колонка навигации */
@@ -1192,4 +1209,1272 @@ body {
 
 .footer-platform:hover {
   color: #dc4a32;
+}
+
+
+html {
+  overflow-x: hidden;
+}
+
+/* =========================================================
+   АДАПТИВ: планшет и телефон
+   Основные desktop-стили выше не изменяются.
+   ========================================================= */
+
+.menu-toggle,
+.menu-toggle-label {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding: 6px 0;
+  }
+
+  .header-inner {
+    max-width: none;
+    min-height: 48px;
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .logo {
+    width: 50px;
+    height: 48px;
+  }
+
+  .search-btn,
+  .search-btn img {
+    width: 19px;
+    height: 23px;
+  }
+
+  .nav {
+    flex: 1 1 auto;
+    justify-content: space-around;
+    gap: clamp(8px, 1.8vw, 18px);
+    min-width: 0;
+  }
+
+  .nav-link {
+    font-size: clamp(8px, 1.15vw, 11px);
+    white-space: nowrap;
+  }
+
+  .header-actions {
+    gap: 7px;
+    flex-shrink: 0;
+  }
+
+  .text-btn {
+    padding: 7px 9px;
+    font-size: clamp(7px, 0.95vw, 9px);
+    letter-spacing: 0;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .theme-btn {
+    width: 27px;
+    height: 27px;
+  }
+
+  .theme-circle {
+    width: 14px;
+    height: 14px;
+  }
+
+  .hero {
+    padding: 25px 0 0;
+  }
+
+  .hero-inner {
+    max-width: 700px;
+    padding: 0 18px;
+    margin: 0 auto 50px;
+  }
+
+  .hero-title {
+    font-size: clamp(38px, 6vw, 48px);
+    line-height: 1.08;
+    margin-bottom: 12px;
+  }
+
+  .title-accent {
+    font-size: clamp(54px, 8vw, 66px);
+  }
+
+  .hero-subtitle {
+    max-width: 380px;
+    font-size: 12px;
+    margin-bottom: 34px;
+  }
+
+  .hero-btn {
+    padding: 15px 40px;
+    font-size: 10px;
+    border-radius: 8px;
+  }
+
+  .decor-left {
+    width: 260px;
+    left: -42%;
+    top: -70px;
+  }
+
+  .decor-right {
+    width: 105px;
+    right: -14%;
+    top: 35px;
+  }
+
+  .releases-row {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 18px;
+    padding: 0;
+    gap: 20px;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .release-card {
+    flex: 0 0 370px;
+    width: 370px;
+    height: 370px;
+  }
+
+  .slider-controls {
+    gap: 24px;
+    margin-bottom: 18px;
+  }
+
+  .arrow-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+  }
+
+  .platforms-bar {
+    max-width: none;
+    margin: 0 16px;
+    padding: 22px 0;
+    gap: 16px;
+  }
+
+  .platforms-label {
+    font-size: 14px;
+  }
+
+  .platforms-list {
+    gap: clamp(16px, 4vw, 38px);
+  }
+
+  .platform-item {
+    gap: 7px;
+    font-size: 12px;
+  }
+
+  .platform-item img {
+    width: 23px;
+    height: 23px;
+  }
+
+  .top-tracks {
+    padding: 70px 20px 75px;
+  }
+
+  .top-tracks-inner {
+    max-width: 720px;
+  }
+
+  .top-tracks-title {
+    max-width: 620px;
+    font-size: clamp(30px, 4.8vw, 38px);
+    line-height: 1.12;
+  }
+
+  .top-tracks-subtitle {
+    font-size: 12px;
+    margin-bottom: 28px;
+  }
+
+  .tracks-grid {
+    grid-template-columns: minmax(0, 680px);
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 42px;
+  }
+
+  .track-card {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 9px;
+    box-shadow: 7px 7px 0 0 #cd4631b3;
+  }
+
+  .track-left {
+    flex: 0 0 150px;
+  }
+
+  .track-cover {
+    width: 150px;
+    height: 150px;
+  }
+
+  .track-info {
+    margin-top: 0;
+  }
+
+  .track-num {
+    font-size: 12px;
+  }
+
+  .track-name {
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .track-album {
+    font-size: 11px;
+    padding-top: 7px;
+  }
+
+  .track-meta {
+    gap: 8px;
+  }
+
+  .track-tags {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .lang-tag {
+    padding: 5px 8px;
+    font-size: 9px;
+  }
+
+  .track-date {
+    font-size: 9px;
+  }
+
+  .tracks-more-btn,
+  .impact-btn,
+  .editors-btn {
+    padding: 14px 28px;
+    font-size: 10px;
+  }
+
+  .industry-impact {
+    padding: 80px 20px 65px;
+  }
+
+  .impact-inner {
+    max-width: 720px;
+  }
+
+  .impact-title {
+    max-width: 620px;
+    font-size: clamp(34px, 5vw, 42px);
+    margin-bottom: 48px;
+  }
+
+  .impact-decor {
+    width: 100px;
+    right: -15px;
+    top: -35px;
+  }
+
+  .impact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 34px 24px;
+    margin-bottom: 38px;
+  }
+
+  .impact-icon {
+    height: 58px;
+    margin-bottom: 16px;
+  }
+
+  .impact-icon img {
+    max-height: 44px;
+    max-width: 125px;
+  }
+
+  .impact-heading {
+    max-width: 100%;
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .impact-text {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+
+  .opinions-section {
+    padding: 78px 20px 65px;
+  }
+
+  .opinions-inner {
+    max-width: 720px;
+  }
+
+  .opinions-header {
+    max-width: 620px;
+    margin-bottom: 34px;
+  }
+
+  .opinions-rays {
+    width: 58px;
+    top: -28px;
+    left: -3px;
+  }
+
+  .opinions-title {
+    font-size: clamp(30px, 4.7vw, 38px);
+    margin-bottom: 10px;
+  }
+
+  .opinions-subtitle {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+
+  .opinions-track {
+    gap: 18px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+
+  .opinion-card {
+    flex: 0 0 min(78vw, 570px);
+    min-height: 270px;
+    padding: 28px 30px 22px;
+  }
+
+  .opinion-quote {
+    font-size: 66px;
+    margin: 10px 0 12px;
+  }
+
+  .opinion-text {
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 14px;
+  }
+
+  .opinion-avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .opinion-name {
+    font-size: 11px;
+  }
+
+  .opinions-controls {
+    margin-top: 14px;
+  }
+
+  .circle-arrow-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 17px;
+  }
+
+  .concerts-section {
+    padding: 78px 20px 65px;
+  }
+
+  .concerts-inner {
+    max-width: 720px;
+  }
+
+  .concerts-title {
+    font-size: clamp(32px, 4.8vw, 40px);
+    margin-bottom: 50px;
+  }
+
+  .concerts-rays {
+    left: 3%;
+    top: -24px;
+    width: 42px;
+  }
+
+  .concerts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .concert-card:nth-of-type(n + 3) {
+    display: none;
+  }
+
+  .concert-card {
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .concert-photo,
+  .concert-card-featured .concert-photo {
+    height: clamp(180px, 28vw, 240px);
+    border-radius: 11px;
+  }
+
+  .concert-body {
+    padding: 16px 14px;
+    border-radius: 9px;
+  }
+
+  .concert-info-label {
+    font-size: 11px;
+    margin-bottom: 10px;
+  }
+
+  .concert-details {
+    font-size: 11px;
+    line-height: 1.5;
+    padding-left: 13px;
+    margin-bottom: 16px;
+  }
+
+  .concert-details li {
+    margin-bottom: 5px;
+  }
+
+  .concert-bottom {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .concert-btn {
+    padding: 8px 17px;
+    font-size: 9px;
+  }
+
+  .concert-price {
+    font-size: 13px;
+  }
+
+  .editors-section {
+    padding: 78px 20px 80px;
+  }
+
+  .editors-inner {
+    max-width: 620px;
+  }
+
+  .editors-title {
+    font-size: clamp(32px, 5vw, 40px);
+    margin-bottom: 12px;
+  }
+
+  .editors-subtitle {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .editors-grid {
+    grid-template-columns: minmax(0, 570px);
+    gap: 22px;
+    margin-bottom: 34px;
+  }
+
+  .news-card {
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  .news-photo {
+    height: 210px;
+    margin-bottom: 14px;
+  }
+
+  .news-heading {
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+
+  .news-text {
+    font-size: 11px;
+  }
+
+  .news-footer {
+    padding-top: 12px;
+    gap: 8px;
+  }
+
+  .news-tags {
+    flex-wrap: wrap;
+  }
+
+  .news-tag {
+    padding: 4px 7px;
+    font-size: 9px;
+  }
+
+  .news-date {
+    font-size: 9px;
+  }
+
+  .footer {
+    padding: 28px 16px 22px;
+  }
+
+  .footer-inner {
+    max-width: 720px;
+  }
+
+  .footer-top {
+    gap: 18px;
+    padding-bottom: 26px;
+  }
+
+  .footer-brand {
+    max-width: 200px;
+  }
+
+  .footer-logo {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 16px;
+  }
+
+  .footer-desc {
+    font-size: 10px;
+  }
+
+  .footer-links {
+    gap: 10px;
+  }
+
+  .footer-link,
+  .footer-platform {
+    font-size: 10px;
+  }
+
+  .footer-platforms-title {
+    font-size: 10px;
+    margin-bottom: 12px;
+  }
+
+  .footer-platforms-list {
+    gap: 10px;
+  }
+
+  .footer-platform .mini-badge-icon {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 7px 0;
+  }
+
+  .header-inner {
+    min-height: 42px;
+    padding: 0 10px;
+    gap: 8px;
+  }
+
+  .logo {
+    width: 42px;
+    height: 40px;
+  }
+
+  .search-btn,
+  .search-btn img {
+    width: 17px;
+    height: 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .menu-toggle-label {
+    display: block;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 17px;
+    margin-left: 2px;
+    cursor: pointer;
+    background: linear-gradient(
+      to bottom,
+      #090909 0 2px,
+      transparent 2px 7px,
+      #090909 7px 9px,
+      transparent 9px 14px,
+      #090909 14px 16px
+    );
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + 6px);
+    left: 10px;
+    right: 10px;
+    flex: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 6px 14px;
+    background: #fffaf6;
+    border: 1px solid #090909;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0 #dc4a32;
+  }
+
+  .menu-toggle:checked ~ .nav {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 10px 0;
+    font-size: 11px;
+    border-bottom: 1px solid #e5d9d1;
+  }
+
+  .nav-link:last-child {
+    border-bottom: 0;
+  }
+
+  .header-actions {
+    margin-left: auto;
+    gap: 5px;
+  }
+
+  .header-actions .text-btn {
+    padding: 6px 7px;
+    font-size: 7px;
+    line-height: 1.1;
+    border-radius: 5px;
+  }
+
+  .header-actions .theme-btn {
+    display: none;
+  }
+
+  .hero {
+    padding: 85px 0 0;
+  }
+
+  .hero-inner {
+    padding: 0 12px;
+    margin-bottom: 140px;
+  }
+
+  .hero-title {
+    font-size: 21px;
+    line-height: 1.12;
+    margin-bottom: 7px;
+  }
+
+  .title-accent {
+    font-size: 27px;
+  }
+
+  .hero-subtitle {
+    max-width: 260px;
+    font-size: 10px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  .hero-btn {
+    padding: 12px 30px;
+    font-size: 8px;
+    border-radius: 7px;
+  }
+
+  .decor-left {
+    width: 160px;
+    left: -55%;
+    top: -18px;
+  }
+
+  .decor-right {
+    width: 80px;
+    right: -19%;
+    top: 20px;
+  }
+
+  .releases-row {
+    margin-bottom: 10px;
+    gap: 0;
+  }
+
+  .release-card {
+    display: none;
+  }
+
+  .release-card:nth-child(2) {
+    display: block;
+    flex: 0 0 300px;
+    width: 300px;
+    height: 300px;
+    border-radius: 12px;
+  }
+
+  .release-top {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+  }
+
+  .release-title {
+    font-size: 17px;
+  }
+
+  .mini-badge-icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .slider-controls {
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .arrow-btn {
+    width: 31px;
+    height: 31px;
+    font-size: 19px;
+  }
+
+  .platforms-bar {
+    margin: 0 12px;
+    padding: 17px 0 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .platforms-label {
+    font-size: 10px;
+  }
+
+  .platforms-list {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .platform-item {
+    gap: 5px;
+    font-size: 10px;
+  }
+
+  .platform-item img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .platform-item:first-child {
+    display: none;
+  }
+
+  .top-tracks {
+    padding: 48px 12px 55px;
+  }
+
+  .top-tracks-inner {
+    max-width: 360px;
+  }
+
+  .top-tracks-title {
+    max-width: 310px;
+    font-size: 23px;
+    line-height: 1.12;
+    margin-bottom: 7px;
+  }
+
+  .top-tracks-subtitle {
+    font-size: 9px;
+    margin-bottom: 18px;
+  }
+
+  .tracks-grid {
+    grid-template-columns: minmax(0, 300px);
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .track-card:nth-of-type(n + 4) {
+    display: none;
+  }
+
+  .track-card {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 8px 11px;
+    padding: 9px;
+    border-radius: 8px;
+    box-shadow: 6px 6px 0 0 #cd4631b3;
+  }
+
+  .track-left {
+    grid-column: 1;
+    grid-row: 1;
+    flex: none;
+    width: 90px;
+  }
+
+  .track-cover {
+    width: 90px;
+    height: 90px;
+    border-radius: 7px;
+  }
+
+  .track-badges {
+    top: 5px;
+    right: 5px;
+    gap: 2px;
+  }
+
+  .track-badges .mini-badge-icon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .track-info {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    margin-top: 0;
+  }
+
+  .track-num {
+    font-size: 10px;
+    margin-bottom: 4px;
+  }
+
+  .track-name {
+    font-size: 12px;
+    line-height: 1.2;
+    margin-bottom: 7px;
+  }
+
+  .track-album {
+    font-size: 8px;
+    line-height: 1.3;
+    padding-top: 6px;
+  }
+
+  .track-meta {
+    grid-column: 1 / -1;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .track-tags {
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+
+  .lang-tag {
+    padding: 3px 5px;
+    font-size: 7px;
+    border-radius: 3px;
+  }
+
+  .track-date {
+    max-width: 115px;
+    font-size: 7px;
+    line-height: 1.2;
+    text-align: right;
+    white-space: normal;
+  }
+
+  .top-tracks-footer {
+    text-align: center;
+  }
+
+  .tracks-more-btn {
+    padding: 12px 25px;
+    font-size: 8px;
+  }
+
+  .industry-impact {
+    padding: 55px 14px 48px;
+  }
+
+  .impact-inner {
+    max-width: 360px;
+  }
+
+  .impact-title {
+    max-width: 320px;
+    font-size: 22px;
+    line-height: 1.12;
+    margin-bottom: 36px;
+  }
+
+  .impact-decor {
+    width: 55px;
+    right: 0;
+    top: -20px;
+  }
+
+  .impact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 14px;
+    margin-bottom: 28px;
+  }
+
+  .impact-icon {
+    height: 42px;
+    margin-bottom: 10px;
+  }
+
+  .impact-icon img {
+    max-height: 32px;
+    max-width: 95px;
+  }
+
+  .impact-heading {
+    font-size: 10px;
+    line-height: 1.25;
+    margin-bottom: 6px;
+  }
+
+  .impact-text {
+    font-size: 8px;
+    line-height: 1.4;
+  }
+
+  .impact-btn {
+    padding: 10px 22px;
+    font-size: 8px;
+  }
+
+  .opinions-section {
+    padding: 55px 14px 48px;
+  }
+
+  .opinions-inner {
+    max-width: 360px;
+  }
+
+  .opinions-header {
+    margin-bottom: 22px;
+  }
+
+  .opinions-rays {
+    width: 40px;
+    top: -18px;
+    left: 0;
+  }
+
+  .opinions-title {
+    font-size: 21px;
+    margin-bottom: 7px;
+  }
+
+  .opinions-subtitle {
+    max-width: 320px;
+    font-size: 9px;
+    line-height: 1.35;
+  }
+
+  .opinions-track {
+    margin-bottom: 12px;
+    gap: 12px;
+  }
+
+  .opinion-card {
+    flex: 0 0 100%;
+    min-height: 220px;
+    padding: 22px 18px 16px;
+    border-radius: 8px;
+  }
+
+  .opinion-card:not(:first-child) {
+    display: none;
+  }
+
+  .opinion-quote {
+    font-size: 52px;
+    margin: 8px 0 10px;
+  }
+
+  .opinion-text {
+    font-size: 11px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .opinion-avatar {
+    width: 28px;
+    height: 28px;
+  }
+
+  .opinion-name {
+    font-size: 9px;
+  }
+
+  .opinions-controls {
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .circle-arrow-btn {
+    width: 25px;
+    height: 25px;
+    font-size: 14px;
+    border-width: 1.5px;
+  }
+
+  .concerts-section {
+    padding: 55px 12px 48px;
+  }
+
+  .concerts-inner {
+    max-width: 360px;
+  }
+
+  .concerts-title {
+    font-size: 21px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+  }
+
+  .concerts-rays {
+    left: 2%;
+    top: -18px;
+    width: 30px;
+  }
+
+  .concerts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .concert-card:nth-of-type(n + 3) {
+    display: none;
+  }
+
+  .concert-card {
+    gap: 7px;
+  }
+
+  .concert-photo,
+  .concert-card-featured .concert-photo {
+    height: 145px;
+    border-radius: 9px;
+  }
+
+  .concert-body {
+    padding: 9px 8px;
+    border-radius: 7px;
+  }
+
+  .concert-info-label {
+    font-size: 8px;
+    margin-bottom: 6px;
+  }
+
+  .concert-details {
+    font-size: 8px;
+    line-height: 1.4;
+    padding-left: 11px;
+    margin-bottom: 10px;
+  }
+
+  .concert-details li {
+    margin-bottom: 4px;
+  }
+
+  .concert-bottom {
+    align-items: center;
+    gap: 5px;
+  }
+
+  .concert-btn {
+    padding: 6px 9px;
+    font-size: 7px;
+  }
+
+  .concert-price {
+    font-size: 9px;
+  }
+
+  .editors-section {
+    padding: 55px 14px 58px;
+  }
+
+  .editors-inner {
+    max-width: 360px;
+  }
+
+  .editors-title {
+    max-width: 300px;
+    font-size: 23px;
+    line-height: 1.13;
+    margin-bottom: 8px;
+  }
+
+  .editors-subtitle {
+    font-size: 9px;
+    margin-bottom: 18px;
+  }
+
+  .editors-grid {
+    grid-template-columns: minmax(0, 300px);
+    gap: 16px;
+    margin-bottom: 25px;
+  }
+
+  .news-card {
+    padding: 9px;
+    border-width: 1px;
+  }
+
+  .news-photo {
+    height: 145px;
+    margin-bottom: 10px;
+  }
+
+  .news-heading {
+    font-size: 14px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .news-text {
+    font-size: 8px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  .news-footer {
+    padding-top: 8px;
+    gap: 6px;
+  }
+
+  .news-tags {
+    gap: 3px;
+  }
+
+  .news-tag {
+    padding: 3px 5px;
+    font-size: 7px;
+  }
+
+  .news-date {
+    font-size: 7px;
+    white-space: normal;
+    text-align: right;
+  }
+
+  .editors-bottom {
+    margin-top: 20px;
+  }
+
+  .editors-btn {
+    padding: 10px 22px;
+    font-size: 8px;
+  }
+
+  .footer {
+    padding: 18px 10px 16px;
+  }
+
+  .footer-inner {
+    max-width: 360px;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.1fr 0.8fr 0.95fr;
+    align-items: start;
+    gap: 8px;
+    padding-bottom: 12px;
+  }
+
+  .footer-brand {
+    max-width: none;
+  }
+
+  .footer-logo {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 8px;
+  }
+
+  .footer-desc {
+    margin-top: 2px;
+    font-size: 7px;
+    line-height: 1.35;
+  }
+
+  .footer-links {
+    gap: 7px;
+  }
+
+  .footer-link {
+    font-size: 7px;
+    line-height: 1.25;
+  }
+
+  .footer-platforms-title {
+    font-size: 7px;
+    margin-bottom: 8px;
+  }
+
+  .footer-platforms-list {
+    gap: 7px;
+  }
+
+  .footer-platform {
+    gap: 3px;
+    font-size: 7px;
+    line-height: 1.2;
+  }
+
+  .footer-platform .mini-badge-icon {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* Исправление мобильного меню: выпадающая навигация привязана к шапке,
+   а сама шапка находится выше первого экрана на обеих страницах. */
+@media (max-width: 600px) {
+  .header {
+    position: relative;
+    z-index: 100;
+  }
+
+  .header-inner {
+    position: relative;
+  }
+
+  .menu-toggle-label {
+    position: relative;
+    z-index: 102;
+    cursor: pointer;
+  }
+
+  .nav {
+    top: calc(100% + 6px);
+    z-index: 101;
+  }
 }
