@@ -1,653 +1,815 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
+<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Портфолио исполнителя KaiAngel</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body id="main">
-
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Портфолио исполнителя KaiAngel
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body id="main">
   <header class="header">
-    <div class="header-inner">
-      <a href="index.html" class="logo">
-        <img src="img/kaiangel-logo.svg" alt="Kai Angel">
-      </a>
-      <button type="button" class="search-btn" aria-label="Поиск">
-        <img src="img/lupa.svg" alt="">
-      </button>
-      <input type="checkbox" class="menu-toggle" id="mobile-menu-toggle" aria-label="Открыть меню">
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="index.html" class="nav-link nav-link-active">Главная</a>
-        <a href="about.html" class="nav-link">О Kai Angel</a>
-        <a href="news.html" class="nav-link">Инфоповоды</a>
-        <a href="biography.html" class="nav-link">Биография</a>
-      </nav>
-      <div class="header-actions">
-        <button type="button" class="text-btn">Личный профиль</button>
-        <button type="button" class="text-btn">Выйти</button>
-        <button type="button" class="theme-btn" aria-label="Переключить тему">
-          <span class="theme-circle"></span>
-        </button>
-      </div>
-      <label class="menu-toggle-label" for="mobile-menu-toggle" aria-label="Открыть меню">
-        <span></span>
-      </label>
+   <div class="header-inner">
+    <a class="logo" href="index.html">
+     <img alt="Kai Angel" src="img/kaiangel-logo.svg"/>
+    </a>
+    <button aria-label="Поиск" class="search-btn" type="button">
+     <img alt="" src="img/lupa.svg"/>
+    </button>
+    <input aria-label="Открыть меню" class="menu-toggle" id="mobile-menu-toggle" type="checkbox"/>
+    <nav aria-label="Основная навигация" class="nav">
+     <a class="nav-link nav-link-active" href="index.html">
+      Главная
+     </a>
+     <a class="nav-link" href="about.html">
+      О Kai Angel
+     </a>
+     <a class="nav-link" href="news.html">
+      Инфоповоды
+     </a>
+     <a class="nav-link" href="biography.html">
+      Биография
+     </a>
+    </nav>
+    <div class="header-actions">
+     <button class="text-btn" type="button">
+      Личный профиль
+     </button>
+     <button class="text-btn" type="button">
+      Выйти
+     </button>
+     <button aria-label="Переключить тему" class="theme-btn" type="button">
+      <span class="theme-circle">
+      </span>
+     </button>
     </div>
+    <label aria-label="Открыть меню" class="menu-toggle-label" for="mobile-menu-toggle">
+     <span>
+     </span>
+    </label>
+   </div>
   </header>
-
   <section class="hero" id="about">
-    <div class="hero-inner">
-      <img class="decor-left" src="img/decor-left.svg" alt="">
-      <img class="decor-right" src="img/decor-right.svg" alt="">
-      <h1 class="hero-title">
-        <span class="title-dark">Портфолио исполнителя</span>
-        <span class="title-accent">KaiAngel</span>
-      </h1>
-
-      <p class="hero-subtitle">
-        Музыка, визуал и история творческого пути Kai Angel.
-      </p>
-
-      <a href="about.html" class="hero-btn">Узнать больше</a>
-    </div>
-
-    <div class="releases-row">
-      <a class="release-card" href="album.html" aria-label="Открыть карточку альбома: shh">
-        <img class="release-cover" src="img/Shh2.png" alt="shh">
-        <div class="release-top">
-          <h3 class="release-title">shh</h3>
-          <div class="release-platforms">
-            <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-            <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-          </div>
-        </div>
-      </a>
-
-      <a class="release-card" href="album.html" aria-label="Открыть карточку альбома: damage">
-        <img class="release-cover" src="img/damage.png" alt="damage">
-        <div class="release-top">
-          <h3 class="release-title">damage</h3>
-          <div class="release-platforms">
-            <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-            <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-          </div>
-        </div>
-      </a>
-
-      <a class="release-card" href="album.html" aria-label="Открыть карточку альбома: Angel may cry 2">
-        <img class="release-cover" src="img/angelMayCry2.png" alt="Angel may cry">
-        <div class="release-top">
-          <h3 class="release-title">Angel may cry 2</h3>
-          <div class="release-platforms">
-            <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-            <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-          </div>
-        </div>
-      </a>
-
-      <a class="release-card" href="album.html" aria-label="Открыть карточку альбома: Тяжелый металл">
-        <img class="release-cover" src="img/Metal.png" alt="Тяжелый металл">
-        <div class="release-top">
-          <h3 class="release-title">Тяжелый металл</h3>
-          <div class="release-platforms">
-            <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-            <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-          </div>
-        </div>
-      </a>
-
-      <a class="release-card" href="album.html" aria-label="Открыть карточку альбома: shh!">
-        <img class="release-cover" src="img/Shh.png" alt="shh">
-        <div class="release-top">
-          <h3 class="release-title">shh!</h3>
-          <div class="release-platforms">
-            <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-            <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-          </div>
-        </div>
-      </a>
-    </div>
-
-    <div class="slider-controls">
-      <button type="button" class="arrow-btn" aria-label="Назад">←</button>
-      <button type="button" class="arrow-btn" aria-label="Вперёд">→</button>
-    </div>
-
-    <div class="platforms-bar">
-      <span class="platforms-label">Выпускается на:</span>
-
-      <div class="platforms-list">
-        <span class="platform-item"><img src="img/apple-music.svg" alt="">Apple Music</span>
-        <span class="platform-item"><img src="img/vk-music.svg" alt="">VK Музыка</span>
-        <span class="platform-item"><img src="img/yandex-music.svg" alt="">Яндекс Музыка</span>
+   <div class="hero-inner">
+    <img alt="" class="decor-left" src="img/decor-left.svg"/>
+    <img alt="" class="decor-right" src="img/decor-right.svg"/>
+    <h1 class="hero-title">
+     <span class="title-dark">
+      Портфолио исполнителя
+     </span>
+     <span class="title-accent">
+      KaiAngel
+     </span>
+    </h1>
+    <p class="hero-subtitle">
+     Музыка, визуал и история творческого пути Kai Angel.
+    </p>
+    <a class="hero-btn" href="about.html">
+     Узнать больше
+    </a>
+   </div>
+   <div class="releases-row">
+    <a aria-label="Открыть карточку альбома: shh" class="release-card" href="album.html">
+     <img alt="shh" class="release-cover" src="img/Shh2.png"/>
+     <div class="release-top">
+      <h3 class="release-title">
+       shh
+      </h3>
+      <div class="release-platforms">
+       <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+       <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
       </div>
+     </div>
+    </a>
+    <a aria-label="Открыть карточку альбома: damage" class="release-card" href="album.html">
+     <img alt="damage" class="release-cover" src="img/damage.png"/>
+     <div class="release-top">
+      <h3 class="release-title">
+       damage
+      </h3>
+      <div class="release-platforms">
+       <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+       <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+      </div>
+     </div>
+    </a>
+    <a aria-label="Открыть карточку альбома: Angel may cry 2" class="release-card" href="album.html">
+     <img alt="Angel may cry" class="release-cover" src="img/angelMayCry2.png"/>
+     <div class="release-top">
+      <h3 class="release-title">
+       Angel may cry 2
+      </h3>
+      <div class="release-platforms">
+       <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+       <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+      </div>
+     </div>
+    </a>
+    <a aria-label="Открыть карточку альбома: Тяжелый металл" class="release-card" href="album.html">
+     <img alt="Тяжелый металл" class="release-cover" src="img/Metal.png"/>
+     <div class="release-top">
+      <h3 class="release-title">
+       Тяжелый металл
+      </h3>
+      <div class="release-platforms">
+       <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+       <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+      </div>
+     </div>
+    </a>
+    <a aria-label="Открыть карточку альбома: shh!" class="release-card" href="album.html">
+     <img alt="shh" class="release-cover" src="img/Shh.png"/>
+     <div class="release-top">
+      <h3 class="release-title">
+       shh!
+      </h3>
+      <div class="release-platforms">
+       <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+       <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+      </div>
+     </div>
+    </a>
+   </div>
+   <div class="slider-controls">
+    <button aria-label="Назад" class="arrow-btn" type="button">
+     ←
+    </button>
+    <button aria-label="Вперёд" class="arrow-btn" type="button">
+     →
+    </button>
+   </div>
+   <div class="platforms-bar">
+    <span class="platforms-label">
+     Выпускается на:
+    </span>
+    <div class="platforms-list">
+     <span class="platform-item">
+      <img alt="" src="img/apple-music.svg"/>
+      Apple Music
+     </span>
+     <span class="platform-item">
+      <img alt="" src="img/vk-music.svg"/>
+      VK Музыка
+     </span>
+     <span class="platform-item">
+      <img alt="" src="img/yandex-music.svg"/>
+      Яндекс Музыка
+     </span>
     </div>
+   </div>
   </section>
-
   <section class="top-tracks">
-  <img class="top-tracks-bg" src="img/topTracksBg.png" alt="">
-  
-  <div class="top-tracks-inner">
+   <img alt="" class="top-tracks-bg" src="img/topTracksBg.png"/>
+   <div class="top-tracks-inner">
     <h2 class="top-tracks-title">
-      Самые популярные треки за месяц
+     Самые популярные треки за месяц
     </h2>
-    <p class="top-tracks-subtitle">По прослушиваниям</p>
-    
+    <p class="top-tracks-subtitle">
+     По прослушиваниям
+    </p>
     <div class="tracks-grid">
-      <img class="top-tracks-stripes" src="img/decorTrack.svg" alt="">
-      <article class="track-card">
-        <div class="track-left">
-          <div class="track-cover">
-            <img src="img/Shh2.png" alt="andy warhol">
-            <div class="track-badges">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
+     <img alt="" class="top-tracks-stripes" src="img/decorTrack.svg"/>
+     <article class="track-card">
+      <div class="track-left">
+       <div class="track-cover">
+        <img alt="andy warhol" src="img/Shh2.png"/>
+        <div class="track-badges">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
         </div>
-
-        <div class="track-info">
-          <div class="track-num">1.</div>
-          <h3 class="track-name">andy warhol</h3>
-          <p class="track-album">Альбом “Shh..”</p>
+       </div>
+      </div>
+      <div class="track-info">
+       <div class="track-num">
+        1.
+       </div>
+       <h3 class="track-name">
+        andy warhol
+       </h3>
+       <p class="track-album">
+        Альбом “Shh..”
+       </p>
+      </div>
+      <div class="track-meta">
+       <div class="track-tags">
+        <span class="lang-tag">
+         Английский
+        </span>
+        <span class="lang-tag">
+         Русский
+        </span>
+       </div>
+       <span class="track-date">
+        дата выхода:
+        <strong class="date-accent">
+         04.09.26
+        </strong>
+       </span>
+      </div>
+     </article>
+     <article class="track-card">
+      <div class="track-left">
+       <div class="track-cover">
+        <img alt="Ринопластика" src="img/Metal.png"/>
+        <div class="track-badges">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
         </div>
-
-        <div class="track-meta">
-          <div class="track-tags">
-            <span class="lang-tag">Английский</span>
-            <span class="lang-tag">Русский</span>
-          </div>
-          <span class="track-date">
-            дата выхода: <strong class="date-accent">04.09.26</strong>
-          </span>
+       </div>
+      </div>
+      <div class="track-info">
+       <div class="track-num">
+        4.
+       </div>
+       <h3 class="track-name">
+        Ринопластика
+       </h3>
+       <p class="track-album">
+        Альбом “Heavy Metal 2”
+       </p>
+      </div>
+      <div class="track-meta">
+       <div class="track-tags">
+        <span class="lang-tag">
+         Русский
+        </span>
+       </div>
+       <span class="track-date">
+        дата выхода:
+        <strong class="date-accent">
+         04.09.26
+        </strong>
+       </span>
+      </div>
+     </article>
+     <article class="track-card">
+      <div class="track-left">
+       <div class="track-cover">
+        <img alt="BABYLON" src="img/Shh2.png"/>
+        <div class="track-badges">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
         </div>
-      </article>
-
-      <article class="track-card">
-        <div class="track-left">
-          <div class="track-cover">
-            <img src="img/Metal.png" alt="Ринопластика">
-            <div class="track-badges">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
+       </div>
+      </div>
+      <div class="track-info">
+       <div class="track-num">
+        2.
+       </div>
+       <h3 class="track-name">
+        BABYLON
+       </h3>
+       <p class="track-album">
+        Альбом “Shh..”
+       </p>
+      </div>
+      <div class="track-meta">
+       <div class="track-tags">
+        <span class="lang-tag">
+         Английский
+        </span>
+        <span class="lang-tag">
+         Русский
+        </span>
+       </div>
+       <span class="track-date">
+        дата выхода:
+        <strong class="date-accent">
+         04.09.26
+        </strong>
+       </span>
+      </div>
+     </article>
+     <article class="track-card">
+      <div class="track-left">
+       <div class="track-cover">
+        <img alt="JUMP" src="img/angelMayCry.png"/>
+        <div class="track-badges">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
         </div>
-
-        <div class="track-info">
-          <div class="track-num">4.</div>
-          <h3 class="track-name">Ринопластика</h3>
-          <p class="track-album">Альбом “Heavy Metal 2”</p>
+       </div>
+      </div>
+      <div class="track-info">
+       <div class="track-num">
+        5.
+       </div>
+       <h3 class="track-name">
+        JUMP
+       </h3>
+       <p class="track-album">
+        Альбом “ANGEL MAY CRY”
+       </p>
+      </div>
+      <div class="track-meta">
+       <div class="track-tags">
+        <span class="lang-tag">
+         Английский
+        </span>
+        <span class="lang-tag">
+         Русский
+        </span>
+       </div>
+       <span class="track-date">
+        дата выхода:
+        <strong class="date-accent">
+         04.09.26
+        </strong>
+       </span>
+      </div>
+     </article>
+     <article class="track-card">
+      <div class="track-left">
+       <div class="track-cover">
+        <img alt="LIPSTICK" src="img/Metal.png"/>
+        <div class="track-badges">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
         </div>
-
-        <div class="track-meta">
-          <div class="track-tags">
-            <span class="lang-tag">Русский</span>
-          </div>
-          <span class="track-date">
-            дата выхода: <strong class="date-accent">04.09.26</strong>
-          </span>
+       </div>
+      </div>
+      <div class="track-info">
+       <div class="track-num">
+        3.
+       </div>
+       <h3 class="track-name">
+        LIPSTICK
+       </h3>
+       <p class="track-album">
+        Альбом “Heavy Metal 2”
+       </p>
+      </div>
+      <div class="track-meta">
+       <div class="track-tags">
+        <span class="lang-tag">
+         Русский
+        </span>
+       </div>
+       <span class="track-date">
+        дата выхода:
+        <strong class="date-accent">
+         04.09.26
+        </strong>
+       </span>
+      </div>
+     </article>
+     <article class="track-card">
+      <div class="track-left">
+       <div class="track-cover">
+        <img alt="Limousine Music" src="img/limousineMusic.png"/>
+        <div class="track-badges">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
         </div>
-      </article>
-
-      <article class="track-card">
-        <div class="track-left">
-          <div class="track-cover">
-            <img src="img/Shh2.png" alt="BABYLON">
-            <div class="track-badges">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
-        </div>
-
-        <div class="track-info">
-          <div class="track-num">2.</div>
-          <h3 class="track-name">BABYLON</h3>
-          <p class="track-album">Альбом “Shh..”</p>
-        </div>
-
-        <div class="track-meta">
-          <div class="track-tags">
-            <span class="lang-tag">Английский</span>
-            <span class="lang-tag">Русский</span>
-          </div>
-          <span class="track-date">
-            дата выхода: <strong class="date-accent">04.09.26</strong>
-          </span>
-        </div>
-      </article>
-
-      <article class="track-card">
-        <div class="track-left">
-          <div class="track-cover">
-            <img src="img/angelMayCry.png" alt="JUMP">
-            <div class="track-badges">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
-        </div>
-
-        <div class="track-info">
-          <div class="track-num">5.</div>
-          <h3 class="track-name">JUMP</h3>
-          <p class="track-album">Альбом “ANGEL MAY CRY”</p>
-        </div>
-
-        <div class="track-meta">
-          <div class="track-tags">
-            <span class="lang-tag">Английский</span>
-            <span class="lang-tag">Русский</span>
-          </div>
-          <span class="track-date">
-            дата выхода: <strong class="date-accent">04.09.26</strong>
-          </span>
-        </div>
-      </article>
-
-      <article class="track-card">
-        <div class="track-left">
-          <div class="track-cover">
-            <img src="img/Metal.png" alt="LIPSTICK">
-            <div class="track-badges">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
-        </div>
-
-        <div class="track-info">
-          <div class="track-num">3.</div>
-          <h3 class="track-name">LIPSTICK</h3>
-          <p class="track-album">Альбом “Heavy Metal 2”</p>
-        </div>
-
-        <div class="track-meta">
-          <div class="track-tags">
-            <span class="lang-tag">Русский</span>
-          </div>
-          <span class="track-date">
-            дата выхода: <strong class="date-accent">04.09.26</strong>
-          </span>
-        </div>
-      </article>
-
-      <article class="track-card">
-        <div class="track-left">
-          <div class="track-cover">
-            <img src="img/limousineMusic.png" alt="Limousine Music">
-            <div class="track-badges">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
-        </div>
-
-        <div class="track-info">
-          <div class="track-num">6.</div>
-          <h3 class="track-name">Limousine Music</h3>
-          <p class="track-album">EP - мини-альбом (1 трек)</p>
-        </div>
-
-        <div class="track-meta">
-          <div class="track-tags">
-            <span class="lang-tag">Английский</span>
-            <span class="lang-tag">Русский</span>
-          </div>
-          <span class="track-date">
-            дата выхода: <strong class="date-accent">04.09.26</strong>
-          </span>
-        </div>
-      </article>
+       </div>
+      </div>
+      <div class="track-info">
+       <div class="track-num">
+        6.
+       </div>
+       <h3 class="track-name">
+        Limousine Music
+       </h3>
+       <p class="track-album">
+        EP - мини-альбом (1 трек)
+       </p>
+      </div>
+      <div class="track-meta">
+       <div class="track-tags">
+        <span class="lang-tag">
+         Английский
+        </span>
+        <span class="lang-tag">
+         Русский
+        </span>
+       </div>
+       <span class="track-date">
+        дата выхода:
+        <strong class="date-accent">
+         04.09.26
+        </strong>
+       </span>
+      </div>
+     </article>
     </div>
-
     <div class="top-tracks-footer">
-      <a href="#" class="tracks-more-btn">Найти песни на Яндекс</a>
+     <a class="tracks-more-btn" href="#">
+      Найти песни на Яндекс
+     </a>
     </div>
-  </div>
+   </div>
   </section>
-
   <section class="industry-impact">
-  <div class="impact-inner">
+   <div class="impact-inner">
     <h2 class="impact-title">
-      <img class="impact-decor" src="img/decorVklad.svg" alt="">
-      Вклад в российскую индустрию музыки
+     <img alt="" class="impact-decor" src="img/decorVklad.svg"/>
+     Вклад в российскую индустрию музыки
     </h2>
-
     <div class="impact-grid">
-      <article class="impact-card">
-        <div class="impact-icon">
-          <img src="img/viperLogo.png" alt="Viperr">
-        </div>
-        <h3 class="impact-heading impact-heading-accent">
-          Создал дуэт Viperr и движение «вайперов»
-        </h3>
-        <p class="impact-text">
-          Вместе с 9mice дуэт Viperr основал Kai Angel. Их музыка и эстетика сформировали движение «вайперов» — голос поколения зумеров и одно из главных явлений современной российской сцены.
-        </p>
-      </article>
-
-      <article class="impact-card">
-        <div class="impact-icon">
-          <img src="img/russhanRage.png" alt="">
-        </div>
-        <h3 class="impact-heading">
-          Привнёс звучание «русского рейджа»
-        </h3>
-        <p class="impact-text">
-          Альбом Heavy Metal (2023) дуэта Viperr познакомил российскую аудиторию с тем, как должен звучать «русский рейдж», вдохновлённый западным лейблом Opium.
-        </p>
-      </article>
-
-      <article class="impact-card">
-        <div class="impact-icon">
-          <img src="img/genius.png" alt="Genius">
-        </div>
-        <h3 class="impact-heading impact-heading-accent">
-          Выход за пределы русскоязычной сцены
-        </h3>
-        <p class="impact-text">
-          Влияние Kai Angel вышло за пределы России: музыку Viperr слушают за рубежом, подростки от Владивостока до Лондона снимают видео в TikTok, а альбом Heavy Metal 2 (2024) лидировал в мировом чарте Genius.
-        </p>
-      </article>
-
-      <article class="impact-card">
-        <div class="impact-icon">
-          <img src="img/erd.png" alt="ERD">
-        </div>
-        <h3 class="impact-heading">
-          Повлиял на молодёжную моду и стиль
-        </h3>
-        <p class="impact-text">
-          Музыка Kai Angel стала саундтреком зумеров в Rick Owens, Vetements и Balenciaga. Он связан с фэшн-индустрией: снимался у Гоши Рубчинского и отсылает к Enfants Riches Déprimés.
-        </p>
-      </article>
-
-      <article class="impact-card">
-        <div class="impact-icon">
-          <img src="img/way.png" alt="">
-        </div>
-        <h3 class="impact-heading impact-heading-accent">
-          Прошёл путь от клипмейкера до артиста
-        </h3>
-        <p class="impact-text">
-          До сольной карьеры Ицков был клипмейкером — снимал для Boulevard Depo и Saluki («Кащенко», «Дорогая грусть»). Этот опыт сформировал его эстетику и помог создавать узнаваемые образы для своих проектов.
-        </p>
-      </article>
-
-      <article class="impact-card">
-        <div class="impact-icon">
-          <img src="img/soundcloud.png" alt="SoundCloud">
-        </div>
-        <h3 class="impact-heading">
-          Воспитал волну последователей
-        </h3>
-        <p class="impact-text">
-          Влияние Kai Angel видно и по числу новых артистов «по его лекалам»: на SoundCloud многие копируют звук Viperr. С 9mice он создал настолько узнаваемый саунд, что тот стал отдельным поджанром.
-        </p>
-      </article>
-    </div>
-
-    <div class="impact-footer">
-      <a href="#" class="impact-btn">Подробнее</a>
-    </div>
-  </div>
-  </section>
-
-  <section class="opinions-section">
-  <div class="opinions-inner">
-    <div class="opinions-header">
-      <img class="opinions-rays" src="img/decorMnenie.svg" alt="">
-
-      <h2 class="opinions-title">Мнение об артисте</h2>
-      <p class="opinions-subtitle">
-        Совокупность оценок критиков и отзывов слушателей:
-        о художественной позиции Kai Angel и эволюции его творчества
+     <article class="impact-card">
+      <div class="impact-icon">
+       <img alt="Viperr" src="img/viperLogo.png"/>
+      </div>
+      <h3 class="impact-heading impact-heading-accent">
+       Создал дуэт Viperr и движение «вайперов»
+      </h3>
+      <p class="impact-text">
+       Вместе с 9mice дуэт Viperr основал Kai Angel. Их музыка и эстетика сформировали движение «вайперов» — голос поколения зумеров и одно из главных явлений современной российской сцены.
       </p>
+     </article>
+     <article class="impact-card">
+      <div class="impact-icon">
+       <img alt="" src="img/russhanRage.png"/>
+      </div>
+      <h3 class="impact-heading">
+       Привнёс звучание «русского рейджа»
+      </h3>
+      <p class="impact-text">
+       Альбом Heavy Metal (2023) дуэта Viperr познакомил российскую аудиторию с тем, как должен звучать «русский рейдж», вдохновлённый западным лейблом Opium.
+      </p>
+     </article>
+     <article class="impact-card">
+      <div class="impact-icon">
+       <img alt="Genius" src="img/genius.png"/>
+      </div>
+      <h3 class="impact-heading impact-heading-accent">
+       Выход за пределы русскоязычной сцены
+      </h3>
+      <p class="impact-text">
+       Влияние Kai Angel вышло за пределы России: музыку Viperr слушают за рубежом, подростки от Владивостока до Лондона снимают видео в TikTok, а альбом Heavy Metal 2 (2024) лидировал в мировом чарте Genius.
+      </p>
+     </article>
+     <article class="impact-card">
+      <div class="impact-icon">
+       <img alt="ERD" src="img/erd.png"/>
+      </div>
+      <h3 class="impact-heading">
+       Повлиял на молодёжную моду и стиль
+      </h3>
+      <p class="impact-text">
+       Музыка Kai Angel стала саундтреком зумеров в Rick Owens, Vetements и Balenciaga. Он связан с фэшн-индустрией: снимался у Гоши Рубчинского и отсылает к Enfants Riches Déprimés.
+      </p>
+     </article>
+     <article class="impact-card">
+      <div class="impact-icon">
+       <img alt="" src="img/way.png"/>
+      </div>
+      <h3 class="impact-heading impact-heading-accent">
+       Прошёл путь от клипмейкера до артиста
+      </h3>
+      <p class="impact-text">
+       До сольной карьеры Ицков был клипмейкером — снимал для Boulevard Depo и Saluki («Кащенко», «Дорогая грусть»). Этот опыт сформировал его эстетику и помог создавать узнаваемые образы для своих проектов.
+      </p>
+     </article>
+     <article class="impact-card">
+      <div class="impact-icon">
+       <img alt="SoundCloud" src="img/soundcloud.png"/>
+      </div>
+      <h3 class="impact-heading">
+       Воспитал волну последователей
+      </h3>
+      <p class="impact-text">
+       Влияние Kai Angel видно и по числу новых артистов «по его лекалам»: на SoundCloud многие копируют звук Viperr. С 9mice он создал настолько узнаваемый саунд, что тот стал отдельным поджанром.
+      </p>
+     </article>
     </div>
-
+    <div class="impact-footer">
+     <a class="impact-btn" href="#">
+      Подробнее
+     </a>
+    </div>
+   </div>
+  </section>
+  <section class="opinions-section">
+   <div class="opinions-inner">
+    <div class="opinions-header">
+     <img alt="" class="opinions-rays" src="img/decorMnenie.svg"/>
+     <h2 class="opinions-title">
+      Мнение об артисте
+     </h2>
+     <p class="opinions-subtitle">
+      Совокупность оценок критиков и отзывов слушателей:
+        о художественной позиции Kai Angel и эволюции его творчества
+     </p>
+    </div>
     <div class="opinions-track">
-      <article class="opinion-card">
-        <div class="opinion-quote">“</div>
-        <p class="opinion-text">
-          Критики отмечают переход от «шоковой терапии» ранних работ к более тихому и грустному звучанию после ухода из Viperr 9mice .
-        </p>
-        <div class="opinion-author">
-          <img class="opinion-avatar" src="img/ico.png" alt="Максим Плиговка">
-          <span class="opinion-name">Максим Плиговка</span>
-        </div>
-      </article>
-
-      <article class="opinion-card">
-        <div class="opinion-quote">“</div>
-        <p class="opinion-text">
-          The Flow указывает: переход на английский и отход от rage-бита принесли артисту крупные площадки и миллионы прослушиваний .
-        </p>
-        <div class="opinion-author">
-          <img class="opinion-avatar" src="img/ico.png" alt="Максим Плиговка">
-          <span class="opinion-name">Максим Плиговка</span>
-        </div>
-      </article>
-
-      <article class="opinion-card">
-        <div class="opinion-quote">“</div>
-        <p class="opinion-text">
-          Мнение слушателей о треках: «скучно». «Очень слабо». Самой частой похвалой стала доброжелательность.
-        </p>
-        <div class="opinion-author">
-          <img class="opinion-avatar" src="img/ico.png" alt="Максим Плиговка">
-          <span class="opinion-name">Максим Плиговка</span>
-        </div>
-      </article>
+     <article class="opinion-card">
+      <div class="opinion-quote">
+       “
+      </div>
+      <p class="opinion-text">
+       Критики отмечают переход от «шоковой терапии» ранних работ к более тихому и грустному звучанию после ухода из Viperr 9mice .
+      </p>
+      <div class="opinion-author">
+       <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png"/>
+       <span class="opinion-name">
+        Максим Плиговка
+       </span>
+      </div>
+     </article>
+     <article class="opinion-card">
+      <div class="opinion-quote">
+       “
+      </div>
+      <p class="opinion-text">
+       The Flow указывает: переход на английский и отход от rage-бита принесли артисту крупные площадки и миллионы прослушиваний .
+      </p>
+      <div class="opinion-author">
+       <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png"/>
+       <span class="opinion-name">
+        Максим Плиговка
+       </span>
+      </div>
+     </article>
+     <article class="opinion-card">
+      <div class="opinion-quote">
+       “
+      </div>
+      <p class="opinion-text">
+       Мнение слушателей о треках: «скучно». «Очень слабо». Самой частой похвалой стала доброжелательность.
+      </p>
+      <div class="opinion-author">
+       <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png"/>
+       <span class="opinion-name">
+        Максим Плиговка
+       </span>
+      </div>
+     </article>
     </div>
-
     <div class="opinions-controls">
-      <button type="button" class="circle-arrow-btn" aria-label="Предыдущий отзыв">
-        <img class="opinion-arrow-icon" src="img/Stroke 3.svg" alt="">
-      </button>
-      <button type="button" class="circle-arrow-btn circle-arrow-accent" aria-label="Следующий отзыв">
-        <img class="opinion-arrow-icon opinion-arrow-next" src="img/Stroke 3.svg" alt="">
-      </button>
+     <button aria-label="Предыдущий отзыв" class="circle-arrow-btn" type="button">
+      <img alt="" class="opinion-arrow-icon" src="img/Stroke 3.svg"/>
+     </button>
+     <button aria-label="Следующий отзыв" class="circle-arrow-btn circle-arrow-accent" type="button">
+      <img alt="" class="opinion-arrow-icon opinion-arrow-next" src="img/Stroke 3.svg"/>
+     </button>
     </div>
-  </div>
+   </div>
   </section>
-
   <section class="concerts-section">
-  <img class="concerts-top-loop" src="img/concertTopLoop.svg" alt="">
-
-  <div class="concerts-inner">
+   <img alt="" class="concerts-top-loop" src="img/concertTopLoop.svg"/>
+   <div class="concerts-inner">
     <h2 class="concerts-title">
-      <img class="concerts-rays" src="img/rays.svg" alt="">
-      Ближайшие концерты
+     <img alt="" class="concerts-rays" src="img/rays.svg"/>
+     Ближайшие концерты
     </h2>
-
     <div class="concerts-grid">
-      <img class="concerts-starburst" src="img/star.svg" alt="">
-      <img class="concerts-scribble" src="img/scribble.svg" alt="">
-      <article class="concert-card">
-        <div class="concert-photo">
-          <img src="img/concert3.png" alt="Концерт в Москве 20 декабря">
-        </div>
-
-        <div class="concert-body">
-          <div class="concert-info-label">Информация:</div>
-          <ul class="concert-details">
-            <li><strong>Москва</strong></li>
-            <li>20 декабря 18:00</li>
-            <li>МТС Live Холл</li>
-            <li>16+</li>
-          </ul>
-
-          <div class="concert-bottom">
-            <a href="#" class="concert-btn">Купить</a>
-            <span class="concert-price">от 3879₽</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="concert-card concert-card-featured">
-        <div class="concert-photo">
-          <img src="img/concert1.png" alt="Концерт в Москве 19 декабря">
-        </div>
-
-        <div class="concert-body">
-          <div class="concert-info-label">Информация:</div>
-          <ul class="concert-details">
-            <li><strong>Москва</strong></li>
-            <li>19 декабря 18:00</li>
-            <li>МТС Live Холл</li>
-            <li>16+</li>
-          </ul>
-
-          <div class="concert-bottom">
-            <a href="#" class="concert-btn">Купить</a>
-            <span class="concert-price">от 4359₽</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="concert-card">
-        <div class="concert-photo">
-          <img src="img/concert2.png" alt="Концерт в Санкт-Петербурге 13 декабря">
-        </div>
-
-        <div class="concert-body">
-          <div class="concert-info-label">Информация:</div>
-          <ul class="concert-details">
-            <li><strong>Санкт-Петербург</strong></li>
-            <li>13 декабря в 18:00</li>
-            <li>А2</li>
-            <li>16+</li>
-          </ul>
-
-          <div class="concert-bottom">
-            <a href="#" class="concert-btn">Купить</a>
-            <span class="concert-price">от 5799₽</span>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-  </section>
-
-  <section class="editors-section">
-  <img class="editors-top-loop" src="img/concertTopLoop.svg" alt="">
-
-  <div class="editors-inner">
-    <h2 class="editors-title">
-      Редакторы рекомендуют
-    </h2>
-    <p class="editors-subtitle">Самые свежие новости</p>
-
-    <div class="editors-grid">
-      <img class="editors-star" src="img/star2.svg" alt="">
-      <img class="editors-wave" src="img/wave.svg" alt="">
-      <article class="news-card">
-        <div class="news-photo">
-          <img src="img/info1.png" alt="Тёплые руки для особенных детей">
-        </div>
-
-        <h3 class="news-heading">
-          Тёплые руки для особенных детей
-        </h3>
-
-        <p class="news-text">
-          Благотворительный фонд «Аннушка» — это проект, созданный семьей, которая на собственном опыте знает, что такое редкие генетические заболевания и борьба за здоровье ребенка.
-        </p>
-
-        <div class="news-footer">
-          <div class="news-tags">
-            <span class="news-tag">2026</span>
-            <span class="news-tag">Новости</span>
-          </div>
-          <time class="news-date" datetime="2026-11-04">Ноябрь 4, 2026</time>
-        </div>
-      </article>
-
-      <article class="news-card">
-        <div class="news-photo">
-          <img src="img/info2.png" alt="Сольные эксперименты и громкие союзы Kai Angel">
-        </div>
-
-        <h3 class="news-heading">
-          Сольные эксперименты и громкие союзы Kai Angel
-        </h3>
-
-        <p class="news-text">
-          Это баланс между мрачными сольными экспериментами (God System, Angel May Cry) и взрывными релизами проекта Viperr, которые задают тренды всей новой школе.
-        </p>
-
-        <div class="news-footer">
-          <div class="news-tags">
-            <span class="news-tag">2022</span>
-            <span class="news-tag">Новости</span>
-            <span class="news-tag">Коллаборации</span>
-          </div>
-          <time class="news-date" datetime="2022-04-08">Апрель 8, 2022</time>
-        </div>
-      </article>
-    </div>
-
-    <div class="editors-bottom">
-      <a href="news.html" class="editors-btn">Смотреть все</a>
-    </div>
-  </div>
-  </section>
-
-  <footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo">
-          <img src="img/kaiangel-logo.svg" alt="KA">
+     <img alt="" class="concerts-starburst" src="img/star.svg"/>
+     <img alt="" class="concerts-scribble" src="img/scribble.svg"/>
+     <article class="concert-card">
+      <div class="concert-photo">
+       <img alt="Концерт в Москве 20 декабря" src="img/concert3.png"/>
+      </div>
+      <div class="concert-body">
+       <div class="concert-info-label">
+        Информация:
+       </div>
+       <ul class="concert-details">
+        <li>
+         <strong>
+          Москва
+         </strong>
+        </li>
+        <li>
+         20 декабря 18:00
+        </li>
+        <li>
+         МТС Live Холл
+        </li>
+        <li>
+         16+
+        </li>
+       </ul>
+       <div class="concert-bottom">
+        <a class="concert-btn" href="#">
+         Купить
         </a>
-        <p class="footer-desc">
-          Музыка, визуал и история творческого пути Kai Angel.
-        </p>
-        <buttom class="footer-brand-btn">
-          Связаться с нами
-        </buttom>
+        <span class="concert-price">
+         от 3879₽
+        </span>
+       </div>
       </div>
-
-      <nav class="footer-nav" aria-label="Навигация в подвале">
-        <ul class="footer-links">
-          <li><a href="index.html#main" class="footer-link footer-link-active">Главная</a></li>
-          <li><a href="about.html" class="footer-link">O Kai Angel</a></li>
-          <li><a href="news.html" class="footer-link">Инфоповоды</a></li>
-          <li><a href="biography.html" class="footer-link">Биография</a></li>
-        </ul>
-      </nav>
-
-      <div class="footer-platforms">
-        <div class="footer-platforms-title">Платформы:</div>
-        <ul class="footer-platforms-list">
-          <li>
-            <a href="#" class="footer-platform">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <span>VK Музыка</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="footer-platform">
-              <img class="mini-badge-icon" src="img/apple-music.svg" alt="">
-              <span>Apple Music</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="footer-platform">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-              <span>Яндекс Музыка</span>
-            </a>
-          </li>
-        </ul>
+     </article>
+     <article class="concert-card concert-card-featured">
+      <div class="concert-photo">
+       <img alt="Концерт в Москве 19 декабря" src="img/concert1.png"/>
       </div>
+      <div class="concert-body">
+       <div class="concert-info-label">
+        Информация:
+       </div>
+       <ul class="concert-details">
+        <li>
+         <strong>
+          Москва
+         </strong>
+        </li>
+        <li>
+         19 декабря 18:00
+        </li>
+        <li>
+         МТС Live Холл
+        </li>
+        <li>
+         16+
+        </li>
+       </ul>
+       <div class="concert-bottom">
+        <a class="concert-btn" href="#">
+         Купить
+        </a>
+        <span class="concert-price">
+         от 4359₽
+        </span>
+       </div>
+      </div>
+     </article>
+     <article class="concert-card">
+      <div class="concert-photo">
+       <img alt="Концерт в Санкт-Петербурге 13 декабря" src="img/concert2.png"/>
+      </div>
+      <div class="concert-body">
+       <div class="concert-info-label">
+        Информация:
+       </div>
+       <ul class="concert-details">
+        <li>
+         <strong>
+          Санкт-Петербург
+         </strong>
+        </li>
+        <li>
+         13 декабря в 18:00
+        </li>
+        <li>
+         А2
+        </li>
+        <li>
+         16+
+        </li>
+       </ul>
+       <div class="concert-bottom">
+        <a class="concert-btn" href="#">
+         Купить
+        </a>
+        <span class="concert-price">
+         от 5799₽
+        </span>
+       </div>
+      </div>
+     </article>
     </div>
-  </div>
+   </div>
+  </section>
+  <section class="editors-section">
+   <img alt="" class="editors-top-loop" src="img/concertTopLoop.svg"/>
+   <div class="editors-inner">
+    <h2 class="editors-title">
+     Редакторы рекомендуют
+    </h2>
+    <p class="editors-subtitle">
+     Самые свежие новости
+    </p>
+    <div class="editors-grid">
+     <img alt="" class="editors-star" src="img/star2.svg"/>
+     <img alt="" class="editors-wave" src="img/wave.svg"/>
+     <article class="news-card">
+      <div class="news-photo">
+       <img alt="Тёплые руки для особенных детей" src="img/info1.png"/>
+      </div>
+      <h3 class="news-heading">
+       Тёплые руки для особенных детей
+      </h3>
+      <p class="news-text">
+       Благотворительный фонд «Аннушка» — это проект, созданный семьей, которая на собственном опыте знает, что такое редкие генетические заболевания и борьба за здоровье ребенка.
+      </p>
+      <div class="news-footer">
+       <div class="news-tags">
+        <span class="news-tag">
+         2026
+        </span>
+        <span class="news-tag">
+         Новости
+        </span>
+       </div>
+       <time class="news-date" datetime="2026-11-04">
+        Ноябрь 4, 2026
+       </time>
+      </div>
+     </article>
+     <article class="news-card">
+      <div class="news-photo">
+       <img alt="Сольные эксперименты и громкие союзы Kai Angel" src="img/info2.png"/>
+      </div>
+      <h3 class="news-heading">
+       Сольные эксперименты и громкие союзы Kai Angel
+      </h3>
+      <p class="news-text">
+       Это баланс между мрачными сольными экспериментами (God System, Angel May Cry) и взрывными релизами проекта Viperr, которые задают тренды всей новой школе.
+      </p>
+      <div class="news-footer">
+       <div class="news-tags">
+        <span class="news-tag">
+         2022
+        </span>
+        <span class="news-tag">
+         Новости
+        </span>
+        <span class="news-tag">
+         Коллаборации
+        </span>
+       </div>
+       <time class="news-date" datetime="2022-04-08">
+        Апрель 8, 2022
+       </time>
+      </div>
+     </article>
+    </div>
+    <div class="editors-bottom">
+     <a class="editors-btn" href="news.html">
+      Смотреть все
+     </a>
+    </div>
+   </div>
+  </section>
+  <footer class="footer">
+   <div class="footer-inner">
+    <div class="footer-top">
+     <div class="footer-brand">
+      <a class="footer-logo" href="index.html">
+       <img alt="KA" src="img/kaiangel-logo.svg"/>
+      </a>
+      <p class="footer-desc">
+       Музыка, визуал и история творческого пути Kai Angel.
+      </p>
+      <button class="footer-brand-btn" type="button">
+       Связаться с нами
+      </button>
+     </div>
+     <nav aria-label="Навигация в подвале" class="footer-nav">
+      <ul class="footer-links">
+       <li>
+        <a class="footer-link footer-link-active" href="index.html#main">
+         Главная
+        </a>
+       </li>
+       <li>
+        <a class="footer-link" href="about.html">
+         O Kai Angel
+        </a>
+       </li>
+       <li>
+        <a class="footer-link" href="news.html">
+         Инфоповоды
+        </a>
+       </li>
+       <li>
+        <a class="footer-link" href="biography.html">
+         Биография
+        </a>
+       </li>
+      </ul>
+     </nav>
+     <div class="footer-platforms">
+      <div class="footer-platforms-title">
+       Платформы:
+      </div>
+      <ul class="footer-platforms-list">
+       <li>
+        <a class="footer-platform" href="#">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <span>
+          VK Музыка
+         </span>
+        </a>
+       </li>
+       <li>
+        <a class="footer-platform" href="#">
+         <img alt="" class="mini-badge-icon" src="img/apple-music.svg"/>
+         <span>
+          Apple Music
+         </span>
+        </a>
+       </li>
+       <li>
+        <a class="footer-platform" href="#">
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+         <span>
+          Яндекс Музыка
+         </span>
+        </a>
+       </li>
+      </ul>
+     </div>
+    </div>
+   </div>
   </footer>
-</body>
+ </body>
 </html>

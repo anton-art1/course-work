@@ -1,373 +1,408 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
+<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>О Kai Angel</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/about.css">
-</head>
-<body>
-
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   О Kai Angel
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="css/about.css" rel="stylesheet"/>
+ </head>
+ <body>
   <div class="top-wrapper">
-    <header class="header">
+   <header class="header">
     <div class="header-inner">
-      <a href="index.html" class="logo">
-        <img src="img/kaiangel-logo.svg" alt="Kai Angel">
+     <a class="logo" href="index.html">
+      <img alt="Kai Angel" src="img/kaiangel-logo.svg"/>
+     </a>
+     <button aria-label="Поиск" class="search-btn" type="button">
+      <img alt="" src="img/lupa.svg"/>
+     </button>
+     <input aria-label="Открыть меню" class="menu-toggle" id="mobile-menu-toggle" type="checkbox"/>
+     <nav aria-label="Основная навигация" class="nav">
+      <a class="nav-link nav-link-active" href="index.html">
+       Главная
       </a>
-      <button type="button" class="search-btn" aria-label="Поиск">
-        <img src="img/lupa.svg" alt="">
+      <a class="nav-link" href="about.html">
+       О Kai Angel
+      </a>
+      <a class="nav-link" href="news.html">
+       Инфоповоды
+      </a>
+      <a class="nav-link" href="biography.html">
+       Биография
+      </a>
+     </nav>
+     <div class="header-actions">
+      <button class="text-btn" type="button">
+       Личный профиль
       </button>
-      <input type="checkbox" class="menu-toggle" id="mobile-menu-toggle" aria-label="Открыть меню">
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="index.html" class="nav-link nav-link-active">Главная</a>
-        <a href="about.html" class="nav-link">О Kai Angel</a>
-        <a href="news.html" class="nav-link">Инфоповоды</a>
-        <a href="biography.html" class="nav-link">Биография</a>
-      </nav>
-      <div class="header-actions">
-        <button type="button" class="text-btn">Личный профиль</button>
-        <button type="button" class="text-btn">Выйти</button>
-        <button type="button" class="theme-btn" aria-label="Переключить тему">
-          <span class="theme-circle"></span>
-        </button>
-      </div>
-          <label class="menu-toggle-label" for="mobile-menu-toggle" aria-label="Открыть меню">
-        <span></span>
-      </label>
-</div>
-    </header>
-
-
-    <section class="about-hero">
-      <img class="decor-left" src="img/decor-left.svg" alt="">
-      <img class="decor-right" src="img/decor-right.svg" alt="">
-      <img class="decor-spiral" src="img/scribble.svg" alt="">
-
-      <div class="about-hero-inner">
-        <h1 class="about-hero-title">
-          <span class="title-dark">О</span>
-          <span class="title-accent">KaiAngel</span>
-        </h1>
-
-        <p class="about-hero-subtitle">
-          Погружение в мир Kai Angel — его музыкальный путь, знаковые релизы и визуальная эстетика. История артиста, чьё творчество объединяет музыку, стиль и собственное видение современной сцены.
-        </p>
-
-        <!-- Три карточки со статистикой на стыке hero и следующей секции -->
-        <div class="stats-grid">
-          <article class="stat-card">
-            <div class="stat-value">
-              <span class="stat-num">190</span><span class="stat-unit">Шт</span>
-            </div>
-            <p class="stat-label">Количество треков</p>
-          </article>
-
-          <article class="stat-card">
-            <div class="stat-value">
-              <span class="stat-num">3.7</span><span class="stat-unit">М</span>
-            </div>
-            <p class="stat-label">
-              Колличество слушателей за месяц
-            </p>
-          </article>
-
-          <article class="stat-card">
-            <div class="stat-value">
-              <span class="stat-num">10</span><span class="stat-unit">Шт</span>
-            </div>
-            <p class="stat-label">Количество альбомов</p>
-          </article>
-        </div>
-      </div>
-    </section>
+      <button class="text-btn" type="button">
+       Выйти
+      </button>
+      <button aria-label="Переключить тему" class="theme-btn" type="button">
+       <span class="theme-circle">
+       </span>
+      </button>
+     </div>
+     <label aria-label="Открыть меню" class="menu-toggle-label" for="mobile-menu-toggle">
+      <span>
+      </span>
+     </label>
+    </div>
+   </header>
+   <section class="about-hero">
+    <img alt="" class="decor-left" src="img/decor-left.svg"/>
+    <img alt="" class="decor-right" src="img/decor-right.svg"/>
+    <img alt="" class="decor-spiral" src="img/scribble.svg"/>
+    <div class="about-hero-inner">
+     <h1 class="about-hero-title">
+      <span class="title-dark">
+       О
+      </span>
+      <span class="title-accent">
+       KaiAngel
+      </span>
+     </h1>
+     <p class="about-hero-subtitle">
+      Погружение в мир Kai Angel — его музыкальный путь, знаковые релизы и визуальная эстетика. История артиста, чьё творчество объединяет музыку, стиль и собственное видение современной сцены.
+     </p>
+     <div class="stats-grid">
+      <article class="stat-card">
+       <div class="stat-value">
+        <span class="stat-num">
+         190
+        </span>
+        <span class="stat-unit">
+         Шт
+        </span>
+       </div>
+       <p class="stat-label">
+        Количество треков
+       </p>
+      </article>
+      <article class="stat-card">
+       <div class="stat-value">
+        <span class="stat-num">
+         3.7
+        </span>
+        <span class="stat-unit">
+         М
+        </span>
+       </div>
+       <p class="stat-label">
+        Колличество слушателей за месяц
+       </p>
+      </article>
+      <article class="stat-card">
+       <div class="stat-value">
+        <span class="stat-num">
+         10
+        </span>
+        <span class="stat-unit">
+         Шт
+        </span>
+       </div>
+       <p class="stat-label">
+        Количество альбомов
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
   </div>
-
   <section class="zavet-section">
-    <div class="zavet-inner">
-      <img class="zavet-spiral" src="img/scribble.svg" alt="">
-
-      <h2 class="zavet-title">
-        <span class="title-accent">ZAVET</span> — до имени Kai Angel
-      </h2>
-
-      <p class="zavet-lead">
-        У творческого пути Kai Angel есть своя предыстория.<br>
-        До того как стать известным под нынешним псевдонимом, исполнитель выпускал музыку под именем <span class="text-accent">ZAVET.</span>
-      </p>
-
-      <!-- Схема ZAVET -> KAI ANGEL -->
-      <div class="era-map">
-        <div class="era-top-row">
-          <div class="era-pill era-pill-dark">ZAVET</div>
-          <div class="era-pill era-pill-light">KAI ANGEL</div>
-        </div>
-
-        <div class="era-grid">
-          <!-- Колонка 1: светлые карточки периода ZAVET -->
-          <div class="era-col era-col-left">
-            <img class="era-line-left" src="img/decor-left.svg" alt="">
-
-            <article class="era-box era-box-light era-box-early">
-              <h3 class="era-box-title">Ранний этап</h3>
-              <p class="era-box-text">
-                Период, когда артист выпускал музыку под псевдонимом ZAVET. С него начинается история, предшествующая появлению имени Kai Angel.
-              </p>
-            </article>
-
-            <article class="era-box era-box-light era-box-works">
-              <h3 class="era-box-title">Ранние работы</h3>
-              <p class="era-box-text">
-                Материалы этого периода помогают познакомиться с ранними релизами и проследить начало музыкальной деятельности артиста.
-              </p>
-            </article>
-          </div>
-
-          <!-- Колонка 2: фото периода ZAVET и карточка «Предыстория» -->
-          <div class="era-col era-col-zavet">
-            <div class="era-photo era-photo-zavet">
-              <img src="img/angelMayCry2.png" alt="ZAVET">
-            </div>
-
-            <article class="era-box era-box-light era-box-prestory">
-              <h3 class="era-box-title">Предыстория</h3>
-              <p class="era-box-text">
-                Период ZAVET представляет раннюю главу истории артиста. Он позволяет рассмотреть его творчество до перехода к другому псевдониму.
-              </p>
-            </article>
-          </div>
-
-          <!-- Колонка 3: фото периода KAI ANGEL и карточка «Предыстория» -->
-          <div class="era-col era-col-kai">
-            <div class="era-photo era-photo-kai">
-              <img src="img/concert3.png" alt="Kai Angel">
-            </div>
-
-            <article class="era-box era-box-light era-box-prestory">
-              <h3 class="era-box-title">Предыстория</h3>
-              <p class="era-box-text">
-                Период ZAVET представляет раннюю главу истории артиста. Он позволяет рассмотреть его творчество до перехода к другому псевдониму.
-              </p>
-            </article>
-          </div>
-
-          <!-- Колонка 4: тёмные карточки периода KAI ANGEL -->
-          <div class="era-col era-col-right">
-            <img class="era-line-right" src="img/decor-right.svg" alt="">
-
-            <article class="era-box era-box-dark era-box-new">
-              <h3 class="era-box-title">Новый этап</h3>
-              <p class="era-box-text">
-                Под именем Kai Angel исполнитель продолжил музыкальную карьеру, сформировав новый этап своей публичной творческой истории.
-              </p>
-            </article>
-
-            <article class="era-box era-box-dark era-box-releases">
-              <h3 class="era-box-title">Сольные релизы</h3>
-              <p class="era-box-text">
-                Альбомы и другие сольные проекты Kai Angel позволяют изучить работы, выпущенные под его нынешним псевдонимом.
-              </p>
-            </article>
-          </div>
-        </div>
+   <div class="zavet-inner">
+    <img alt="" class="zavet-spiral" src="img/scribble.svg"/>
+    <h2 class="zavet-title">
+     <span class="title-accent">
+      ZAVET
+     </span>
+     — до имени Kai Angel
+    </h2>
+    <p class="zavet-lead">
+     У творческого пути Kai Angel есть своя предыстория.
+     <br/>
+     До того как стать известным под нынешним псевдонимом, исполнитель выпускал музыку под именем
+     <span class="text-accent">
+      ZAVET.
+     </span>
+    </p>
+    <div class="era-map">
+     <div class="era-top-row">
+      <div class="era-pill era-pill-dark">
+       ZAVET
       </div>
-
-      <!-- Подблок: История артиста -->
-      <div class="artist-story" id="bio">
-        <div class="story-header">
-          <img class="story-rays" src="img/rays.svg" alt="">
-          <h3 class="story-title">История артиста</h3>
-        </div>
-
-        <div class="story-columns">
-          <p class="story-text">
-            <strong>Kai Angel</strong> — артист с уникальным звучанием и собственным подходом к музыке. Его творчество объединяет разные музыкальные направления, визуальную эстетику и эксперименты со звуком, создавая узнаваемую атмосферу и индивидуальный стиль.
-          </p>
-
-          <p class="story-text">
-            Через свои релизы и совместные проекты он продолжает развивать своё звучание, пробовать новые формы самовыражения и раскрывать собственное видение современной музыки. Это творчество — это не только музыкальные композиции, но и целый мир образов, настроений и идей, которые формируют его артистическую идентичность.
-          </p>
-        </div>
+      <div class="era-pill era-pill-light">
+       KAI ANGEL
       </div>
+     </div>
+     <div class="era-grid">
+      <div class="era-col era-col-left">
+       <img alt="" class="era-line-left" src="img/decor-left.svg"/>
+       <article class="era-box era-box-light era-box-early">
+        <h3 class="era-box-title">
+         Ранний этап
+        </h3>
+        <p class="era-box-text">
+         Период, когда артист выпускал музыку под псевдонимом ZAVET. С него начинается история, предшествующая появлению имени Kai Angel.
+        </p>
+       </article>
+       <article class="era-box era-box-light era-box-works">
+        <h3 class="era-box-title">
+         Ранние работы
+        </h3>
+        <p class="era-box-text">
+         Материалы этого периода помогают познакомиться с ранними релизами и проследить начало музыкальной деятельности артиста.
+        </p>
+       </article>
+      </div>
+      <div class="era-col era-col-zavet">
+       <div class="era-photo era-photo-zavet">
+        <img alt="ZAVET" src="img/angelMayCry2.png"/>
+       </div>
+       <article class="era-box era-box-light era-box-prestory">
+        <h3 class="era-box-title">
+         Предыстория
+        </h3>
+        <p class="era-box-text">
+         Период ZAVET представляет раннюю главу истории артиста. Он позволяет рассмотреть его творчество до перехода к другому псевдониму.
+        </p>
+       </article>
+      </div>
+      <div class="era-col era-col-kai">
+       <div class="era-photo era-photo-kai">
+        <img alt="Kai Angel" src="img/concert3.png"/>
+       </div>
+       <article class="era-box era-box-light era-box-prestory">
+        <h3 class="era-box-title">
+         Предыстория
+        </h3>
+        <p class="era-box-text">
+         Период ZAVET представляет раннюю главу истории артиста. Он позволяет рассмотреть его творчество до перехода к другому псевдониму.
+        </p>
+       </article>
+      </div>
+      <div class="era-col era-col-right">
+       <img alt="" class="era-line-right" src="img/decor-right.svg"/>
+       <article class="era-box era-box-dark era-box-new">
+        <h3 class="era-box-title">
+         Новый этап
+        </h3>
+        <p class="era-box-text">
+         Под именем Kai Angel исполнитель продолжил музыкальную карьеру, сформировав новый этап своей публичной творческой истории.
+        </p>
+       </article>
+       <article class="era-box era-box-dark era-box-releases">
+        <h3 class="era-box-title">
+         Сольные релизы
+        </h3>
+        <p class="era-box-text">
+         Альбомы и другие сольные проекты Kai Angel позволяют изучить работы, выпущенные под его нынешним псевдонимом.
+        </p>
+       </article>
+      </div>
+     </div>
     </div>
+    <div class="artist-story" id="bio">
+     <div class="story-header">
+      <img alt="" class="story-rays" src="img/rays.svg"/>
+      <h3 class="story-title">
+       История артиста
+      </h3>
+     </div>
+     <div class="story-columns">
+      <p class="story-text">
+       <strong>
+        Kai Angel
+       </strong>
+       — артист с уникальным звучанием и собственным подходом к музыке. Его творчество объединяет разные музыкальные направления, визуальную эстетику и эксперименты со звуком, создавая узнаваемую атмосферу и индивидуальный стиль.
+      </p>
+      <p class="story-text">
+       Через свои релизы и совместные проекты он продолжает развивать своё звучание, пробовать новые формы самовыражения и раскрывать собственное видение современной музыки. Это творчество — это не только музыкальные композиции, но и целый мир образов, настроений и идей, которые формируют его артистическую идентичность.
+      </p>
+     </div>
+    </div>
+   </div>
   </section>
-
   <section class="albums-section">
-    <div class="albums-inner">
-      <div class="albums-header">
-        <img class="albums-wave" src="img/wave.svg" alt="">
-        <h2 class="albums-title">Самые популярные альбомы</h2>
-      </div>
-
-      <div class="albums-grid">
-        <!-- Альбом 1: damage -->
-        <article class="album-card">
-          <img class="album-sticker" src="img/star.svg" alt="">
-          <div class="album-cover">
-            <img src="img/damage.png" alt="damage">
-          </div>
-
-          <div class="album-info">
-            <h3 class="album-name">damage</h3>
-            <p class="album-desc">
-              Разрушительная энергия и бескомпромиссный хаос. Агрессивный дарк-трэп, пропитанный дисторшном, тяжелыми басами и эстетикой токсичного гламура.
-            </p>
-
-            <div class="album-listen">
-              <span>Слушать:</span>
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
-        </article>
-
-        <!-- Альбом 2: GOD SYSTEM -->
-        <article class="album-card">
-          <img class="album-sticker" src="img/star2.svg" alt="">
-          <div class="album-cover">
-            <img src="img/Metal.png" alt="GOD SYSTEM">
-          </div>
-
-          <div class="album-info">
-            <h3 class="album-name">GOD SYSTEM</h3>
-            <p class="album-desc">
-              Мрачный киберпанк и индустриальный rage-звук. Kai Angel выступает отстраненным архитектором цифровой реальности с «комплексом бога».
-            </p>
-
-            <div class="album-listen">
-              <span>Слушать:</span>
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-            </div>
-          </div>
-        </article>
-      </div>
+   <div class="albums-inner">
+    <div class="albums-header">
+     <img alt="" class="albums-wave" src="img/wave.svg"/>
+     <h2 class="albums-title">
+      Самые популярные альбомы
+     </h2>
     </div>
+    <div class="albums-grid">
+     <article class="album-card">
+      <img alt="" class="album-sticker" src="img/star.svg"/>
+      <div class="album-cover">
+       <img alt="damage" src="img/damage.png"/>
+      </div>
+      <div class="album-info">
+       <h3 class="album-name">
+        damage
+       </h3>
+       <p class="album-desc">
+        Разрушительная энергия и бескомпромиссный хаос. Агрессивный дарк-трэп, пропитанный дисторшном, тяжелыми басами и эстетикой токсичного гламура.
+       </p>
+       <div class="album-listen">
+        <span>
+         Слушать:
+        </span>
+        <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+        <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+       </div>
+      </div>
+     </article>
+     <article class="album-card">
+      <img alt="" class="album-sticker" src="img/star2.svg"/>
+      <div class="album-cover">
+       <img alt="GOD SYSTEM" src="img/Metal.png"/>
+      </div>
+      <div class="album-info">
+       <h3 class="album-name">
+        GOD SYSTEM
+       </h3>
+       <p class="album-desc">
+        Мрачный киберпанк и индустриальный rage-звук. Kai Angel выступает отстраненным архитектором цифровой реальности с «комплексом бога».
+       </p>
+       <div class="album-listen">
+        <span>
+         Слушать:
+        </span>
+        <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+        <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+       </div>
+      </div>
+     </article>
+    </div>
+   </div>
   </section>
-
   <section class="platforms-section">
-  <!-- Фоновый узор: та же текстура с кремовым фоном, что и в секции треков -->
-  <img class="platforms-bg" src="img/topTracksBg.png" alt="">
-
-  <div class="platforms-inner">
+   <img alt="" class="platforms-bg" src="img/topTracksBg.png"/>
+   <div class="platforms-inner">
     <div class="platforms-header">
-      <!-- Декоративные лучики сверху слева от заголовка -->
-      <img class="platforms-rays" src="img/decorMnenie.svg" alt="">
-
-      <h2 class="platforms-title">
-        Где можно найти творчество
-      </h2>
+     <img alt="" class="platforms-rays" src="img/decorMnenie.svg"/>
+     <h2 class="platforms-title">
+      Где можно найти творчество
+     </h2>
     </div>
-
     <div class="platforms-track">
-      <!-- Карточка 1: VK Музыка -->
-      <article class="platform-card">
-        <div class="platform-logo">
-          <img src="img/vk-music.svg" alt="VK Музыка">
-          VK Музыка
-        </div>
-        
-        <p class="platform-desc">
-          Удобна для пользователей соцсети и славится огромной базой редких ремиксов и каверов. На смартфоне бесплатная версия сильно ограничена.
-        </p>
-      </article>
-
-      <!-- Карточка 2: Яндекс Музыка -->
-      <article class="platform-card">
-        <div class="platform-logo">
-          <img src="img/yandex-music.svg" alt="Яндекс Музыка">
-          Яндекс Музыка
-        </div>
-        
-        <p class="platform-desc">
-          Идеальна благодаря алгоритму «Моя волна», который точно угадывает настроение. Входит в единую подписку Плюс, предлагая огромный выбор подкастов и качественных аудиокниг.
-        </p>
-      </article>
-
-      <!-- Карточка 3: Apple Music -->
-      <article class="platform-card">
-        <div class="platform-logo">
-          <img src="img/apple-music.svg" alt="Apple Music">
-        </div>
-        
-        <p class="platform-desc">
-          Apple Music — музыкальный сервис Apple с подборками, альбомами и персональными рекомендациями. Здесь можно слушать релизы Kai Angel и открывать новую музыку.
-        </p>
-      </article>
-    </div>
-
-    <div class="platforms-controls">
-      <button type="button" class="circle-arrow-btn" aria-label="Предыдущая платформа">‹</button>
-      <button type="button" class="circle-arrow-btn circle-arrow-accent" aria-label="Следующая платформа">›</button>
-    </div>
-  </div>
-  </section>
-
-  <footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-top">
-      <!-- Левая колонка: логотип и описание -->
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo">
-          <img src="img/kaiangel-logo.svg" alt="KA">
-        </a>
-        <p class="footer-desc">
-          Музыка, визуал и история творческого пути Kai Angel.
-        </p>
+     <article class="platform-card">
+      <div class="platform-logo">
+       <img alt="VK Музыка" src="img/vk-music.svg"/>
+       VK Музыка
       </div>
-
-      <!-- Средняя колонка: ссылки навигации -->
-      <nav class="footer-nav" aria-label="Навигация в подвале">
-        <ul class="footer-links">
-          <li><a href="index.html#main" class="footer-link footer-link-active">Главная</a></li>
-          <li><a href="about.html" class="footer-link">O Kai Angel</a></li>
-          <li><a href="news.html" class="footer-link">Инфоповоды</a></li>
-          <li><a href="biography.html" class="footer-link">Биография</a></li>
-        </ul>
-      </nav>
-
-      <!-- Правая колонка: площадки -->
-      <div class="footer-platforms">
-        <div class="footer-platforms-title">Платформы:</div>
-        <ul class="footer-platforms-list">
-          <li>
-            <a href="#" class="footer-platform">
-              <img class="mini-badge-icon" src="img/vk-music.svg" alt="">
-              <span>VK Музыка</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="footer-platform">
-              <img class="mini-badge-icon" src="img/apple-music.svg" alt="">
-              <span>Apple Music</span>
-            </a>
-          </li>
-          <li>
-            <a href="#" class="footer-platform">
-              <img class="mini-badge-icon" src="img/yandex-music.svg" alt="">
-              <span>Яндекс Музыка</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Нижняя строка с копирайтом и ссылками -->
-    <div class="footer-bottom">
-      <p class="footer-copy">
-        ©2022. All Rights Reserved. <a href="#" class="footer-copy-link">Pod of Cast</a>
+      <p class="platform-desc">
+       Удобна для пользователей соцсети и славится огромной базой редких ремиксов и каверов. На смартфоне бесплатная версия сильно ограничена.
       </p>
-
-      <div class="footer-legal">
-        <a href="#">Terms</a>
-        <span>·</span>
-        <a href="#">Privacy</a>
+     </article>
+     <article class="platform-card">
+      <div class="platform-logo">
+       <img alt="Яндекс Музыка" src="img/yandex-music.svg"/>
+       Яндекс Музыка
       </div>
+      <p class="platform-desc">
+       Идеальна благодаря алгоритму «Моя волна», который точно угадывает настроение. Входит в единую подписку Плюс, предлагая огромный выбор подкастов и качественных аудиокниг.
+      </p>
+     </article>
+     <article class="platform-card">
+      <div class="platform-logo">
+       <img alt="Apple Music" src="img/apple-music.svg"/>
+      </div>
+      <p class="platform-desc">
+       Apple Music — музыкальный сервис Apple с подборками, альбомами и персональными рекомендациями. Здесь можно слушать релизы Kai Angel и открывать новую музыку.
+      </p>
+     </article>
     </div>
-  </div>
+    <div class="platforms-controls">
+     <button aria-label="Предыдущая платформа" class="circle-arrow-btn" type="button">
+      ‹
+     </button>
+     <button aria-label="Следующая платформа" class="circle-arrow-btn circle-arrow-accent" type="button">
+      ›
+     </button>
+    </div>
+   </div>
+  </section>
+  <footer class="footer">
+   <div class="footer-inner">
+    <div class="footer-top">
+     <div class="footer-brand">
+      <a class="footer-logo" href="index.html">
+       <img alt="KA" src="img/kaiangel-logo.svg"/>
+      </a>
+      <p class="footer-desc">
+       Музыка, визуал и история творческого пути Kai Angel.
+      </p>
+      <button class="footer-brand-btn" type="button">
+       Связаться с нами
+      </button>
+     </div>
+     <nav aria-label="Навигация в подвале" class="footer-nav">
+      <ul class="footer-links">
+       <li>
+        <a class="footer-link" href="index.html#main">
+         Главная
+        </a>
+       </li>
+       <li>
+        <a class="footer-link footer-link-active" href="about.html">
+         O Kai Angel
+        </a>
+       </li>
+       <li>
+        <a class="footer-link" href="news.html">
+         Инфоповоды
+        </a>
+       </li>
+       <li>
+        <a class="footer-link" href="biography.html">
+         Биография
+        </a>
+       </li>
+      </ul>
+     </nav>
+     <div class="footer-platforms">
+      <div class="footer-platforms-title">
+       Платформы:
+      </div>
+      <ul class="footer-platforms-list">
+       <li>
+        <a class="footer-platform" href="#">
+         <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
+         <span>
+          VK Музыка
+         </span>
+        </a>
+       </li>
+       <li>
+        <a class="footer-platform" href="#">
+         <img alt="" class="mini-badge-icon" src="img/apple-music.svg"/>
+         <span>
+          Apple Music
+         </span>
+        </a>
+       </li>
+       <li>
+        <a class="footer-platform" href="#">
+         <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+         <span>
+          Яндекс Музыка
+         </span>
+        </a>
+       </li>
+      </ul>
+     </div>
+    </div>
+   </div>
   </footer>
-
-</body>
+ </body>
 </html>

@@ -1,18 +1,15 @@
-/* Страница карточки инфоповода */
 .detail-heading {
   position: relative;
   overflow: hidden;
   padding: 80px 0 90px;
   background: #f8efe8;
 }
-
 .detail-heading-inner {
   position: relative;
   z-index: 2;
   max-width: 1160px;
   margin: 0 auto;
 }
-
 .detail-meta-row {
   display: flex;
   align-items: center;
@@ -22,7 +19,6 @@
   font-size: 12px;
   margin-bottom: 45px;
 }
-
 .detail-back {
   display: inline-flex;
   align-items: center;
@@ -30,16 +26,13 @@
   color: inherit;
   text-decoration: none;
 }
-
 .detail-back span {
   font-size: 22px;
   line-height: .7;
 }
-
 .detail-back:hover {
   color: #dc4a32;
 }
-
 .detail-title {
   max-width: 900px;
   margin: 0 auto 30px;
@@ -50,14 +43,12 @@
   letter-spacing: -.025em;
   text-align: center;
 }
-
 .detail-tags {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
 }
-
 .detail-tags span {
   padding: 6px 12px;
   border: 1px solid #6f625a;
@@ -66,31 +57,25 @@
   line-height: 1.3;
   border-radius: 4px;
 }
-
-.detail-decor-left,
-.detail-decor-right {
+.detail-decor-left, .detail-decor-right {
   position: absolute;
   z-index: 1;
   pointer-events: none;
 }
-
 .detail-decor-left {
   width: 245px;
   left: -26px;
   top: 72px;
 }
-
 .detail-decor-right {
   width: 110px;
   right: -8px;
   top: 78px;
 }
-
 .detail-cover {
   width: 100%;
   overflow: hidden;
 }
-
 .detail-cover img {
   display: block;
   width: 100%;
@@ -98,17 +83,14 @@
   object-fit: cover;
   object-position: center;
 }
-
 .detail-article {
   padding: 140px 0 120px;
   background: #fff;
 }
-
 .detail-article-inner {
   max-width: 1160px;
   margin: 0 auto;
 }
-
 .quote-card {
   padding: 80px 75px 40px;
   border-radius: 10px;
@@ -119,7 +101,6 @@
   align-items: center;
   justify-content: center;
 }
-
 .quote-card blockquote {
   color: #090909;
   font-size: 36px;
@@ -127,7 +108,6 @@
   line-height: 1.35;
   margin-bottom: 45px;
 }
-
 .quote-author {
   display: flex;
   align-items: center;
@@ -137,7 +117,6 @@
   font-size: 14px;
   font-weight: 600;
 }
-
 .quote-author img {
   width: 36px;
   height: 36px;
@@ -146,7 +125,6 @@
   border: 1px solid #c8b9a9;
   border-radius: 50%;
 }
-
 .quote-source-icon {
   display: inline-flex;
   width: 17px;
@@ -158,13 +136,11 @@
   background: #111;
   font-size: 8px;
 }
-
 .conflict-reasons {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
-
 .reason-column h2 {
   margin-bottom: 60px;
   color: #090909;
@@ -173,7 +149,6 @@
   line-height: 1.25;
   text-align: center;
 }
-
 .reason-column ul {
   display: flex;
   flex-direction: column;
@@ -181,12 +156,10 @@
   list-style: none;
   font-size: 16px;
 }
-
 .reason-column li {
   position: relative;
   padding-left: 24px;
 }
-
 .reason-column li::before {
   position: absolute;
   top: .55em;
@@ -197,25 +170,21 @@
   background: #dc4a32;
   content: '';
 }
-
 .reason-column p {
   color: #4c4540;
   font-size: 13px;
   line-height: 1.55;
 }
-
 .reason-column strong {
   color: #b94a36;
   font-weight: 700;
 }
-
 .detail-recommendations {
   position: relative;
   overflow: hidden;
   padding: 140px 0 140px;
   background: #f8efe8;
 }
-
 .detail-recommendations-inner {
   position: relative;
   z-index: 1;
@@ -223,7 +192,6 @@
   margin: 0 auto;
   text-align: center;
 }
-
 .detail-recommendations h2 {
   margin: 0 auto 20px;
   color: #090909;
@@ -231,13 +199,11 @@
   font-weight: 800;
   line-height: 1.12;
 }
-
 .recommendations-subtitle {
   margin-bottom: 20px;
   color: #514a45;
   font-size: 15px;
 }
-
 .recommendation-spark {
   position: absolute;
   top: 285px;
@@ -246,7 +212,6 @@
   height: auto;
   pointer-events: none;
 }
-
 .recommendation-scribble {
   position: absolute;
   right: max(24px, calc((100% - 1260px) / 2));
@@ -255,7 +220,6 @@
   height: 150px;
   pointer-events: none;
 }
-
 .recommendation-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -263,7 +227,6 @@
   text-align: left;
   margin-bottom: 110px;
 }
-
 .recommendation-card {
   display: flex;
   min-width: 0;
@@ -276,12 +239,10 @@
   text-decoration: none;
   transition: transform .18s ease, box-shadow .18s ease;
 }
-
 .recommendation-card:hover {
   transform: translateY(-4px);
   box-shadow: 5px 5px 0 rgba(220, 74, 50, .24);
 }
-
 .recommendation-card > img {
   display: block;
   width: 100%;
@@ -290,7 +251,6 @@
   border-radius: 4px;
   object-fit: cover;
 }
-
 .recommendation-card h3 {
   margin-bottom: 20px;
   color: #090909;
@@ -298,14 +258,12 @@
   font-weight: 800;
   line-height: 1.2;
 }
-
 .recommendation-card p {
   margin-bottom: 15px;
   color: #4b4541;
   font-size: 14px;
   line-height: 1.5;
 }
-
 .recommendation-card-footer {
   display: flex;
   align-items: center;
@@ -314,26 +272,22 @@
   padding-top: 20px;
   border-top: 1px solid #d5cec8;
 }
-
 .recommendation-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
-
 .recommendation-tags span {
   padding: 6px 12px;
   border: 1px solid #81766e;
   border-radius: 4px;
   font-size: 12px;
 }
-
 .recommendation-card time {
   color: #4b4541;
   font-size: 12px;
   white-space: nowrap;
 }
-
 .browse-all-btn {
   display: inline-block;
   padding: 20px 36px;
@@ -346,80 +300,270 @@
   text-decoration: none;
   transition: background .15s ease;
 }
-
 .browse-all-btn:hover {
   background: #333;
 }
-
 @media (max-width: 900px) {
-  .detail-heading { padding: 24px 20px 58px; }
-  .detail-meta-row { font-size: 10px; }
-  .detail-title { max-width: 690px; margin: 42px auto 22px; font-size: clamp(36px, 5.2vw, 48px); }
-  .detail-tags span { padding: 4px 9px; font-size: 10px; }
-  .detail-decor-left { width: 155px; left: -28px; top: 55px; }
-  .detail-decor-right { width: 75px; right: -10px; top: 58px; }
-  .detail-cover { aspect-ratio: 1.5 / 1; }
-  .detail-article { padding: 80px 20px 82px; }
-  .quote-card { min-height: 230px; padding: 42px 38px 30px; }
-  .quote-card blockquote { font-size: 25px; }
-  .quote-author { margin-top: 24px; }
-  .conflict-reasons { gap: 32px; margin-top: 65px; }
-  .reason-column h2 { margin-bottom: 28px; font-size: 16px; }
-  .reason-column ul { gap: 20px; }
-  .reason-column li { padding-left: 17px; }
-  .reason-column p { font-size: 11px; }
-  .detail-recommendations { padding: 85px 20px 92px; }
-  .detail-recommendations h2 { font-size: 42px; }
-  .recommendations-subtitle { font-size: 12px; }
-  .recommendation-spark { top: 220px; left: 10px; width: 85px; }
-  .recommendation-scribble { right: 12px; bottom: 110px; width: 70px; height: 95px; }
-  .recommendation-card { padding: 10px; }
-  .recommendation-card > img { height: 205px; margin-bottom: 16px; }
-  .recommendation-card h3 { font-size: 20px; }
-  .recommendation-card p { font-size: 9px; }
-  .recommendation-tags span, .recommendation-card time { font-size: 8px; }
-  .browse-all-btn { margin-top: 45px; padding: 13px 28px; font-size: 10px; }
+  .detail-heading {
+    padding: 24px 20px 58px;
+  }
+  .detail-meta-row {
+    font-size: 10px;
+  }
+  .detail-title {
+    max-width: 690px;
+    margin: 42px auto 22px;
+    font-size: clamp(36px, 5.2vw, 48px);
+  }
+  .detail-tags span {
+    padding: 4px 9px;
+    font-size: 10px;
+  }
+  .detail-decor-left {
+    width: 155px;
+    left: -28px;
+    top: 55px;
+  }
+  .detail-decor-right {
+    width: 75px;
+    right: -10px;
+    top: 58px;
+  }
+  .detail-cover {
+    aspect-ratio: 1.5 / 1;
+  }
+  .detail-article {
+    padding: 80px 20px 82px;
+  }
+  .quote-card {
+    min-height: 230px;
+    padding: 42px 38px 30px;
+  }
+  .quote-card blockquote {
+    font-size: 25px;
+  }
+  .quote-author {
+    margin-top: 24px;
+  }
+  .conflict-reasons {
+    gap: 32px;
+    margin-top: 65px;
+  }
+  .reason-column h2 {
+    margin-bottom: 28px;
+    font-size: 16px;
+  }
+  .reason-column ul {
+    gap: 20px;
+  }
+  .reason-column li {
+    padding-left: 17px;
+  }
+  .reason-column p {
+    font-size: 11px;
+  }
+  .detail-recommendations {
+    padding: 85px 20px 92px;
+  }
+  .detail-recommendations h2 {
+    font-size: 42px;
+  }
+  .recommendations-subtitle {
+    font-size: 12px;
+  }
+  .recommendation-spark {
+    top: 220px;
+    left: 10px;
+    width: 85px;
+  }
+  .recommendation-scribble {
+    right: 12px;
+    bottom: 110px;
+    width: 70px;
+    height: 95px;
+  }
+  .recommendation-card {
+    padding: 10px;
+  }
+  .recommendation-card > img {
+    height: 205px;
+    margin-bottom: 16px;
+  }
+  .recommendation-card h3 {
+    font-size: 20px;
+  }
+  .recommendation-card p {
+    font-size: 9px;
+  }
+  .recommendation-tags span, .recommendation-card time {
+    font-size: 8px;
+  }
+  .browse-all-btn {
+    margin-top: 45px;
+    padding: 13px 28px;
+    font-size: 10px;
+  }
 }
-
 @media (max-width: 600px) {
-  .detail-heading { padding: 20px 12px 42px; }
-  .detail-meta-row { align-items: center; gap: 8px; font-size: 8px; }
-  .detail-back { gap: 5px; }
-  .detail-back span { font-size: 17px; }
-  .detail-title { max-width: 340px; margin: 40px auto 18px; font-size: 29px; line-height: 1.12; }
-  .desktop-break { display: none; }
-  .detail-tags { gap: 5px; }
-  .detail-tags span { padding: 4px 7px; font-size: 8px; }
-  .detail-decor-left { width: 95px; left: -38px; top: 55px; }
-  .detail-decor-right { width: 53px; right: -14px; top: 54px; }
-  .detail-cover { aspect-ratio: 1.15 / 1; }
-  .detail-cover img { object-position: center; }
-  .detail-article { padding: 44px 12px 58px; }
-  .quote-card { min-height: 160px; padding: 25px 16px 20px; border-radius: 6px; }
-  .quote-card blockquote { font-size: 16px; line-height: 1.45; }
-  .quote-break { display: none; }
-  .quote-author { gap: 6px; margin-top: 18px; font-size: 8px; }
-  .quote-author img { width: 25px; height: 25px; }
-  .quote-source-icon { width: 13px; height: 13px; font-size: 6px; }
-  .conflict-reasons { grid-template-columns: minmax(0, 1fr); gap: 38px; margin-top: 42px; }
-  .reason-column h2 { margin-bottom: 20px; font-size: 15px; }
-  .reason-column ul { gap: 16px; }
-  .reason-column li { padding-left: 14px; }
-  .reason-column li::before { width: 5px; height: 5px; }
-  .reason-column p { font-size: 9px; line-height: 1.55; }
-  .detail-recommendations { padding: 58px 12px 68px; }
-  .detail-recommendations h2 { font-size: 27px; margin-bottom: 10px; }
-  .recommendations-subtitle { margin-bottom: 20px; font-size: 9px; }
-  .recommendation-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .recommendation-card { padding: 9px; border-radius: 6px; }
-  .recommendation-card > img { height: 175px; margin-bottom: 12px; }
-  .recommendation-card h3 { margin-bottom: 7px; font-size: 17px; }
-  .recommendation-card p { margin-bottom: 10px; font-size: 8px; }
-  .recommendation-card-footer { gap: 7px; padding-top: 8px; }
-  .recommendation-tags { gap: 3px; }
-  .recommendation-tags span { padding: 3px 5px; font-size: 7px; }
-  .recommendation-card time { font-size: 7px; white-space: normal; text-align: right; }
-  .recommendation-spark { top: 105px; left: -18px; width: 52px; }
-  .recommendation-scribble { right: -18px; bottom: 78px; width: 52px; height: 70px; }
-  .browse-all-btn { margin-top: 28px; padding: 11px 22px; font-size: 8px; }
+  .detail-heading {
+    padding: 20px 12px 42px;
+  }
+  .detail-meta-row {
+    align-items: center;
+    gap: 8px;
+    font-size: 8px;
+  }
+  .detail-back {
+    gap: 5px;
+  }
+  .detail-back span {
+    font-size: 17px;
+  }
+  .detail-title {
+    max-width: 340px;
+    margin: 40px auto 18px;
+    font-size: 29px;
+    line-height: 1.12;
+  }
+  .desktop-break {
+    display: none;
+  }
+  .detail-tags {
+    gap: 5px;
+  }
+  .detail-tags span {
+    padding: 4px 7px;
+    font-size: 8px;
+  }
+  .detail-decor-left {
+    width: 95px;
+    left: -38px;
+    top: 55px;
+  }
+  .detail-decor-right {
+    width: 53px;
+    right: -14px;
+    top: 54px;
+  }
+  .detail-cover {
+    aspect-ratio: 1.15 / 1;
+  }
+  .detail-cover img {
+    object-position: center;
+  }
+  .detail-article {
+    padding: 44px 12px 58px;
+  }
+  .quote-card {
+    min-height: 160px;
+    padding: 25px 16px 20px;
+    border-radius: 6px;
+  }
+  .quote-card blockquote {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .quote-break {
+    display: none;
+  }
+  .quote-author {
+    gap: 6px;
+    margin-top: 18px;
+    font-size: 8px;
+  }
+  .quote-author img {
+    width: 25px;
+    height: 25px;
+  }
+  .quote-source-icon {
+    width: 13px;
+    height: 13px;
+    font-size: 6px;
+  }
+  .conflict-reasons {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 38px;
+    margin-top: 42px;
+  }
+  .reason-column h2 {
+    margin-bottom: 20px;
+    font-size: 15px;
+  }
+  .reason-column ul {
+    gap: 16px;
+  }
+  .reason-column li {
+    padding-left: 14px;
+  }
+  .reason-column li::before {
+    width: 5px;
+    height: 5px;
+  }
+  .reason-column p {
+    font-size: 9px;
+    line-height: 1.55;
+  }
+  .detail-recommendations {
+    padding: 58px 12px 68px;
+  }
+  .detail-recommendations h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+  }
+  .recommendations-subtitle {
+    margin-bottom: 20px;
+    font-size: 9px;
+  }
+  .recommendation-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .recommendation-card {
+    padding: 9px;
+    border-radius: 6px;
+  }
+  .recommendation-card > img {
+    height: 175px;
+    margin-bottom: 12px;
+  }
+  .recommendation-card h3 {
+    margin-bottom: 7px;
+    font-size: 17px;
+  }
+  .recommendation-card p {
+    margin-bottom: 10px;
+    font-size: 8px;
+  }
+  .recommendation-card-footer {
+    gap: 7px;
+    padding-top: 8px;
+  }
+  .recommendation-tags {
+    gap: 3px;
+  }
+  .recommendation-tags span {
+    padding: 3px 5px;
+    font-size: 7px;
+  }
+  .recommendation-card time {
+    font-size: 7px;
+    white-space: normal;
+    text-align: right;
+  }
+  .recommendation-spark {
+    top: 105px;
+    left: -18px;
+    width: 52px;
+  }
+  .recommendation-scribble {
+    right: -18px;
+    bottom: 78px;
+    width: 52px;
+    height: 70px;
+  }
+  .browse-all-btn {
+    margin-top: 28px;
+    padding: 11px 22px;
+    font-size: 8px;
+  }
 }
