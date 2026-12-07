@@ -2193,14 +2193,6 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
   width: 115px;
   pointer-events: none;
 }
-.album-bottom-scribble {
-  position: absolute;
-  z-index: 3;
-  right: 0;
-  bottom: -60px;
-  width: 125px;
-  pointer-events: none;
-}
 .album-history {
   position: relative;
   background: #fff;
@@ -2471,10 +2463,6 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
     right: -15px;
     width: 80px;
   }
-  .album-bottom-scribble {
-    bottom: -42px;
-    width: 90px;
-  }
   .album-history {
     padding: 92px 24px 72px;
   }
@@ -2652,11 +2640,6 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
     top: 22px;
     right: -19px;
     width: 60px;
-  }
-  .album-bottom-scribble {
-    right: -7px;
-    bottom: -30px;
-    width: 68px;
   }
   .album-history {
     padding: 68px 17px 54px;
@@ -3043,4 +3026,14 @@ body[data-account-view="guest"] .header-actions [data-auth-only] {
     padding: 10px 18px;
     font-size: 13px;
   }
+}
+
+.album-page .decor-anchor {
+  z-index: 0;
+}
+
+.album-page .album-main,
+.album-page .album-tags-row {
+  position: relative;
+  z-index: 1;
 }

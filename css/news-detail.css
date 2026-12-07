@@ -1033,6 +1033,7 @@ html {
 .detail-cover {
   width: 100%;
   overflow: hidden;
+  margin: 0;
 }
 .detail-cover img {
   display: block;
@@ -1053,7 +1054,7 @@ html {
   padding: 80px 75px 40px;
   border-radius: 10px;
   margin-bottom: 100px;
-  background: #f8efe8 url("../img/news-quote-bg.svg") center / cover no-repeat;
+  background: #f8efe8 url("../img/thead-bg.png") center / cover no-repeat;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1082,6 +1083,10 @@ html {
   object-position: center;
   border: 1px solid #c8b9a9;
   border-radius: 50%;
+}
+.quote-author .quote-social {
+  width: 20px;
+  height: 20px;
 }
 .quote-source-icon {
   display: inline-flex;

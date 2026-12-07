@@ -220,6 +220,7 @@ body {
   font-weight: 800;
   line-height: 1.2;
   color: #dc4a32;
+  margin: 0;
 }
 .release-platforms {
   display: flex;

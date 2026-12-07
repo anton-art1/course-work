@@ -127,14 +127,6 @@ body {
   width: 120px;
   pointer-events: none;
 }
-.decor-spiral {
-  position: absolute;
-  bottom: 18px;
-  right: 0;
-  width: 105px;
-  z-index: 3;
-  pointer-events: none;
-}
 .about-hero-inner {
   position: relative;
   z-index: 2;
@@ -212,11 +204,6 @@ body {
   border-bottom: 1px #4D4D4D solid;
   margin: 0 auto;
 }
-.zavet-spiral {
-  display: block;
-  width: 56px;
-  margin: 0 auto 14px;
-}
 .zavet-title {
   text-align: center;
   font-size: 57px;
@@ -235,7 +222,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 54px;
+  gap: 80px;
   margin-bottom: 75px;
 }
 .era-pill {
@@ -273,15 +260,16 @@ body {
 }
 .era-line-left {
   position: absolute;
-  top: -12px;
-  right: -12px;
+  top: -70px;
+  right: -55px;
   width: 84px;
   pointer-events: none;
 }
 .era-line-right {
   position: absolute;
-  top: -12px;
-  left: -12px;
+  transform: scaleX(-1);
+  top: -70px;
+  left: -55px;
   width: 84px;
   pointer-events: none;
 }
@@ -389,8 +377,8 @@ body {
 }
 .albums-wave {
   position: absolute;
-  top: -28px;
-  right: 12px;
+  top: -30px;
+  right: -10px;
   width: 64px;
   pointer-events: none;
 }
@@ -542,8 +530,7 @@ body {
 }
 .platform-logo img {
   display: block;
-  max-height: 50px;
-  max-width: 240px;
+  min-height: 55px;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -798,9 +785,6 @@ html {
     right: -10px;
     top: 30px;
   }
-  .decor-spiral {
-    width: 65px;
-  }
   .stats-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
@@ -820,10 +804,6 @@ html {
   }
   .zavet-inner {
     max-width: 720px;
-  }
-  .zavet-spiral {
-    width: 42px;
-    margin-bottom: 10px;
   }
   .zavet-title {
     font-size: clamp(34px, 4.6vw, 42px);
@@ -1117,10 +1097,6 @@ html {
     right: -12px;
     top: 10px;
   }
-  .decor-spiral {
-    width: 42px;
-    bottom: 8px;
-  }
   .stats-grid {
     grid-template-columns: 1fr;
     gap: 12px;
@@ -1140,9 +1116,6 @@ html {
   }
   .zavet-inner {
     padding-bottom: 12px;
-  }
-  .zavet-spiral {
-    width: 34px;
   }
   .zavet-title {
     font-size: 25px;
@@ -1639,4 +1612,22 @@ body[data-account-view="guest"] .header-actions [data-auth-only] {
     padding: 10px 18px;
     font-size: 13px;
   }
+}
+
+.era-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.era-col {
+  min-width: 0;
+}
+
+.era-box {
+  box-sizing: border-box;
+  width: auto;
+  min-width: 0;
+}
+
+.era-photo img {
+  max-width: 100%;
 }
