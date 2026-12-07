@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-<!DOCTYPE html>
-<!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Angel may cry 2 — Kai Angel</title>
-    <link href="https://fonts.googleapis.com" rel="preconnect"/>
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/album.css">
+    <link rel="stylesheet" href="css/contact-modal.css">
+    <link rel="stylesheet" href="css/theme.css">
   </head>
   <body class="album-page" data-account-view="authorized">
     <div class="album-top">
@@ -19,18 +18,25 @@
           <a class="logo" href="index.html"> <img src="img/kaiangel-logo.svg" alt="Kai Angel"> </a>
           <button class="search-btn" type="button" aria-label="Поиск"> <img src="img/lupa.svg" alt=""> </button>
           <input class="menu-toggle" id="mobile-menu-toggle" type="checkbox" aria-label="Открыть меню">
+          <input class="theme-switch" id="theme-switch" type="checkbox" aria-label="Включить тёмную тему" tabindex="-1">
           <nav class="nav" aria-label="Основная навигация">
             <a class="nav-link" href="index.html">Главная</a>
             <a class="nav-link" href="about.html">О Kai Angel</a>
             <a class="nav-link" href="news.html">Инфоповоды</a>
             <a class="nav-link" href="biography.html">Биография</a>
+            <div class="nav-theme-row">
+              <span>Тёмная тема</span>
+              <span class="theme-btn nav-theme-btn" aria-disabled="true" aria-label="Переключение темы недоступно в меню">
+              <span class="theme-circle"></span>
+            </span>
+            </div>
           </nav>
           <div class="header-actions">
-            <a class="text-btn" href="register.html" data-guest-only>Зарегистрироваться</a>
-            <a class="text-btn" href="login.html" data-guest-only>Войти</a>
-            <a class="text-btn" href="profile.html" data-auth-only>Личный профиль</a>
-            <a class="text-btn" href="login.html" data-auth-only>Выйти</a>
-            <button class="theme-btn" type="button" aria-label="Переключить тему"> <span class="theme-circle"></span> </button>
+            <a class="text-btn" href="register.html" data-guest-only="">Зарегистрироваться</a>
+            <a class="text-btn" href="login.html" data-guest-only="">Войти</a>
+            <a class="text-btn" href="profile.html" data-auth-only="">Личный профиль</a>
+            <a class="text-btn" href="login.html" data-auth-only="">Выйти</a>
+            <label class="theme-btn desktop-theme-btn" for="theme-switch" aria-label="Переключить тему"><span class="theme-circle"></span></label>
           </div>
           <label class="menu-toggle-label" for="mobile-menu-toggle" aria-label="Открыть меню"> <span></span> </label>
         </div>
@@ -39,19 +45,19 @@
         <section aria-labelledby="album-title" class="album-hero">
           <div class="album-hero-inner">
             <div class="decor-anchor">
-              <img alt="" class="decor-left" src="img/decor-left.svg"/>
-              <img alt="" class="decor-right" src="img/decor-right.svg"/>
+              <img alt="" class="decor-left" src="img/decor-left.svg">
+              <img alt="" class="decor-right" src="img/decor-right.svg">
             </div>
             <div class="album-main">
               <div class="album-cover-frame">
-                <img alt="Обложка альбома Angel may cry 2" class="album-cover" src="img/angelMayCry2.png"/>
+                <img alt="Обложка альбома Angel may cry 2" class="album-cover" src="img/angelMayCry2.png">
               </div>
               <div class="album-intro">
                 <h1 class="album-title" id="album-title">Angel may cry 2</h1>
                 <p class="album-description">четвёртый сольный альбом российского рэп-исполнителя Kai Angel, вышедший 18 апреля 2025 года на лейбле Cola Music. Пластинка является логическим продолжением альбома ANGEL may cry 2023 года и, как и первая часть, содержит около семи треков без фитов, с общим хронометражем около 13 минут.</p>
                 <div class="album-actions">
                   <a class="album-action album-action-primary" href="https://music.yandex.ru/" rel="noopener noreferrer" target="_blank">Перейти на Яндекс</a>
-                  <a class="album-action album-action-secondary" href="https://music.yandex.ru/" rel="noopener noreferrer" target="_blank"> <span aria-hidden="true" class="play-icon"></span> <span> Слушать <strong>(13 мин)</strong> </span> </a>
+                  <a class="album-action album-action-secondary" href="#audio-player"> <span aria-hidden="true" class="play-icon"></span> <span> Слушать здесь <strong>(13 мин)</strong> </span> </a>
                 </div>
               </div>
             </div>
@@ -73,7 +79,7 @@
                 <p>Обложка, выполненная в коричневой цветовой гамме (сохраняющей преемственность с первой частью), была снята фотографом и режиссёром клипов Risu Jannise в Кёльне во время мирового тура Viperr.</p>
               </div>
               <div class="album-history-photo">
-                <img alt="Kai Angel во время фотосессии" src="img/album-card-photo.png"/>
+                <img alt="Kai Angel во время фотосессии" src="img/album-card-photo.png">
               </div>
             </div>
           </div>
@@ -84,7 +90,7 @@
             <div class="album-tracks-grid">
               <article class="album-track-card">
                 <div class="album-track-card-top">
-                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png"/>
+                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png">
                   <div class="album-track-info">
                     <span class="album-track-number">Трек 1</span>
                     <h3 class="album-track-title-red">john galliano</h3>
@@ -98,7 +104,7 @@
               </article>
               <article class="album-track-card">
                 <div class="album-track-card-top">
-                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png"/>
+                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png">
                   <div class="album-track-info">
                     <span class="album-track-number">Трек 2</span>
                     <h3>metallica</h3>
@@ -112,7 +118,7 @@
               </article>
               <article class="album-track-card">
                 <div class="album-track-card-top">
-                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png"/>
+                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png">
                   <div class="album-track-info">
                     <span class="album-track-number">Трек 3</span>
                     <h3>millions</h3>
@@ -125,7 +131,7 @@
               </article>
               <article class="album-track-card">
                 <div class="album-track-card-top">
-                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png"/>
+                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png">
                   <div class="album-track-info">
                     <span class="album-track-number">Трек 4</span>
                     <h3 class="album-track-title-red">laperouse</h3>
@@ -139,7 +145,7 @@
               </article>
               <article class="album-track-card">
                 <div class="album-track-card-top">
-                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png"/>
+                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png">
                   <div class="album-track-info">
                     <span class="album-track-number">Трек 5</span>
                     <h3 class="album-track-title-red">i hate fashion shows</h3>
@@ -153,7 +159,7 @@
               </article>
               <article class="album-track-card">
                 <div class="album-track-card-top">
-                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png"/>
+                  <img alt="Обложка Angel may cry 2" class="album-track-cover" src="img/angelMayCry2.png">
                   <div class="album-track-info">
                     <span class="album-track-number">Трек 6</span>
                     <h3>dimed u up</h3>
@@ -169,8 +175,8 @@
             <div class="album-tracks-controls">
               <span class="album-page-number">Стр. 1</span>
               <div class="album-arrows">
-                <button aria-label="Предыдущая страница" class="album-arrow" type="button">←</button>
-                <button aria-label="Следующая страница" class="album-arrow" type="button">→</button>
+                <button aria-label="Предыдущая страница" class="album-arrow" type="button"><img class="slider-arrow-icon" src="img/slider-arrow.svg" alt=""></button>
+                <button aria-label="Следующая страница" class="album-arrow" type="button"><img class="slider-arrow-icon slider-arrow-next" src="img/slider-arrow.svg" alt=""></button>
               </div>
             </div>
           </div>
@@ -181,7 +187,7 @@
       <div class="footer-inner">
         <div class="footer-top">
           <div class="footer-brand">
-            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"/> </a>
+            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"> </a>
             <p class="footer-desc">Музыка, визуал и история творческого пути Kai Angel.</p>
             <a class="footer-brand-btn" href="#contact-modal">Связаться с нами</a>
           </div>
@@ -205,24 +211,63 @@
             <div class="footer-platforms-title">Платформы:</div>
             <ul class="footer-platforms-list">
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/> <span>VK Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"> <span>VK Музыка</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"/> <span>Apple Music</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"> <span>Apple Music</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/> <span>Яндекс Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"> <span>Яндекс Музыка</span> </a>
               </li>
             </ul>
           </div>
         </div>
       </div>
     </footer>
+    <div class="audio-player-modal" id="audio-player">
+      <a class="audio-player-backdrop" href="#" aria-label="Закрыть аудиоплеер"></a>
+      <a class="audio-player-close" href="#" aria-label="Закрыть аудиоплеер">×</a>
+      <section class="audio-player-dialog" role="dialog" aria-modal="true" aria-label="Аудиоплеер">
+        <div class="audio-player-controls" aria-label="Управление воспроизведением">
+          <span class="audio-control audio-control-small" aria-hidden="true">
+            <svg viewbox="0 0 48 48"><path d="M8 13h5v22H8zM40 11 15 24l25 13z"></path></svg>
+          </span>
+          <span class="audio-control audio-control-main" aria-hidden="true">
+            <svg viewbox="0 0 48 48"><rect x="13" y="10" width="7" height="28" rx="1"></rect><rect x="28" y="10" width="7" height="28" rx="1"></rect></svg>
+          </span>
+          <span class="audio-control audio-control-small" aria-hidden="true">
+            <svg viewbox="0 0 48 48"><path d="M35 13h5v22h-5zM8 11l25 13L8 37z"></path></svg>
+          </span>
+        </div>
+        <div class="audio-player-main">
+          <div class="audio-player-track-info">
+            <h2>john galliano</h2>
+            <p>Kai Angel</p>
+          </div>
+          <div class="audio-player-progress" aria-label="Позиция воспроизведения">
+            <span class="audio-player-progress-fill"></span>
+          </div>
+        </div>
+        <div class="audio-player-side">
+          <span class="audio-player-time">0:50</span>
+          <svg class="audio-player-volume-icon" viewbox="0 0 48 48" aria-hidden="true">
+            <path d="M5 18h9l12-10v32L14 30H5z"></path>
+            <path class="audio-volume-wave" d="M32 16c3 2 5 5 5 8s-2 6-5 8M36 9c6 4 9 9 9 15s-3 11-9 15"></path>
+          </svg>
+          <div class="audio-player-volume" aria-hidden="true">
+            <span></span>
+          </div>
+        </div>
+      </section>
+    </div>
     <div class="contact-modal" id="contact-modal">
       <a class="contact-modal__backdrop" href="#" aria-label="Закрыть окно"></a>
       <section class="contact-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
         <a class="contact-modal__close" href="#" aria-label="Закрыть окно">×</a>
-        <h2 class="contact-modal__title" id="contact-modal-title">Обращение</h2>
+        <h2 class="contact-modal__title" id="contact-modal-title">
+          <img src="img/decorVklad.svg" alt="">
+          Обращение
+        </h2>
         <div class="contact-modal__form">
           <div class="contact-modal__field">
             <label for="contact-login">Логин</label>
@@ -239,7 +284,6 @@
           <div class="contact-modal__actions">
             <button class="contact-modal__submit" type="button">Отправить</button>
           </div>
-          </form>
         </div>
       </section>
     </div>

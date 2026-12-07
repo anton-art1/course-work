@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-<!DOCTYPE html>
-<!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Распад дуэта Viperr и конфликт с 9mice — Kai Angel</title>
-    <link href="https://fonts.googleapis.com" rel="preconnect"/>
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/news-detail.css">
+    <link rel="stylesheet" href="css/contact-modal.css">
+    <link rel="stylesheet" href="css/theme.css">
   </head>
   <body data-account-view="authorized">
     <div class="top-wrapper">
@@ -19,18 +18,25 @@
           <a class="logo" href="index.html"> <img src="img/kaiangel-logo.svg" alt="Kai Angel"> </a>
           <button class="search-btn" type="button" aria-label="Поиск"> <img src="img/lupa.svg" alt=""> </button>
           <input class="menu-toggle" id="mobile-menu-toggle" type="checkbox" aria-label="Открыть меню">
+          <input class="theme-switch" id="theme-switch" type="checkbox" aria-label="Включить тёмную тему" tabindex="-1">
           <nav class="nav" aria-label="Основная навигация">
             <a class="nav-link" href="index.html">Главная</a>
             <a class="nav-link" href="about.html">О Kai Angel</a>
             <a class="nav-link" href="news.html">Инфоповоды</a>
             <a class="nav-link" href="biography.html">Биография</a>
+            <div class="nav-theme-row">
+              <span>Тёмная тема</span>
+              <span class="theme-btn nav-theme-btn" aria-disabled="true" aria-label="Переключение темы недоступно в меню">
+              <span class="theme-circle"></span>
+            </span>
+            </div>
           </nav>
           <div class="header-actions">
-            <a class="text-btn" href="register.html" data-guest-only>Зарегистрироваться</a>
-            <a class="text-btn" href="login.html" data-guest-only>Войти</a>
-            <a class="text-btn" href="profile.html" data-auth-only>Личный профиль</a>
-            <a class="text-btn" href="login.html" data-auth-only>Выйти</a>
-            <button class="theme-btn" type="button" aria-label="Переключить тему"> <span class="theme-circle"></span> </button>
+            <a class="text-btn" href="register.html" data-guest-only="">Зарегистрироваться</a>
+            <a class="text-btn" href="login.html" data-guest-only="">Войти</a>
+            <a class="text-btn" href="profile.html" data-auth-only="">Личный профиль</a>
+            <a class="text-btn" href="login.html" data-auth-only="">Выйти</a>
+            <label class="theme-btn desktop-theme-btn" for="theme-switch" aria-label="Переключить тему"><span class="theme-circle"></span></label>
           </div>
           <label class="menu-toggle-label" for="mobile-menu-toggle" aria-label="Открыть меню"> <span></span> </label>
         </div>
@@ -38,14 +44,14 @@
       <section class="detail-heading">
         <div class="detail-heading-inner">
           <div class="decor-anchor">
-            <img alt="" class="decor-left" src="img/decor-left.svg"/>
-            <img alt="" class="decor-right" src="img/decor-right.svg"/>
+            <img alt="" class="decor-left" src="img/decor-left.svg">
+            <img alt="" class="decor-right" src="img/decor-right.svg">
           </div>
           <div class="detail-meta-row">
             <a class="detail-back" href="news.html"> <span aria-hidden="true">‹</span> Назад к новостям </a>
             <time datetime="2026-11-04">Ноябрь 4, 2026</time>
           </div>
-          <h1 class="detail-title"> Распад дуэта Viperr и <br class="desktop-break"/> конфликт с 9mice </h1>
+          <h1 class="detail-title"> Распад дуэта Viperr и <br class="desktop-break"> конфликт с 9mice </h1>
           <div aria-label="Категории новости" class="detail-tags">
             <span>2026</span>
             <span>Новости</span>
@@ -56,14 +62,14 @@
     </div>
     <main>
       <figure class="detail-cover">
-        <img alt="Два музыканта стоят рядом с чёрным автомобилем" src="img/news-viper-conflict.png"/>
+        <img alt="Два музыканта стоят рядом с чёрным автомобилем" src="img/news-viper-conflict.png">
       </figure>
       <article class="detail-article">
         <div class="detail-article-inner">
           <section aria-label="Цитата из конфликта" class="quote-card">
-            <blockquote> “Он творил тёмные и злые вещи по отношению <br class="quote-break"/> ко мне во время тура” </blockquote>
+            <blockquote> “Он творил тёмные и злые вещи по отношению <br class="quote-break"> ко мне во время тура” </blockquote>
             <div class="quote-author">
-              <img alt="" src="img/angelMayCry2.png"/>
+              <img alt="" src="img/angelMayCry2.png">
               <span>KaiAngel</span>
               <img class="quote-social" src="img/telegram.svg" alt="">
               <span>СМИ</span>
@@ -102,27 +108,37 @@
         </div>
       </article>
       <section class="detail-recommendations">
-        <img alt="" class="recommendation-spark" src="img/news-detail-spark.svg"/>
-        <img alt="" class="recommendation-scribble" src="img/news-detail-wave.svg"/>
+        <img alt="" class="recommendation-spark" src="img/news-detail-spark.svg">
+        <img alt="" class="recommendation-scribble" src="img/news-detail-wave.svg">
         <div class="detail-recommendations-inner">
-          <h2> Редакторы <br/> рекомендуют </h2>
+          <h2> Редакторы <br> рекомендуют </h2>
           <p class="recommendations-subtitle">Самые свежие новости</p>
           <div class="recommendation-grid">
-            <a class="recommendation-card" href="news.html"> <img alt="Тёплые руки для особенных детей" src="img/info1.png"/> <h3> Тёплые руки <br/> для особенных детей </h3> <p>Благотворительный фонд «Аннушка» — это проект, созданный семьёй, которая на собственном опыте знает, что такое редкие генетические заболевания и борьба за здоровье ребёнка.</p> <div class="recommendation-card-footer">
-  <div class="recommendation-tags">
-    <span>2026</span>
-    <span>Новости</span>
-  </div>
-  <time datetime="2026-11-04">Ноябрь 4, 2026</time>
-</div> </a>
-            <a class="recommendation-card" href="news.html"> <img alt="Сольные эксперименты и громкие союзы Kai Angel" src="img/info2.png"/> <h3> Сольные эксперименты и <br/> громкие союзы Kai Angel </h3> <p>Это баланс между мрачными сольными экспериментами (God System, Angel May Cry) и взрывными релизами проекта Viperr, которые задают тренды новой музыкальной сцене.</p> <div class="recommendation-card-footer">
-  <div class="recommendation-tags">
-    <span>2022</span>
-    <span>Новости</span>
-    <span>Коллаборации</span>
-  </div>
-  <time datetime="2022-04-08">Апрель 8, 2022</time>
-</div> </a>
+            <a class="recommendation-card" href="news.html">
+              <img alt="Тёплые руки для особенных детей" src="img/info1.png">
+              <h3> Тёплые руки <br> для особенных детей </h3>
+              <p>Благотворительный фонд «Аннушка» — это проект, созданный семьёй, которая на собственном опыте знает, что такое редкие генетические заболевания и борьба за здоровье ребёнка.</p>
+              <div class="recommendation-card-footer">
+                <div class="recommendation-tags">
+                  <span>2026</span>
+                  <span>Новости</span>
+                </div>
+                <time datetime="2026-11-04">Ноябрь 4, 2026</time>
+              </div>
+            </a>
+            <a class="recommendation-card" href="news.html">
+              <img alt="Сольные эксперименты и громкие союзы Kai Angel" src="img/info2.png">
+              <h3> Сольные эксперименты и <br> громкие союзы Kai Angel </h3>
+              <p>Это баланс между мрачными сольными экспериментами (God System, Angel May Cry) и взрывными релизами проекта Viperr, которые задают тренды новой музыкальной сцене.</p>
+              <div class="recommendation-card-footer">
+                <div class="recommendation-tags">
+                  <span>2022</span>
+                  <span>Новости</span>
+                  <span>Коллаборации</span>
+                </div>
+                <time datetime="2022-04-08">Апрель 8, 2022</time>
+              </div>
+            </a>
           </div>
           <a class="browse-all-btn" href="news.html">BROWSE ALL</a>
         </div>
@@ -132,7 +148,7 @@
       <div class="footer-inner">
         <div class="footer-top">
           <div class="footer-brand">
-            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"/> </a>
+            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"> </a>
             <p class="footer-desc">Музыка, визуал и история творческого пути Kai Angel.</p>
             <a class="footer-brand-btn" href="#contact-modal">Связаться с нами</a>
           </div>
@@ -156,13 +172,13 @@
             <div class="footer-platforms-title">Платформы:</div>
             <ul class="footer-platforms-list">
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/> <span>VK Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"> <span>VK Музыка</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"/> <span>Apple Music</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"> <span>Apple Music</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/> <span>Яндекс Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"> <span>Яндекс Музыка</span> </a>
               </li>
             </ul>
           </div>
@@ -173,7 +189,10 @@
       <a class="contact-modal__backdrop" href="#" aria-label="Закрыть окно"></a>
       <section class="contact-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
         <a class="contact-modal__close" href="#" aria-label="Закрыть окно">×</a>
-        <h2 class="contact-modal__title" id="contact-modal-title">Обращение</h2>
+        <h2 class="contact-modal__title" id="contact-modal-title">
+          <img src="img/decorVklad.svg" alt="">
+          Обращение
+        </h2>
         <div class="contact-modal__form">
           <div class="contact-modal__field">
             <label for="contact-login">Логин</label>
@@ -190,7 +209,6 @@
           <div class="contact-modal__actions">
             <button class="contact-modal__submit" type="button">Отправить</button>
           </div>
-          </form>
         </div>
       </section>
     </div>

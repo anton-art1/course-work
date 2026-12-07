@@ -1,0 +1,140 @@
+.theme-switch {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.theme-btn {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.nav-theme-row {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .nav-theme-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 5px;
+    padding: 10px 0 4px;
+    border-top: 1px solid #e5d9d1;
+    color: #000000;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .nav-theme-row .theme-btn {
+    display: inline-flex !important;
+    width: 32px;
+    height: 32px;
+  }
+
+  .nav-theme-row .theme-circle {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+body:has(#theme-switch:checked) {
+  color-scheme: dark;
+  background-color: #191919 !important;
+  color: #f5f5f5 !important;
+}
+
+body:has(#theme-switch:checked) .header,
+body:has(#theme-switch:checked) .footer,
+body:has(#theme-switch:checked) .hero,
+body:has(#theme-switch:checked) .about-hero,
+body:has(#theme-switch:checked) .zavet-section,
+body:has(#theme-switch:checked) .platforms-section,
+body:has(#theme-switch:checked) .biography-section,
+body:has(#theme-switch:checked) .news-section,
+body:has(#theme-switch:checked) .news-detail-section,
+body:has(#theme-switch:checked) .album-section,
+body:has(#theme-switch:checked) .profile-section,
+body:has(#theme-switch:checked) .payment-section,
+body:has(#theme-switch:checked) .auth-section,
+body:has(#theme-switch:checked) .admin-section,
+body:has(#theme-switch:checked) .error-page-body {
+  background-color: #191919 !important;
+  color: #f5f5f5 !important;
+}
+
+body:has(#theme-switch:checked) :is(h1, h2, h3, h4, p, li, label, .nav-link, .footer-link, .footer-desc, .platform-desc, .era-box-text, .story-text, .news-text, .profile-text, .form-label) {
+  color: #f5f5f5 !important;
+}
+
+body:has(#theme-switch:checked) :is(.title-accent, .nav-link-active, .footer-link-active, .platforms-title span, .accent, .price, .ticket-price, .form-accent) {
+  color: #CD4631 !important;
+}
+
+body:has(#theme-switch:checked) :is(.nav, .platform-card, .era-box, .news-card, .news-item, .concert-card, .concert-info, .profile-card, .profile-info, .ticket-card, .admin-panel, .admin-appeal-card, .admin-appeal-content, .contact-modal__dialog) {
+  background-color: #292929 !important;
+  color: #f5f5f5 !important;
+  border-color: #777777 !important;
+}
+
+body:has(#theme-switch:checked) :is(input, textarea, select) {
+  background-color: #3a3a3a !important;
+  color: #f5f5f5 !important;
+  border-color: #bdbdbd !important;
+}
+
+body:has(#theme-switch:checked) :is(input, textarea, select)::placeholder {
+  color: #bdbdbd !important;
+}
+
+body:has(#theme-switch:checked) .nav {
+  background-color: #292929 !important;
+  border-color: #777777 !important;
+}
+
+body:has(#theme-switch:checked) .nav-theme-row {
+  color: #f5f5f5 !important;
+  border-color: #666666 !important;
+}
+
+body:has(#theme-switch:checked) .theme-btn {
+  border-color: #f5f5f5 !important;
+}
+
+body:has(#theme-switch:checked) .theme-circle {
+  border-color: #f5f5f5 !important;
+  background: linear-gradient(to right, #ffffff 50%, #000000 50%) !important;
+}
+
+body:has(#theme-switch:checked) .contact-modal__dialog {
+  background-color: #292929 !important;
+  border-color: #f5f5f5 !important;
+  color: #f5f5f5 !important;
+}
+
+body:has(#theme-switch:checked) .contact-modal__close {
+  background-color: #292929 !important;
+  color: #f5f5f5 !important;
+  border-color: #bdbdbd !important;
+}
+
+body:has(#theme-switch:checked) .contact-modal__submit,
+body:has(#theme-switch:checked) .text-btn,
+body:has(#theme-switch:checked) .footer-brand-btn,
+body:has(#theme-switch:checked) .hero-btn {
+  background-color: #CD4631 !important;
+  color: #ffffff !important;
+}
+
+.nav-theme-btn {
+  cursor: pointer;
+  opacity: 0.65;
+}

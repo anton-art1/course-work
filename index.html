@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Портфолио исполнителя KaiAngel</title>
-    <link href="https://fonts.googleapis.com" rel="preconnect"/>
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/contact-modal.css">
+    <link rel="stylesheet" href="css/theme.css">
   </head>
   <body id="main" data-account-view="authorized">
     <header class="header">
@@ -15,26 +17,33 @@
         <a class="logo" href="index.html"> <img src="img/kaiangel-logo.svg" alt="Kai Angel"> </a>
         <button class="search-btn" type="button" aria-label="Поиск"> <img src="img/lupa.svg" alt=""> </button>
         <input class="menu-toggle" id="mobile-menu-toggle" type="checkbox" aria-label="Открыть меню">
+        <input class="theme-switch" id="theme-switch" type="checkbox" aria-label="Включить тёмную тему" tabindex="-1">
         <nav class="nav" aria-label="Основная навигация">
           <a class="nav-link" href="index.html">Главная</a>
           <a class="nav-link" href="about.html">О Kai Angel</a>
           <a class="nav-link" href="news.html">Инфоповоды</a>
           <a class="nav-link" href="biography.html">Биография</a>
+          <div class="nav-theme-row">
+            <span>Тёмная тема</span>
+            <span class="theme-btn nav-theme-btn" aria-disabled="true" aria-label="Переключение темы недоступно в меню">
+              <span class="theme-circle"></span>
+            </span>
+          </div>
         </nav>
         <div class="header-actions">
-          <a class="text-btn" href="register.html" data-guest-only>Зарегистрироваться</a>
-          <a class="text-btn" href="login.html" data-guest-only>Войти</a>
-          <a class="text-btn" href="profile.html" data-auth-only>Личный профиль</a>
-          <a class="text-btn" href="login.html" data-auth-only>Выйти</a>
-          <button class="theme-btn" type="button" aria-label="Переключить тему"> <span class="theme-circle"></span> </button>
+          <a class="text-btn" href="register.html" data-guest-only="">Зарегистрироваться</a>
+          <a class="text-btn" href="login.html" data-guest-only="">Войти</a>
+          <a class="text-btn" href="profile.html" data-auth-only="">Личный профиль</a>
+          <a class="text-btn" href="login.html" data-auth-only="">Выйти</a>
+          <label class="theme-btn desktop-theme-btn" for="theme-switch" aria-label="Переключить тему"><span class="theme-circle"></span></label>
         </div>
         <label class="menu-toggle-label" for="mobile-menu-toggle" aria-label="Открыть меню"> <span></span> </label>
       </div>
     </header>
     <section class="hero" id="about">
       <div class="hero-inner">
-        <img alt="" class="decor-left" src="img/decor-left.svg"/>
-        <img alt="" class="decor-right" src="img/decor-right.svg"/>
+        <img alt="" class="decor-left" src="img/decor-left.svg">
+        <img alt="" class="decor-right" src="img/decor-right.svg">
         <h1 class="hero-title">
           <span class="title-dark">Портфолио исполнителя</span>
           <span class="title-accent">KaiAngel</span>
@@ -43,69 +52,84 @@
         <a class="hero-btn" href="about.html">Узнать больше</a>
       </div>
       <div class="releases-row">
-        <a aria-label="Открыть карточку альбома: shh" class="release-card" href="album.html"> <img alt="shh" class="release-cover" src="img/Shh2.png"/> <div class="release-top">
-  <h3 class="release-title">shh</h3>
-  <div class="release-platforms">
-    <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-    <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
-  </div>
-</div> </a>
-        <a aria-label="Открыть карточку альбома: damage" class="release-card" href="album.html"> <img alt="damage" class="release-cover" src="img/damage.png"/> <div class="release-top">
-  <h3 class="release-title">damage</h3>
-  <div class="release-platforms">
-    <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-    <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
-  </div>
-</div> </a>
-        <a aria-label="Открыть карточку альбома: Angel may cry 2" class="release-card" href="album.html"> <img alt="Angel may cry" class="release-cover" src="img/angelMayCry2.png"/> <div class="release-top">
-  <h3 class="release-title">Angel may cry 2</h3>
-  <div class="release-platforms">
-    <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-    <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
-  </div>
-</div> </a>
-        <a aria-label="Открыть карточку альбома: Тяжелый металл" class="release-card" href="album.html"> <img alt="Тяжелый металл" class="release-cover" src="img/Metal.png"/> <div class="release-top">
-  <h3 class="release-title">Тяжелый металл</h3>
-  <div class="release-platforms">
-    <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-    <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
-  </div>
-</div> </a>
-        <a aria-label="Открыть карточку альбома: shh!" class="release-card" href="album.html"> <img alt="shh" class="release-cover" src="img/Shh.png"/> <div class="release-top">
-  <h3 class="release-title">shh!</h3>
-  <div class="release-platforms">
-    <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-    <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
-  </div>
-</div> </a>
+        <a aria-label="Открыть карточку альбома: shh" class="release-card" href="album.html">
+          <img alt="shh" class="release-cover" src="img/Shh2.png">
+          <div class="release-top">
+            <h3 class="release-title">shh</h3>
+            <div class="release-platforms">
+              <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+              <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
+            </div>
+          </div>
+        </a>
+        <a aria-label="Открыть карточку альбома: damage" class="release-card" href="album.html">
+          <img alt="damage" class="release-cover" src="img/damage.png">
+          <div class="release-top">
+            <h3 class="release-title">damage</h3>
+            <div class="release-platforms">
+              <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+              <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
+            </div>
+          </div>
+        </a>
+        <a aria-label="Открыть карточку альбома: Angel may cry 2" class="release-card" href="album.html">
+          <img alt="Angel may cry" class="release-cover" src="img/angelMayCry2.png">
+          <div class="release-top">
+            <h3 class="release-title">Angel may cry 2</h3>
+            <div class="release-platforms">
+              <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+              <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
+            </div>
+          </div>
+        </a>
+        <a aria-label="Открыть карточку альбома: Тяжелый металл" class="release-card" href="album.html">
+          <img alt="Тяжелый металл" class="release-cover" src="img/Metal.png">
+          <div class="release-top">
+            <h3 class="release-title">Тяжелый металл</h3>
+            <div class="release-platforms">
+              <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+              <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
+            </div>
+          </div>
+        </a>
+        <a aria-label="Открыть карточку альбома: shh!" class="release-card" href="album.html">
+          <img alt="shh" class="release-cover" src="img/Shh.png">
+          <div class="release-top">
+            <h3 class="release-title">shh!</h3>
+            <div class="release-platforms">
+              <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+              <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
+            </div>
+          </div>
+        </a>
       </div>
       <div class="slider-controls">
-        <button aria-label="Назад" class="arrow-btn" type="button">←</button>
-        <button aria-label="Вперёд" class="arrow-btn" type="button">→</button>
+        <button aria-label="Назад" class="arrow-btn" type="button"><img class="slider-arrow-icon" src="img/slider-arrow.svg" alt=""></button>
+        <button aria-label="Вперёд" class="arrow-btn" type="button"><img class="slider-arrow-icon slider-arrow-next" src="img/slider-arrow.svg" alt=""></button>
       </div>
       <div class="platforms-bar">
         <span class="platforms-label">Выпускается на:</span>
         <div class="platforms-list">
-          <span class="platform-item"> <img alt="" src="img/apple-music.svg"/> Apple Music </span>
-          <span class="platform-item"> <img alt="" src="img/vk-music.svg"/> VK Музыка </span>
-          <span class="platform-item"> <img alt="" src="img/yandex-music.svg"/> Яндекс Музыка </span>
+          <span class="platform-item"> <img alt="" src="img/apple-music.svg"> Apple Music </span>
+          <span class="platform-item"> <img alt="" src="img/vk-music.svg"> VK Музыка </span>
+          <span class="platform-item"> <img alt="" src="img/yandex-music.svg"> Яндекс Музыка </span>
         </div>
       </div>
     </section>
     <section class="top-tracks">
-      <img alt="" class="top-tracks-bg" src="img/topTracksBg.png"/>
+      <img alt="" class="top-tracks-bg" src="img/topTracksBg.png">
       <div class="top-tracks-inner">
         <h2 class="top-tracks-title">Самые популярные треки за месяц</h2>
         <p class="top-tracks-subtitle">По прослушиваниям</p>
         <div class="tracks-grid">
-          <img alt="" class="top-tracks-stripes" src="img/decorTrack.svg"/>
+          <img alt="" class="top-tracks-stripes" src="img/decorTrack.svg">
           <article class="track-card">
             <div class="track-left">
               <div class="track-cover">
-                <img alt="andy warhol" src="img/Shh2.png"/>
+                <img alt="andy warhol" src="img/Shh2.png">
                 <div class="track-badges">
-                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
                 </div>
               </div>
             </div>
@@ -125,10 +149,10 @@
           <article class="track-card">
             <div class="track-left">
               <div class="track-cover">
-                <img alt="Ринопластика" src="img/Metal.png"/>
+                <img alt="Ринопластика" src="img/Metal.png">
                 <div class="track-badges">
-                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
                 </div>
               </div>
             </div>
@@ -147,10 +171,10 @@
           <article class="track-card">
             <div class="track-left">
               <div class="track-cover">
-                <img alt="BABYLON" src="img/Shh2.png"/>
+                <img alt="BABYLON" src="img/Shh2.png">
                 <div class="track-badges">
-                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
                 </div>
               </div>
             </div>
@@ -170,10 +194,10 @@
           <article class="track-card">
             <div class="track-left">
               <div class="track-cover">
-                <img alt="JUMP" src="img/angelMayCry.png"/>
+                <img alt="JUMP" src="img/angelMayCry.png">
                 <div class="track-badges">
-                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
                 </div>
               </div>
             </div>
@@ -193,10 +217,10 @@
           <article class="track-card">
             <div class="track-left">
               <div class="track-cover">
-                <img alt="LIPSTICK" src="img/Metal.png"/>
+                <img alt="LIPSTICK" src="img/Metal.png">
                 <div class="track-badges">
-                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
                 </div>
               </div>
             </div>
@@ -215,10 +239,10 @@
           <article class="track-card">
             <div class="track-left">
               <div class="track-cover">
-                <img alt="Limousine Music" src="img/limousineMusic.png"/>
+                <img alt="Limousine Music" src="img/limousineMusic.png">
                 <div class="track-badges">
-                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/>
-                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/>
+                  <img alt="" class="mini-badge-icon" src="img/vk-music.svg">
+                  <img alt="" class="mini-badge-icon" src="img/yandex-music.svg">
                 </div>
               </div>
             </div>
@@ -243,46 +267,46 @@
     </section>
     <section class="industry-impact">
       <div class="impact-inner">
-        <h2 class="impact-title"> <img alt="" class="impact-decor" src="img/decorVklad.svg"/> Вклад в российскую индустрию музыки </h2>
+        <h2 class="impact-title"> <img alt="" class="impact-decor" src="img/decorVklad.svg"> Вклад в российскую индустрию музыки </h2>
         <div class="impact-grid">
           <article class="impact-card">
             <div class="impact-icon">
-              <img alt="Viperr" src="img/viperLogo.png"/>
+              <img alt="Viperr" src="img/viperLogo.png">
             </div>
             <h3 class="impact-heading impact-heading-accent">Создал дуэт Viperr и движение «вайперов»</h3>
             <p class="impact-text">Вместе с 9mice дуэт Viperr основал Kai Angel. Их музыка и эстетика сформировали движение «вайперов» — голос поколения зумеров и одно из главных явлений современной российской сцены.</p>
           </article>
           <article class="impact-card">
             <div class="impact-icon">
-              <img alt="" src="img/russhanRage.png"/>
+              <img alt="" src="img/russhanRage.png">
             </div>
             <h3 class="impact-heading">Привнёс звучание «русского рейджа»</h3>
             <p class="impact-text">Альбом Heavy Metal (2023) дуэта Viperr познакомил российскую аудиторию с тем, как должен звучать «русский рейдж», вдохновлённый западным лейблом Opium.</p>
           </article>
           <article class="impact-card">
             <div class="impact-icon">
-              <img alt="Genius" src="img/genius.png"/>
+              <img alt="Genius" src="img/genius.png">
             </div>
             <h3 class="impact-heading impact-heading-accent">Выход за пределы русскоязычной сцены</h3>
             <p class="impact-text">Влияние Kai Angel вышло за пределы России: музыку Viperr слушают за рубежом, подростки от Владивостока до Лондона снимают видео в TikTok, а альбом Heavy Metal 2 (2024) лидировал в мировом чарте Genius.</p>
           </article>
           <article class="impact-card">
             <div class="impact-icon">
-              <img alt="ERD" src="img/erd.png"/>
+              <img alt="ERD" src="img/erd.png">
             </div>
             <h3 class="impact-heading">Повлиял на молодёжную моду и стиль</h3>
             <p class="impact-text">Музыка Kai Angel стала саундтреком зумеров в Rick Owens, Vetements и Balenciaga. Он связан с фэшн-индустрией: снимался у Гоши Рубчинского и отсылает к Enfants Riches Déprimés.</p>
           </article>
           <article class="impact-card">
             <div class="impact-icon">
-              <img alt="" src="img/way.png"/>
+              <img alt="" src="img/way.png">
             </div>
             <h3 class="impact-heading impact-heading-accent">Прошёл путь от клипмейкера до артиста</h3>
             <p class="impact-text">До сольной карьеры Ицков был клипмейкером — снимал для Boulevard Depo и Saluki («Кащенко», «Дорогая грусть»). Этот опыт сформировал его эстетику и помог создавать узнаваемые образы для своих проектов.</p>
           </article>
           <article class="impact-card">
             <div class="impact-icon">
-              <img alt="SoundCloud" src="img/soundcloud.png"/>
+              <img alt="SoundCloud" src="img/soundcloud.png">
             </div>
             <h3 class="impact-heading">Воспитал волну последователей</h3>
             <p class="impact-text">Влияние Kai Angel видно и по числу новых артистов «по его лекалам»: на SoundCloud многие копируют звук Viperr. С 9mice он создал настолько узнаваемый саунд, что тот стал отдельным поджанром.</p>
@@ -296,7 +320,7 @@
     <section class="opinions-section">
       <div class="opinions-inner">
         <div class="opinions-header">
-          <img alt="" class="opinions-rays" src="img/decorMnenie.svg"/>
+          <img alt="" class="opinions-rays" src="img/decorMnenie.svg">
           <h2 class="opinions-title">Мнение об артисте</h2>
           <p class="opinions-subtitle">Совокупность оценок критиков и отзывов слушателей: о художественной позиции Kai Angel и эволюции его творчества</p>
         </div>
@@ -305,7 +329,7 @@
             <div class="opinion-quote">“</div>
             <p class="opinion-text">Критики отмечают переход от «шоковой терапии» ранних работ к более тихому и грустному звучанию после ухода из Viperr 9mice .</p>
             <div class="opinion-author">
-              <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png"/>
+              <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png">
               <span class="opinion-name">Максим Плиговка</span>
             </div>
           </article>
@@ -313,7 +337,7 @@
             <div class="opinion-quote">“</div>
             <p class="opinion-text">The Flow указывает: переход на английский и отход от rage-бита принесли артисту крупные площадки и миллионы прослушиваний .</p>
             <div class="opinion-author">
-              <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png"/>
+              <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png">
               <span class="opinion-name">Максим Плиговка</span>
             </div>
           </article>
@@ -321,27 +345,27 @@
             <div class="opinion-quote">“</div>
             <p class="opinion-text">Мнение слушателей о треках: «скучно». «Очень слабо». Самой частой похвалой стала доброжелательность.</p>
             <div class="opinion-author">
-              <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png"/>
+              <img alt="Максим Плиговка" class="opinion-avatar" src="img/ico.png">
               <span class="opinion-name">Максим Плиговка</span>
             </div>
           </article>
         </div>
         <div class="opinions-controls">
-          <button aria-label="Предыдущий отзыв" class="circle-arrow-btn" type="button"> <img alt="" class="opinion-arrow-icon" src="img/Stroke 3.svg"/> </button>
-          <button aria-label="Следующий отзыв" class="circle-arrow-btn circle-arrow-accent" type="button"> <img alt="" class="opinion-arrow-icon opinion-arrow-next" src="img/Stroke 3.svg"/> </button>
+          <button aria-label="Предыдущий отзыв" class="circle-arrow-btn" type="button"> <img alt="" class="opinion-arrow-icon" src="img/Stroke 3.svg"> </button>
+          <button aria-label="Следующий отзыв" class="circle-arrow-btn circle-arrow-accent" type="button"> <img alt="" class="opinion-arrow-icon opinion-arrow-next" src="img/Stroke 3.svg"> </button>
         </div>
       </div>
     </section>
     <section class="concerts-section">
-      <img alt="" class="concerts-top-loop" src="img/concertTopLoop.svg"/>
+      <img alt="" class="concerts-top-loop" src="img/concertTopLoop.svg">
       <div class="concerts-inner">
-        <h2 class="concerts-title"> <img alt="" class="concerts-rays" src="img/rays.svg"/> Ближайшие концерты </h2>
+        <h2 class="concerts-title"> <img alt="" class="concerts-rays" src="img/rays.svg"> Ближайшие концерты </h2>
         <div class="concerts-grid">
-          <img alt="" class="concerts-starburst" src="img/star.svg"/>
-          <img alt="" class="concerts-scribble" src="img/scribble.svg"/>
-          <article class="concert-card">
+          <img alt="" class="concerts-starburst" src="img/star.svg">
+          <img alt="" class="concerts-scribble" src="img/scribble.svg">
+          <article class="concert-card concert-card-1">
             <div class="concert-photo">
-              <img alt="Концерт в Москве 20 декабря" src="img/concert3.png"/>
+              <img alt="Концерт в Москве 20 декабря" src="img/concert3.png">
             </div>
             <div class="concert-body">
               <div class="concert-info-label">Информация:</div>
@@ -359,9 +383,9 @@
               </div>
             </div>
           </article>
-          <article class="concert-card concert-card-featured">
+          <article class="concert-card concert-card-featured concert-card-2">
             <div class="concert-photo">
-              <img alt="Концерт в Москве 19 декабря" src="img/concert1.png"/>
+              <img alt="Концерт в Москве 19 декабря" src="img/concert1.png">
             </div>
             <div class="concert-body">
               <div class="concert-info-label">Информация:</div>
@@ -379,9 +403,9 @@
               </div>
             </div>
           </article>
-          <article class="concert-card">
+          <article class="concert-card concert-card-3">
             <div class="concert-photo">
-              <img alt="Концерт в Санкт-Петербурге 13 декабря" src="img/concert2.png"/>
+              <img alt="Концерт в Санкт-Петербурге 13 декабря" src="img/concert2.png">
             </div>
             <div class="concert-body">
               <div class="concert-info-label">Информация:</div>
@@ -400,19 +424,23 @@
             </div>
           </article>
         </div>
+        <div class="concerts-controls" aria-hidden="true">
+          <span class="arrow-btn"><img class="slider-arrow-icon" src="img/slider-arrow.svg" alt=""></span>
+          <span class="arrow-btn"><img class="slider-arrow-icon slider-arrow-next" src="img/slider-arrow.svg" alt=""></span>
+        </div>
       </div>
     </section>
     <section class="editors-section">
-      <img alt="" class="editors-top-loop" src="img/concertTopLoop.svg"/>
+      <img alt="" class="editors-top-loop" src="img/concertTopLoop.svg">
       <div class="editors-inner">
         <h2 class="editors-title">Редакторы рекомендуют</h2>
         <p class="editors-subtitle">Самые свежие новости</p>
         <div class="editors-grid">
-          <img alt="" class="editors-star" src="img/star2.svg"/>
-          <img alt="" class="editors-wave" src="img/wave.svg"/>
+          <img alt="" class="editors-star" src="img/star2.svg">
+          <img alt="" class="editors-wave" src="img/wave.svg">
           <article class="news-card">
             <div class="news-photo">
-              <img alt="Тёплые руки для особенных детей" src="img/info1.png"/>
+              <img alt="Тёплые руки для особенных детей" src="img/info1.png">
             </div>
             <h3 class="news-heading">Тёплые руки для особенных детей</h3>
             <p class="news-text">Благотворительный фонд «Аннушка» — это проект, созданный семьей, которая на собственном опыте знает, что такое редкие генетические заболевания и борьба за здоровье ребенка.</p>
@@ -426,7 +454,7 @@
           </article>
           <article class="news-card">
             <div class="news-photo">
-              <img alt="Сольные эксперименты и громкие союзы Kai Angel" src="img/info2.png"/>
+              <img alt="Сольные эксперименты и громкие союзы Kai Angel" src="img/info2.png">
             </div>
             <h3 class="news-heading">Сольные эксперименты и громкие союзы Kai Angel</h3>
             <p class="news-text">Это баланс между мрачными сольными экспериментами (God System, Angel May Cry) и взрывными релизами проекта Viperr, которые задают тренды всей новой школе.</p>
@@ -449,7 +477,7 @@
       <div class="footer-inner">
         <div class="footer-top">
           <div class="footer-brand">
-            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"/> </a>
+            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"> </a>
             <p class="footer-desc">Музыка, визуал и история творческого пути Kai Angel.</p>
             <a class="footer-brand-btn" href="#contact-modal">Связаться с нами</a>
           </div>
@@ -473,13 +501,13 @@
             <div class="footer-platforms-title">Платформы:</div>
             <ul class="footer-platforms-list">
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/> <span>VK Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"> <span>VK Музыка</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"/> <span>Apple Music</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"> <span>Apple Music</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/> <span>Яндекс Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"> <span>Яндекс Музыка</span> </a>
               </li>
             </ul>
           </div>
@@ -490,7 +518,10 @@
       <a class="contact-modal__backdrop" href="#" aria-label="Закрыть окно"></a>
       <section class="contact-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
         <a class="contact-modal__close" href="#" aria-label="Закрыть окно">×</a>
-        <h2 class="contact-modal__title" id="contact-modal-title">Обращение</h2>
+        <h2 class="contact-modal__title" id="contact-modal-title">
+          <img src="img/decorVklad.svg" alt="">
+          Обращение
+        </h2>
         <div class="contact-modal__form">
           <div class="contact-modal__field">
             <label for="contact-login">Логин</label>
@@ -507,7 +538,6 @@
           <div class="contact-modal__actions">
             <button class="contact-modal__submit" type="button">Отправить</button>
           </div>
-          </form>
         </div>
       </section>
     </div>

@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Личный профиль — Kai Angel</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="css/contact-modal.css">
+    <link rel="stylesheet" href="css/theme.css">
   </head>
   <body class="account-page profile-page" data-account-view="authorized">
     <header class="header">
@@ -15,18 +17,25 @@
         <a class="logo" href="index.html"> <img src="img/kaiangel-logo.svg" alt="Kai Angel"> </a>
         <button class="search-btn" type="button" aria-label="Поиск"> <img src="img/lupa.svg" alt=""> </button>
         <input class="menu-toggle" id="mobile-menu-toggle" type="checkbox" aria-label="Открыть меню">
+        <input class="theme-switch" id="theme-switch" type="checkbox" aria-label="Включить тёмную тему" tabindex="-1">
         <nav class="nav" aria-label="Основная навигация">
           <a class="nav-link" href="index.html">Главная</a>
           <a class="nav-link" href="about.html">О Kai Angel</a>
           <a class="nav-link" href="news.html">Инфоповоды</a>
           <a class="nav-link" href="biography.html">Биография</a>
+          <div class="nav-theme-row">
+            <span>Тёмная тема</span>
+            <span class="theme-btn nav-theme-btn" aria-disabled="true" aria-label="Переключение темы недоступно в меню">
+              <span class="theme-circle"></span>
+            </span>
+          </div>
         </nav>
         <div class="header-actions">
-          <a class="text-btn" href="register.html" data-guest-only>Зарегистрироваться</a>
-          <a class="text-btn" href="login.html" data-guest-only>Войти</a>
-          <a class="text-btn" href="profile.html" data-auth-only>Личный профиль</a>
-          <a class="text-btn" href="login.html" data-auth-only>Выйти</a>
-          <button class="theme-btn" type="button" aria-label="Переключить тему"> <span class="theme-circle"></span> </button>
+          <a class="text-btn" href="register.html" data-guest-only="">Зарегистрироваться</a>
+          <a class="text-btn" href="login.html" data-guest-only="">Войти</a>
+          <a class="text-btn" href="profile.html" data-auth-only="">Личный профиль</a>
+          <a class="text-btn" href="login.html" data-auth-only="">Выйти</a>
+          <label class="theme-btn desktop-theme-btn" for="theme-switch" aria-label="Переключить тему"><span class="theme-circle"></span></label>
         </div>
         <label class="menu-toggle-label" for="mobile-menu-toggle" aria-label="Открыть меню"> <span></span> </label>
       </div>
@@ -38,7 +47,7 @@
         <section class="profile-details" aria-label="Данные профиля">
           <div class="profile-field profile-field-wide">
             <h1 class="account-label">ФИО</h1>
-            <div class="profile-value">Плуговка Максим Леонидович</div>
+            <div class="profile-value">Плиговка Максим Леонидович</div>
           </div>
           <div class="profile-field">
             <h2 class="account-label">Логин</h2>
@@ -74,7 +83,7 @@
       <div class="footer-inner">
         <div class="footer-top">
           <div class="footer-brand">
-            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"/> </a>
+            <a class="footer-logo" href="index.html"> <img alt="KA" src="img/kaiangel-logo.svg"> </a>
             <p class="footer-desc">Музыка, визуал и история творческого пути Kai Angel.</p>
             <a class="footer-brand-btn" href="#contact-modal">Связаться с нами</a>
           </div>
@@ -98,13 +107,13 @@
             <div class="footer-platforms-title">Платформы:</div>
             <ul class="footer-platforms-list">
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"/> <span>VK Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/vk-music.svg"> <span>VK Музыка</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"/> <span>Apple Music</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/apple-music.svg"> <span>Apple Music</span> </a>
               </li>
               <li>
-                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"/> <span>Яндекс Музыка</span> </a>
+                <a class="footer-platform" href="#"> <img alt="" class="mini-badge-icon" src="img/yandex-music.svg"> <span>Яндекс Музыка</span> </a>
               </li>
             </ul>
           </div>
@@ -115,7 +124,10 @@
       <a class="contact-modal__backdrop" href="#" aria-label="Закрыть окно"></a>
       <section class="contact-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
         <a class="contact-modal__close" href="#" aria-label="Закрыть окно">×</a>
-        <h2 class="contact-modal__title" id="contact-modal-title">Обращение</h2>
+        <h2 class="contact-modal__title" id="contact-modal-title">
+          <img src="img/decorVklad.svg" alt="">
+          Обращение
+        </h2>
         <div class="contact-modal__form">
           <div class="contact-modal__field">
             <label for="contact-login">Логин</label>
@@ -132,7 +144,6 @@
           <div class="contact-modal__actions">
             <button class="contact-modal__submit" type="button">Отправить</button>
           </div>
-          </form>
         </div>
       </section>
     </div>
