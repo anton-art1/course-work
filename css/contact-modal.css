@@ -50,7 +50,8 @@
 
 .contact-modal__title {
   position: relative;
-  margin: 0 0 28px;
+  display: table;
+  margin: 0 auto 28px;
   text-align: center;
   font-size: clamp(30px, 4vw, 46px);
   line-height: 1.15;
@@ -59,9 +60,12 @@
 
 .contact-modal__title img {
   position: absolute;
-  top: -50%;
-  left: 10%;
-  width: 60px;
+  top: -25px;
+  left: -31px;
+  display: block;
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
   transform: scaleX(-1);
 }
 
@@ -193,6 +197,13 @@
     overflow-wrap: anywhere;
   }
 
+  .contact-modal__title img {
+    top: -20px;
+    left: -27px;
+    width: 46px;
+    height: 46px;
+  }
+
   .contact-modal__field label {
     font-size: clamp(18px, 3vw, 23px);
   }
@@ -227,8 +238,10 @@
   }
 
   .contact-modal__title img {
-    left: 5%;
+    top: -17px;
+    left: -22px;
     width: 38px;
+    height: 38px;
   }
 
   .contact-modal__close {
@@ -288,5 +301,12 @@
 
   .contact-modal__title {
     font-size: 22px;
+  }
+
+  .contact-modal__title img {
+    top: -15px;
+    left: -19px;
+    width: 32px;
+    height: 32px;
   }
 }

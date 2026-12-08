@@ -383,7 +383,7 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
 
 @media (max-width: 600px) {
   .footer-brand-btn {
-    padding: 2px 5px;
+    padding: 3px 7px;
     border-radius: 4px;
     box-shadow: 2px 2px 0 #00000040;
     font-size: 6px;
@@ -592,5 +592,17 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
   .footer-platform .mini-badge-icon {
     width: 12px;
     height: 12px;
+  }
+}
+
+
+/* Компактная кнопка связи в мобильном footer */
+@media (max-width: 600px) {
+  .footer-brand-btn {
+    padding: 3px 6px;
+    border-radius: 3px;
+    box-shadow: 1px 1px 0 #00000040;
+    font-size: 5px;
+    line-height: 1;
   }
 }
