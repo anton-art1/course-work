@@ -1397,14 +1397,14 @@ html {
   }
 
   .decor-left {
-    left: -160px;
-    top: -110px;
-    width: 250px;
+    left: -260px;
+    top: -70px;
+    width: 360px;
   }
 
   .decor-right {
     right: -40px;
-    top: -50px;
+    top: 38px;
     width: 90px;
   }
 
@@ -1597,14 +1597,14 @@ html {
   }
 
   .decor-left {
-    top: -100px;
-    left: -200px;
-    width: 270px;
+    top: -44px;
+    left: -230px;
+    width: 300px;
   }
 
   .decor-right {
-    top: -45px;
-    right: -30px;
+    top: 30px;
+    right: -28px;
     width: 64px;
   }
 
@@ -1776,52 +1776,65 @@ html {
 }
 
 
-/* Платформы на странице About: видна только первая карточка.
-   Остальные карточки остаются за пределами области просмотра; прокрутки и слайдера нет. */
+/* About: горизонтальная лента карточек как в макете.
+   Карточки не переключаются и не прокручиваются — видны первая и части следующих. */
 .platforms-track {
   display: flex !important;
   flex-wrap: nowrap !important;
-  width: min(570px, 100%);
-  max-width: 100%;
-  margin: 0 auto 60px;
+  align-items: stretch;
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto 28px;
+  gap: 12px;
   overflow: hidden;
-  gap: 20px;
 }
 
 .platform-card,
 .platform-card:last-child {
+  box-sizing: border-box;
   display: flex;
-  flex: 0 0 100%;
-  width: 100%;
+  flex: 0 0 570px;
+  width: 570px;
   min-width: 0;
-  max-width: 100%;
+  max-width: none;
+  min-height: 0;
   grid-column: auto;
+  padding: 22px 18px;
 }
 
-@media (max-width: 900px) {
-  .platforms-track {
-    display: flex !important;
-    flex-wrap: nowrap !important;
-    width: 100%;
-    max-width: 570px;
-    margin: 0 auto 28px;
-    overflow: hidden;
-    gap: 20px;
-  }
+.platform-logo {
+  font-size: clamp(22px, 2.2vw, 28px);
+  gap: 12px;
+  padding-bottom: 14px;
+}
 
-  .platform-card,
-  .platform-card:last-child {
-    flex: 0 0 100%;
-    width: 100%;
-    min-width: 100%;
-    max-width: 100%;
-    grid-column: auto;
-  }
+.platform-logo img {
+  min-height: 0;
+  width: 54px;
+  height: 54px;
+  max-width: 54px;
+  max-height: 54px;
+}
+
+.platform-desc {
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.platforms-controls {
+  margin-top: 28px;
 }
 
 @media (max-width: 600px) {
   .platforms-track {
     width: 100%;
     gap: 14px;
+  }
+
+  .platform-card,
+  .platform-card:last-child {
+    flex-basis: min(84vw, 570px);
+    width: min(84vw, 570px);
   }
 }

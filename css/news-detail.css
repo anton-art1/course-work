@@ -783,7 +783,7 @@ html {
 
 .recommendation-scribble {
   position: absolute;
-  right: 20px;
+  right: 15%;
   rotate: 130deg;
   bottom: 220px;
   width: 110px;

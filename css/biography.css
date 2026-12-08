@@ -558,6 +558,7 @@ html {
   font-weight: 800;
   position: relative;
   z-index: 1;
+  margin-bottom: 30px;
 }
 
 .bio-hero-content h1 span {
