@@ -168,10 +168,10 @@ body {
 
 .footer-brand-btn {
   display: inline-block;
-  padding: 10px 20px;
+  padding: 8px 16px;
   background-color: #000000;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   text-decoration: none;
   border-radius: 8px;
@@ -188,6 +188,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  margin: 0;
 }
 
 .footer-link {
@@ -218,6 +219,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  padding: 0;
 }
 
 .footer-platform {
@@ -634,7 +636,6 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
 
 .profile-value {
   display: block;
-  width: 100%;
   padding: 15px 20px;
   border: 4px solid #000000;
   border-radius: 5px;
@@ -705,15 +706,15 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  width: min(645px, 100%);
+  gap: 10px;
+  max-width: 300px;
   margin-top: 42px;
-  padding: 24px 30px;
+  padding: 18px 20px;
   border: 4px solid #000000;
   border-radius: 5px;
   background: #ffffff;
   color: #000000;
-  font-size: 27px;
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.2;
   text-decoration: none;
@@ -727,7 +728,7 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
 
 .profile-edit-icon {
   flex: 0 0 auto;
-  font-size: 38px;
+  font-size: 30px;
   line-height: 1;
 }
 
@@ -762,12 +763,6 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
 
   .profile-tickets {
     margin-top: 45px;
-  }
-
-  .profile-edit-button {
-    width: min(620px, 100%);
-    min-height: 92px;
-    font-size: 23px;
   }
 }
 
@@ -829,14 +824,6 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
 
   .ticket-information h3 {
     font-size: 14px;
-  }
-
-  .profile-edit-button {
-    min-height: 72px;
-    margin-top: 32px;
-    padding: 16px;
-    font-size: 17px;
-    border-width: 3px;
   }
 
   .profile-edit-icon {
@@ -902,15 +889,6 @@ body[data-account-view="guest"] .header-actions [data-auth-only] {
   .ticket-information {
     box-sizing: border-box;
     padding: 22px 24px;
-  }
-
-  .profile-edit-button {
-    box-sizing: border-box;
-    width: min(645px, 100%);
-    min-height: 90px;
-    margin-top: 36px;
-    padding: 20px 24px;
-    font-size: clamp(20px, 3vw, 23px);
   }
 
   .account-decor-top {
@@ -984,13 +962,7 @@ body[data-account-view="guest"] .header-actions [data-auth-only] {
   }
 
   .profile-edit-button {
-    width: 100%;
-    min-height: 70px;
-    margin-top: 30px;
-    padding: 14px;
-    border-width: 3px;
-    gap: 10px;
-    font-size: 16px;
+    max-width: 212px;
   }
 
   .profile-edit-icon {

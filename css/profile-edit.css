@@ -168,10 +168,10 @@ body {
 
 .footer-brand-btn {
   display: inline-block;
-  padding: 10px 20px;
+  padding: 8px 16px;
   background-color: #000000;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   text-decoration: none;
   border-radius: 8px;
@@ -188,6 +188,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  margin: 0;
 }
 
 .footer-link {
@@ -218,6 +219,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  padding: 0;
 }
 
 .footer-platform {
@@ -771,6 +773,10 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
 @media (max-width: 900px) {
   .account-container {
     width: calc(100% - 48px);
+  }  
+
+  .account-decor-top {
+    display: none;
   }
 
   .account-label,
@@ -802,12 +808,6 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
     width: calc(100% - 32px);
   }
 
-  .account-decor-top {
-    width: 66px;
-    top: 10px;
-    right: -2px;
-  }
-
   .account-decor-bottom {
     width: 85px;
     right: -42px;
@@ -815,11 +815,11 @@ body[data-account-view="authorized"] .header-actions [data-guest-only] {
   }
 
   .account-label,
-.edit-field .account-label {
+  .edit-field .account-label {
     margin-left: 1px;
     margin-bottom: 8px;
     font-size: 20px;
-  }
+    }
 
   .account-input {
     min-height: 50px;

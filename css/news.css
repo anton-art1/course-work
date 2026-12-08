@@ -132,17 +132,17 @@ body {
 
 .decor-left {
   position: absolute;
-  top: 56px;
-  left: -35px;
-  width: 245px;
+  width: 600px;
+  left: -60%;
+  top: -115px;
   pointer-events: none;
 }
 
 .decor-right {
   position: absolute;
-  top: 68px;
-  right: -10px;
-  width: 120px;
+  width: 150px;
+  right: -25%;
+  top: 50px;
   pointer-events: none;
 }
 
@@ -229,12 +229,15 @@ body {
 .all-news-rays {
   position: absolute;
   top: -30px;
-  left: -10px;
+  left: -40px;
   width: 60px;
   pointer-events: none;
 }
 
 .all-news-title {
+  margin: 0 auto;
+  position: relative;
+  max-width: 230px;
   font-size: 60px;
   line-height: 1.08;
   font-weight: 800;
@@ -447,6 +450,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  margin: 0;
 }
 
 .footer-link {
@@ -477,6 +481,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  padding: 0;
 }
 
 .footer-platform {
@@ -580,15 +585,15 @@ html {
   }
 
   .decor-left {
-    width: 170px;
-    left: -10px;
-    top: 22px;
+    width: 260px;
+    left: -5%;
+    top: -90px;
   }
 
   .decor-right {
-    width: 90px;
-    right: -10px;
-    top: 30px;
+    width: 105px;
+    right: 3%;
+    top: -15px;
   }
 
   .news-search-box {
@@ -850,15 +855,15 @@ html {
   }
 
   .decor-left {
-    width: 110px;
-    left: -25px;
-    top: 0;
+    width: 160px;
+    left: 18%;
+    top: -45px;
   }
 
   .decor-right {
-    width: 62px;
-    right: -12px;
-    top: 10px;
+    width: 80px;
+    right: 25%;
+    top: -10px;
   }
 
   .news-search-box {
@@ -885,7 +890,7 @@ html {
   .all-news-rays {
     width: 34px;
     top: -18px;
-    left: 0;
+    left: 20px;
   }
 
   .news-filter-bar {
@@ -1051,10 +1056,10 @@ html {
 
 .footer-brand-btn {
   display: inline-block;
-  padding: 10px 20px;
+  padding: 8px 16px;
   background-color: #000000;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   text-decoration: none;
   border-radius: 8px;
@@ -1074,58 +1079,6 @@ html {
   height: 0;
   transform: translateX(-50%);
   pointer-events: none;
-}
-
-.decor-left {
-  position: absolute;
-  width: 600px;
-  left: -60%;
-  top: -115px;
-  pointer-events: none;
-}
-
-.decor-right {
-  position: absolute;
-  width: 150px;
-  right: -25%;
-  top: 50px;
-  pointer-events: none;
-}
-
-@media (max-width: 900px) {
-  .decor-anchor {
-    width: 700px;
-  }
-
-  .decor-left {
-    width: 260px;
-    left: -42%;
-    top: -70px;
-  }
-
-  .decor-right {
-    width: 105px;
-    right: -14%;
-    top: 35px;
-  }
-}
-
-@media (max-width: 600px) {
-  .decor-anchor {
-    width: 100vw;
-  }
-
-  .decor-left {
-    width: 160px;
-    left: -55%;
-    top: -18px;
-  }
-
-  .decor-right {
-    width: 80px;
-    right: -19%;
-    top: 20px;
-  }
 }
 
 body[data-account-view="authorized"] .header-actions [data-guest-only] {

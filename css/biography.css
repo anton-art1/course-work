@@ -142,6 +142,23 @@ body {
   max-width: 260px;
 }
 
+.footer-brand-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 6px 6px 0 0 #00000040;
+  transition: background-color 0.15s ease;
+}
+
+.footer-brand-btn:hover {
+  background-color: #000000;
+}
+
 .footer-logo {
   display: inline-block;
   width: 62px;
@@ -167,6 +184,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  margin: 0;
 }
 
 .footer-link {
@@ -196,7 +214,8 @@ body {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 30px;
+  padding: 0;
 }
 
 .footer-platform {
@@ -446,6 +465,11 @@ html {
     max-width: 360px;
   }
 
+  .footer-brand-btn {
+    font-size: 8px;
+    padding: 10px 15px;
+  }
+
   .footer-top {
     display: grid;
     grid-template-columns: 1.1fr 0.8fr 0.95fr;
@@ -498,24 +522,6 @@ html {
     height: 12px;
   }
 }
-
-.footer-brand-btn {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #000000;
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  border-radius: 8px;
-  box-shadow: 6px 6px 0 0 #00000040;
-  transition: background-color 0.15s ease;
-}
-
-.footer-brand-btn:hover {
-  background-color: #000000;
-}
-
 .biography-page {
   background: #fff;
   color: #000000;
@@ -542,7 +548,9 @@ html {
 }
 
 .bio-hero-content h1 {
-  display: flex;
+  position: relative;
+  margin: 0 auto;
+  max-width: 500px;
   flex-direction: column;
   align-items: center;
   font-size: 60px;
@@ -560,7 +568,7 @@ html {
   position: absolute;
   width: 150px;
   object-fit: contain;
-  right: 30%;
+  right: 0;
   top: -70px;
   opacity: .8;
   transform: rotate(-20deg);
@@ -1059,12 +1067,13 @@ body[data-account-view="guest"] .header-actions [data-auth-only] {
   .bio-hero-content h1 {
     font-size: clamp(28px, 8vw, 34px);
     line-height: 1.12;
+    max-width: 300px;
   }
 
   .bio-hero-scribble {
     width: 54px;
     height: 54px;
-    right: 2%;
+    right: 12%;
     top: -22px;
   }
 
