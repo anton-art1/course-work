@@ -1504,7 +1504,7 @@ body:has(.audio-player-toggle:checked) .audio-player-modal {
 .audio-player-close {
   position: absolute;
   top: 10px;
-  right: 24px;
+  right: 5%;
   z-index: 2;
   display: flex;
   width: 32px;
@@ -1738,7 +1738,6 @@ body:has(.audio-player-toggle:checked) .audio-player-modal {
 
   .audio-player-close {
     top: 5px;
-    right: 16px;
     width: 25px;
     height: 25px;
     font-size: 20px;
@@ -1826,7 +1825,7 @@ body:has(.audio-player-toggle:checked) .audio-player-modal {
 
   .audio-player-close {
     top: 9px;
-    right: 12px;
+    right: 3%;
     width: 29px;
     height: 29px;
     font-size: 23px;
